@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-01T08:00:43+00:00",
- "since": "2026-11-01",
+ "generatedAt": "2026-12-02T06:18:18+00:00",
+ "since": "2026-11-02",
  "keywords": [
   "SAP",
   "S/4HANA",
@@ -70,7 +70,7 @@
   "participant_selection",
   "advance_notice"
  ],
- "candidates": 323,
+ "candidates": 335,
  "searchWords": [
   "SAP",
   "S/4HANA",
@@ -128,27 +128,34 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 884,
- "detailsCached": 169,
- "detailsLoaded": 10,
+ "durationSec": 1544,
+ "detailsCached": 179,
+ "detailsLoaded": 2,
  "dropped": {
-  "vorab": 122,
+  "vorab": 126,
   "cpv": 32,
-  "score": 44,
-  "frist": 4,
+  "score": 45,
+  "frist": 5,
   "ausschluss": 8,
-  "zeit": 0,
+  "zeit": 6,
   "limit": 0
  },
- "count": 73,
+ "count": 74,
  "diagnostics": [
   "Cookies nach Seed: SCDID_S",
-  "Suche «E-Procurement»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «Portallösung»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «Abrechnungslösung»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «Lohnverarbeitung»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «E-Procurement»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Wiederholt: 4 Suchen, weiterhin fehlgeschlagen: E-Procurement"
+  "Suche «ERP»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «ERP-System»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «CRM»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Vertriebslösung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «SuccessFactors»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Datasphere»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Fiori»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «AMS»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Instandhaltung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Schuladministration»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Testmanagement»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Wiederholt: 11 Suchen, weiterhin fehlgeschlagen: keine",
+  "Details 48550: URLError bei /publications/v1/project/14b1170f-e013-4d6d-89b9-b4dcecc268d8/publication-details/25d4209f-c892-49f3-a19d-af41a5a6b29c: <urlopen error [Errno 111] Connection refused>"
  ],
  "rejected": [
   {
@@ -165,11 +172,6 @@
    "title": "(26079) 609 IT-DL in Bereichen Plattform-, Middleware-, Automationsservices & Integration",
    "score": 2,
    "why": " | CPV 72000000"
-  },
-  {
-   "title": "Schiesslärmimmissionsmanagement (SLIM)",
-   "score": 2,
-   "why": " | CPV 72000000,90742000"
   },
   {
    "title": "Ausschreibung Digitales Netz - GIS, Netzberechnung, Niederspannungsleitsystem",
@@ -192,9 +194,9 @@
    "why": " | CPV 48000000,72000000"
   },
   {
-   "title": "CAFM Software",
+   "title": "Schiesslärmimmissionsmanagement (SLIM)",
    "score": 2,
-   "why": " | CPV 48420000"
+   "why": " | CPV 72000000,90742000"
   },
   {
    "title": "AO – tpg – Fourniture et intégration d’une solution de gestion des accès privilégiés (PAM)",
@@ -205,11 +207,6 @@
    "title": "(25169) 506 Alertswiss Web 3.0",
    "score": 2,
    "why": " | CPV 48000000,72000000,72200000"
-  },
-  {
-   "title": "(26112) 609 Dienstleistungen zu Red Hat Produkten",
-   "score": 2,
-   "why": " | CPV 72000000"
   },
   {
    "title": "ggst.sz Neue Applikation Grundstückgewinnsteuer",
@@ -240,6 +237,11 @@
    "title": "Limmi.ch: Beschaffung einer Patienten- und Zuweiserportallösung",
    "score": 2,
    "why": " | CPV 72000000"
+  },
+  {
+   "title": "CAFM Software",
+   "score": 2,
+   "why": " | CPV 48420000"
   },
   {
    "title": "(26009) 785 IT-Dienstleistungen ISCeco 2027 - 2031",
@@ -275,6 +277,11 @@
    "title": "Renouvellement du contrat EA (Enterprise Agreement) de Microsoft",
    "score": 2,
    "why": " | CPV 48000000"
+  },
+  {
+   "title": "(26112) 609 Dienstleistungen zu Red Hat Produkten",
+   "score": 2,
+   "why": " | CPV 72000000"
   },
   {
    "title": "Leitsystem für TGB",
@@ -372,9 +379,9 @@
    "why": " | CPV 72200000,72260000"
   },
   {
-   "title": "Beschaffung eines Belegungsmesssystems für universitäre Räumlichkeiten (BMS-UniBE)",
-   "score": 0,
-   "why": "Haupt-CPV 35120000 ausserhalb Software/Beratung"
+   "title": "IT-Beratungs- und Umsetzungsleistungen",
+   "score": 1,
+   "why": ""
   },
   {
    "title": "Serviceunterstützung Messaging und SQL",
@@ -382,9 +389,9 @@
    "why": "«Infrastruktur» im Titel ohne SAP-/ERP-Bezug"
   },
   {
-   "title": "(26031) 402 Einführungskommunikation e-ID und swiyu Ökosystem",
+   "title": "Beschaffung eines Belegungsmesssystems für universitäre Räumlichkeiten (BMS-UniBE)",
    "score": 0,
-   "why": "Haupt-CPV 79341100 ausserhalb Software/Beratung"
+   "why": "Haupt-CPV 35120000 ausserhalb Software/Beratung"
   },
   {
    "title": "Rahmenverträge Dienstleister ICT-Consulting",
@@ -395,6 +402,11 @@
    "title": "Bauherrenvertretung & Projektsteuerung neuer Hauptsitz SZU / neue Instandhaltungsanlage",
    "score": 0,
    "why": "Haupt-CPV 71000000 ausserhalb Software/Beratung"
+  },
+  {
+   "title": "(26031) 402 Einführungskommunikation e-ID und swiyu Ökosystem",
+   "score": 0,
+   "why": "Haupt-CPV 79341100 ausserhalb Software/Beratung"
   },
   {
    "title": "DHCP, DNS, IP-Adressmanagement (DDI)",
@@ -457,11 +469,6 @@
    "why": "Haupt-CPV 71000000 ausserhalb Software/Beratung"
   },
   {
-   "title": "RV Server, Zubehör und Zusatzservices",
-   "score": 0,
-   "why": "Haupt-CPV 48820000 (Hardware)"
-  },
-  {
    "title": "Nachführung IVS-Bundesinventar: IVS-Umsetzungsvorbereitung",
    "score": 0,
    "why": "Haupt-CPV 92522000 ausserhalb Software/Beratung"
@@ -500,6 +507,11 @@
    "title": "Ganzer Kanton, Instandhaltung / Störungsbehebung, Verkehszählstellen (MIV+Velo)",
    "score": 0,
    "why": "Haupt-CPV 50410000 ausserhalb Software/Beratung"
+  },
+  {
+   "title": "RV Server, Zubehör und Zusatzservices",
+   "score": 0,
+   "why": "Haupt-CPV 48820000 (Hardware)"
   },
   {
    "title": "HUG_PRESTATIONS DE CODAGE MÉDICAL",
@@ -545,11 +557,6 @@
    "title": "Kampagne E-Trendfahrzeuge",
    "score": 0,
    "why": "Haupt-CPV 79340000 ausserhalb Software/Beratung"
-  },
-  {
-   "title": "PRINTING@Neuenhof",
-   "score": 0,
-   "why": "Haupt-CPV 51500000 ausserhalb Software/Beratung"
   }
  ],
  "items": [
@@ -1129,6 +1136,61 @@
    },
    "url": "https://www.simap.ch/de/project-detail/2ca4b7c0-eeb4-4d14-91ca-500e8e5f6a25",
    "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 3014\n      name: Identitas AG\n      url: https://www.identitas.ch\n      street: Adamstrasse 6\n      city: Bern\n    procurementRecipientAddress:\n      postalCode: 3014\n      name: Identitas AG\n      url: https://www.identitas.ch\n      street: Adamstrasse 6\n      city: Bern\n    title: ERP-Lösung Identitas AG\n    documentsLanguages:\n      - de\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n      - fr\n      - it\n    offerTypes:\n      - offer_digital_simap\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: service\n    documentsLanguagesNote: Gem. Art. 21 Abs. 3 lit. b VöB können «Die Ausschreibungsunterlagen überdies nur in einer Amtssprache des Bundes oder in den Fällen nach Artikel 20 in einer anderen Sprache verfasst werden, wenn:\n      …\n      b. die Leistung nicht in verschiedenen Sprachregionen der Schweiz und nicht mit Auswirkungen auf verschiedene Sprachregionen der Schweiz zu erbringen ist.»\n  procurement:\n    orderDescription: Mit der vorliegenden Ausschreibung wird eine leistungsfähige Anbieterin evaluiert, die die neue ERP-Lösung (Open Source oder Closed Source) im SaaS-Modell bereitstellt und nach der erfolgreichen Produktivsetzung über die gesamte Vertragslaufzeit die Wartung, den Support, den Betrieb sowie allfällige Weiterentwicklungen sicherstellen kann.\n    processType: open\n    orderType: service\n    orderAddressOnlyDescription: yes\n    orderAddressDescription: Die Leistungen sind grundsätzlich bei der Identitas AG in Bern sowie an den Standorten der Anbieterin zu erbringen.\n    executionDeadlineType: date_time\n    executionPeriod:\n      dateRange:\n        - 2027-06-01\n        - 2038-12-31\n    variants: no\n    partialOffers: no\n    contractDeadlineType: date_time\n    contractPeriod:\n      dateRange:\n        - 2027-06-01\n        - 2038-12-31\n    canContractBeExtended: no\n    options: yes\n    optionsNote: OP01: Nutzung der ERP-Lösung (SaaS) für weitere 5 Jahre im Leistungszeitraum 01.01.2034 – 31.12.2038\n      \n      OP02: Life Cycle Unterstützung ERP-Lösung im Leistungszeitraum 01.06.2027 – 31.12.2038\n      \n      OP03: Nutzung oder Bezug von zusätzlichen Funktionserweiterungen oder Zusatzprodukten zur ERP-Lösung im Leistungszeitraum 01.01.2029 – 31.12.2038\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: yes\n    processType: open\n    orderType: service\n    termsOfBusiness: Allgemeine Geschäftsbedingungen Digitale Verwaltung Schweiz für IKT-Leistungen, Ausgabe 2025\n    includedCosts: Der Gesamtpreis ist in CHF (exkl. MWST) anzugeben. Sämtliche Spesen und Nebenkosten sind in den Preisen enthalten. Reisezeiten werden nicht separat vergütet und sind ebenfalls in den Preisen einzurechnen.\n    securityDeposits: Keine\n    otherRequirements: Geheimhaltung\n      Die Parteien behandeln alle Tatsachen und Informationen vertraulich, die weder offenkundig noch allgemein zugänglich sind. Im Zweifelsfall sind Tatsachen und Informationen vertraulich zu behandeln. Die Parteien verpflichten sich, alle wirtschaftlich zumutbaren sowie technisch und organisatorisch möglichen Vorkehrungen zu treffen, damit vertrauliche Tatsachen und Informationen gegen den Zugang und die Kenntnisnahme durch Unbefugte wirksam geschützt sind.\n      Ohne schriftliche Einwilligung der Auftraggeberin darf die Anbieterin mit der Tatsache, dass eine Zusammenarbeit mit der Auftraggeberin besteht oder bestand, nicht werben und die Auftraggeberin auch nicht als Referenz angeben.\n      Die Parteien überbinden die Geheimhaltungspflicht auf ihre Mitarbeitenden, Subunternehmer, Unterlieferanten sowie weitere beigezogene Dritte.\n      \n      Integritätsklausel\n      Die Anbieterin und die Auftraggeberin verpflichten sich, alle erforderlichen Massnahmen zur Vermeidung von Korruption zu ergreifen, so dass insbesondere keine Zuwendungen oder andere Vorteile angeboten oder angenommen werden. \n      Bei Missachtung der Integritätsklausel hat die Anbieterin der Auftraggeberin eine Konventionalstrafe zu bezahlen. Diese beträgt 10 % der Vertragssumme, mindestens CHF 3 000 pro Verstoss. \n      Die Anbieterin nimmt zur Kenntnis, dass ein Verstoss gegen die Integritätsklausel in der Regel zur Aufhebung des Zuschlags sowie zu einer vorzeitigen Vertragsauflösung aus wichtigen Gründen durch die Auftraggeberin führt.\n      \n      Rückgabe Unterlagen\n      Sämtliche im Zusammenhang mit dieser Ausschreibung der Identitas AG fristgerecht zugestellten Unterlagen verbleiben nach dem Abgabetermin im Eigentum der Identitas AG und werden nicht zurückgegeben. Die Unterlagen werden seitens Identitas AG vertraulich behandelt.\n      \n      Entschädigungen\n      Für die Erstellung und Einreichung der Angebote werden keine Entschädigungen geleistet.\n      Durch die Teilnahme an der Ausschreibung entstehen den Anbieterinnen keinerlei Rechte auf Ausführung von Leistungen und/oder Vergütungen jedweder Art.\n    remediesNotice: Gegen diese Verfügung kann gemäss Art. 56 Abs. 1 des Bundesgesetzes über das öffentliche Beschaffungswesen (BöB) innert 20 Tagen seit Eröffnung schriftlich Beschwerde beim Bundesverwaltungsgericht, Postfach, 9023 St. Gallen, erhoben werden. Die Beschwerde ist im Doppel einzureichen und hat die Begehren, deren Begründung mit Angabe der Beweismittel sowie die Unterschrift der beschwerdeführenden Person oder ihrer Vertretung zu enthalten. Eine Kopie der vorliegenden Verfügung und vorhandene Beweismittel sind beizulegen.\n      Die Bestimmungen des Verwaltungsverfahrensgesetzes (VwVG) über den Fristenstillstand finden gemäss Art. 56 Abs. 2 BöB keine Anwendung.\n  dates:\n    qnaRoundSourceType: simap\n \n  [… gekürzt]"
+  },
+  {
+   "id": "1da334d3-602e-4767-bfef-bdf70bcabffa",
+   "nr": "47731",
+   "title": "Beschaffung externe Unterstützung Digitalisierungsprojekte",
+   "office": "Stadt Luzern, Finanzdirektion, Zentrale Informatikdienste",
+   "date": "2026-12-02",
+   "type": "advance_notice",
+   "process": "open",
+   "deadline": null,
+   "cpv": [
+    "72000000",
+    "75000000",
+    "79000000"
+   ],
+   "score": 7,
+   "hits": [
+    "Digitalisierung (Titel)"
+   ],
+   "fields": {
+    "gegenstand": "Die Stadt Luzern verfolgt die Vision einer Smart City und setzt dazu in verschiedenen Abteilungen Digitalisierungsprojekte um. Für die Planung und Umsetzung ihrer Projekte benötigt sie bei Bedarf externe Unterstützung. Die bestehenden Rahmenverträge für diese Dienstleistungen laufen Ende 2027 aus. Auf eine Verlängerung wird verzichtet. Mit der geplanten Ausschreibung will die Stadt Luzern Vertragspartnerinnen für externe Projektmanagementleistungen ab 2028 gewinnen. Die Beschaffung ist in mehrere Lose gegliedert und umfasst Leistungen in den Bereichen Projektleitung, Business Analyse, Projektunterstützung und GIS-Projektleitung. Die Publikation der Ausschreibung im offenen Verfahren ist für das erste Quartal 2027 vorgesehen. Die verbindlichen Fristen und Formvorschriften werden mit den Ausschreibungsunterlagen bekannt gegeben. Ziel dieser Vorankündigung ist es, potenzielle Anbieterinnen frühzeitig über die bevorstehende Ausschreibung zu informieren. So können sie bei Interesse die erforderlichen Ressourcen rechtzeitig planen und bereitstellen. Eine Änderung der hier vorangekündigten Inhalte und der Termine bleibt vorbehalten. Massgeblich ist allein die spätere Ausschreibung. Diese…",
+    "eignung": "",
+    "zuschlag": "",
+    "lose": "Los 1: Projektleitung; Los 2: Projektleitung mit Business Analyse; Los 3: Fachperson Business Analyse; Los 4: Projektunterstützung; Los 5: Projektleitung GIS",
+    "verfahren": "offen"
+   },
+   "url": "https://www.simap.ch/de/project-detail/1da334d3-602e-4767-bfef-bdf70bcabffa",
+   "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    procOfficeAddress:\n      postalCode: 6015\n      name: Stadt Luzern, Finanzdirektion, Zentrale Informatikdienste\n      street: Ruopigenplatz 1\n      city: Luzern\n    procurementRecipientAddress:\n      postalCode: 6002\n      name: Stadt Luzern, vertreten durch die Finanzdirektion\n      street: Hirschengraben 17\n      city: Luzern\n    title: Beschaffung externe Unterstützung Digitalisierungsprojekte\n    documentsLanguages:\n      - de\n    documentsSourceType: documents_source_simap\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: service\n    documentsSourceNote: Es sind keine Vorankündigungsunterlagen verfügbar.\n  procurement:\n    orderDescription: Die Stadt Luzern verfolgt die Vision einer Smart City und setzt dazu in verschiedenen Abteilungen Digitalisierungsprojekte um. Für die Planung und Umsetzung ihrer Projekte benötigt sie bei Bedarf externe Unterstützung.\n       \n      Die bestehenden Rahmenverträge für diese Dienstleistungen laufen Ende 2027 aus. Auf eine Verlängerung wird verzichtet. Mit der geplanten Ausschreibung will die Stadt Luzern Vertragspartnerinnen für externe Projektmanagementleistungen ab 2028 gewinnen. Die Beschaffung ist in mehrere Lose gegliedert und umfasst Leistungen in den Bereichen Projektleitung, Business Analyse, Projektunterstützung und GIS-Projektleitung.\n       \n      Die Publikation der Ausschreibung im offenen Verfahren ist für das erste Quartal 2027 vorgesehen. Die verbindlichen Fristen und Formvorschriften werden mit den Ausschreibungsunterlagen bekannt gegeben.\n       \n      Ziel dieser Vorankündigung ist es, potenzielle Anbieterinnen frühzeitig über die bevorstehende Ausschreibung zu informieren. So können sie bei Interesse die erforderlichen Ressourcen rechtzeitig planen und bereitstellen.\n       \n      Eine Änderung der hier vorangekündigten Inhalte und der Termine bleibt vorbehalten. Massgeblich ist allein die spätere Ausschreibung.\n       \n      Diese Vorankündigung dient nicht zur Verkürzung der Angebotsfrist.\n    processType: open\n    orderType: service\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: not_specified\n    consortiumAllowed: not_specified\n    consortiumMultiApplicationAllowed: not_specified\n    subContractorAllowed: not_specified\n    subContractorMultiApplicationAllowed: not_specified\n    processType: open\n    orderType: service\n  dates:\n    qnaRoundSourceType: no_qna_rounds\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: no\n    processType: open\n    orderType: service\n    publicationDate: 2026-12-02\n    offerValidityDeadlineDays: 180\n  type: advance_notice\n  projectType: tender\n  lots:\n    - additionalCpvCodes:\n        - code: 75000000\n          label: Dienstleistungen der öffentlichen Verwaltung, Verteidigung und Sozialversicherung\n        - code: 79000000\n          label: Dienstleistungen für Unternehmen: Recht, Marketing, Consulting, Einstellungen, Druck und Sicherheit\n      lotNumber: 1\n      title: Projektleitung\n      projectSubType: service\n      orderDescription: Externe Projektleitung\n      qualificationCriteriaInDocuments: not_specified\n      awardCriteriaSelection: not_specified\n      weightedQualificationCriteriaInDocuments: no\n      processType: open\n      orderType: service\n      orderAddressOnlyDescription: not_specified\n      executionDeadlineType: not_specified\n      variants: not_specified\n      partialOffers: not_specified\n      contractDeadlineType: not_specified\n      canContractBeExtended: yes\n      options: not_specified\n    - additionalCpvCodes:\n        - code: 75000000\n          label: Dienstleistungen der öffentlichen Verwaltung, Verteidigung und Sozialversicherung\n        - code: 79000000\n          label: Dienstleistungen für Unternehmen: Recht, Marketing, Consulting, Einstellungen, Druck und Sicherheit\n      lotNumber: 2\n      title: Projektleitung mit Business Analyse\n      projectSubType: service\n      orderDescription: Externe Projektleitung, bei denen dieselbe Person auch die Aufgaben der Business Analyse übernimmt.\n      qualificationCriteriaInDocuments: not_specified\n      awardCriteriaSelection: not_specified\n      weightedQualificationCriteriaInDocuments: no\n      processType: open\n      orderType: service\n      orderAddressOnlyDescription: not_specified\n      executionDeadlineType: not_specified\n      variants: not_specified\n      partialOffers: not_specified\n      contractDeadlineType: not_specified\n      canContractBeExtended: yes\n      options: not_specified\n    - additionalCpvCodes:\n        - code: 75000000\n          label: Dienstleistungen der öffentlichen Verwaltung, Verteidigung und Sozialversicherung\n        - code: 79000000\n          label: Dienstleistungen für Unternehmen: Recht, Marketing, Consulting, Einstellungen, Druck und Sicherheit\n      lotNumber: 3\n      title: Fachperson Business Analyse\n      projectSubType: service\n      orderDescription: Externe Business Analyse\n      qualificationCriteriaInDocuments: not_specified\n      awardCriteriaSelection: not_specified\n      weightedQualificationCriteriaInDocuments: no\n      processType: open\n      orderType: service\n      orderAddressOnlyDescription: not_specified\n      executionDeadlineType: not_specified\n      variants: not_specified\n      partialOffers: not_specified\n      contractDeadlineType: not_specified\n      canContractBeExtended: yes\n      options: not_specified\n    - additionalCpvCodes:\n        - code: 75000000\n          label: Dienstleistungen der öffentlichen Verwaltung, Verteidigung und Sozialversicherung\n        - code: 79000000\n          label: Dienstleistungen für Unternehmen: Recht, Marketing, Consulting, Einstellungen, Druck und Sicherheit\n      lotNumber: 4\n      title: Projektunterstützung\n      projectSubType: service\n      orderDescription: Organisatorische und administrative Projektunterstüt\n  [… gekürzt]"
+  },
+  {
+   "id": "b5f23305-a5a8-4ffc-a4c9-5f44275fe8da",
+   "nr": "43348",
+   "title": "Extended Workbench - Dienstleistungen SAP-Business Intelligence",
+   "office": "Universitätsspital Zürich",
+   "date": "2026-12-02",
+   "type": "award",
+   "process": "open",
+   "deadline": null,
+   "cpv": [
+    "72227000",
+    "72260000"
+   ],
+   "score": 7,
+   "hits": [
+    "SAP (Titel)"
+   ],
+   "fields": {
+    "gegenstand": "Gegenstand dieser Ausschreibung ist die Versorgung des Universitätsspitals Zürich mit Dienstleistungen verschiedener Profile im SAP BI-Umfeld. Es werden drei Partner gesucht die spezialisierte Fachkräfte bei sich angestellt haben und keine Personalvermittler. Die Beschaffung von SAP-Dienstleistungen erfolgt über mehrere, thematisch getrennte Ausschreibungsverfahren.",
+    "eignung": "",
+    "zuschlag": "",
+    "lose": "",
+    "verfahren": "offen"
+   },
+   "url": "https://www.simap.ch/de/project-detail/b5f23305-a5a8-4ffc-a4c9-5f44275fe8da",
+   "text": "\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: Gegenstand dieser Ausschreibung ist die Versorgung des Universitätsspitals Zürich mit Dienstleistungen verschiedener Profile im SAP BI-Umfeld.\n      Es werden drei Partner gesucht die spezialisierte Fachkräfte bei sich angestellt haben und keine Personalvermittler.\n      \n      Die Beschaffung von SAP-Dienstleistungen erfolgt über mehrere, thematisch getrennte Ausschreibungsverfahren.\n    additionalCpvCodes:\n      - code: 72260000\n        label: Dienstleistungen in Verbindung mit Software\n    cpvCode:\n      code: 72227000\n      label: Beratung im Bereich Software-Integration\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 8091\n      name: Universitätsspital Zürich\n      contactPerson: Bürgler, Patrick\n      street: Rämistrasse\n      city: Zürich\n    procurementRecipientAddress:\n      postalCode: 8091\n      name: Universitätsspital Zürich\n      contactPerson: Bürgler, Patrick\n      street: Rämistrasse\n      city: Zürich\n    title: Extended Workbench - Dienstleistungen SAP-Business Intelligence\n    stateContractArea: ja\n  decision:\n    awardDecisionWithJustification: ja\n    vendors:\n      - vendorName: NOVO Business Consultants AG\n        vendorAddress:\n          street: Gutenbergstrasse 50\n          city: Bern\n          postalCode: 3011\n        price:\n          currency: chf\n          price: 2700000.0\n          vatType: no_vat\n      - vendorName: NTT DATA Business Solutions AG\n        vendorAddress:\n          street: The Circle 62\n          city: Zürich\n          postalCode: 8058\n        price:\n          currency: chf\n          price: 2362500.0\n          vatType: no_vat\n      - vendorName: s-peers AG\n        vendorAddress:\n          street: Lohstampfestrasse 11\n          city: Tägerwilen\n          postalCode: 8274\n        price:\n          currency: chf\n          price: 2227500.0\n          vatType: no_vat\n    numberOfSubmissions: 11\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-12-01\n    awardDecisionJustification: Die Vergabe erfolgt an die drei vorteilhaftesten Angebote gemäss Zuschlagskriterien.\n    remediesNotice: Gegen diese Verfügung kann innert 20 Tagen, von der Publikation an gerechnet, beim Verwaltungsgericht des Kantons Zürich, Postfach, 8090 Zürich, schriftlich Beschwerde eingereicht werden. Die Beschwerdeschrift ist im Doppel einzureichen. Sie muss einen Antrag und dessen Begründung enthalten. Die angefochtene Verfügung ist beizulegen. Die angerufenen Beweismittel sind genau zu bezeichnen und, soweit möglich, beizulegen.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    publicationNumber: 43348-01\n    publicationDate: 2026-09-01\n  base:\n    title: Extended Workbench - Dienstleistungen SAP-Business Intelligence\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: award\n    publicationNumber: 43348-02\n    publicationDate: 2026-12-02\n    creationLanguage: de\n    projectNumber: 43348"
   },
   {
    "id": "ef61a40f-3014-4317-ab9b-7f2a11e96241",
@@ -2203,32 +2265,6 @@
    },
    "url": "https://www.simap.ch/de/project-detail/e244b250-40d4-4d09-9639-296ef07ff814",
    "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 8090\n      name: Kanton Zürich\n      street: Walcheplatz 1\n      city: Zürich\n    title: E-Learning Bibliothek\n    documentsLanguages:\n      - de\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n    offerTypes:\n      - offer_digital_simap\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: service\n  procurement:\n    orderDescription: Mit der vorliegenden Ausschreibung soll eine E-Learning Bibliothek beschafft werden, die das bestehende Lern- und Weiterbildungsangebot gezielt um kleinformatige, zeit- und ortsunabhängig nutzbare Lernformate wie E-Learnings, Videos, Podcasts oder weitere digitale Lernformate ergänzt.\n    processType: open\n    orderType: service\n    additionalCpvCodes:\n      - code: 80420000\n        label: E-Learning\n    orderAddressOnlyDescription: no\n    executionDeadlineType: not_specified\n    executionNote: Bedingungen in den Dokumenten\n    variants: no\n    partialOffers: no\n    orderAddress:\n      postalCode: 8090\n      city: Zürich\n    contractDeadlineType: days_after\n    contractDays: 30\n    canContractBeExtended: no\n    options: no\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: yes\n    processType: open\n    orderType: service\n    remediesNotice: Gegen diese Ausschreibung kann innert 20 Tagen, von der Publikation an gerechnet, beim Verwaltungsgericht des Kantons Zürich, Freischützgasse 1, Postfach, 8090 Zürich, schriftlich Beschwerde eingereicht werden. Die Beschwerdeschrift ist im Doppel einzureichen. Sie muss einen Antrag und dessen Begründung enthalten. Die angefochtene Ausschreibung ist beizulegen. Die angerufenen Beweismittel sind genau zu bezeichnen und, soweit möglich, beizulegen.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: no\n    qnas:\n      - date: 2026-11-24\n    processType: open\n    orderType: service\n    publicationDate: 2026-11-10\n    offerDeadline: 2026-12-22T12:00:00+01:00\n    offerValidityDeadlineDays: 180\n    offerOpening:\n      dateTime: 2026-12-22T00:00:00+01:00\n      ignoreTime: ja\n  type: tender\n  projectType: tender\n  criteria:\n    qualificationCriteriaInDocuments: yes\n    awardCriteriaSelection: criteria_in_documents\n    processType: open\n    orderType: service\n  base:\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    orderType: service\n    publicationTed: ja\n    title: E-Learning Bibliothek\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: tender\n    publicationNumber: 44163-01\n    publicationDate: 2026-11-10\n    creationLanguage: de\n    translationLanguages:\n      - language: fr\n        type: summary\n    projectNumber: 44163\n  hasProjectDocuments: ja"
-  },
-  {
-   "id": "309b3130-eed5-4559-94f5-ed19d34d7f91",
-   "nr": "46179",
-   "title": "Acquisition d’un système de gestion de la charge (SGC/CMS)",
-   "office": "MBC Transports de la région Morges Bière Cossonay SA - Service Achats",
-   "date": "2026-11-10",
-   "type": "tender",
-   "process": "open",
-   "deadline": "2026-12-01T13:00:00+01:00",
-   "cpv": [
-    "48150000",
-    "71314200",
-    "71314300"
-   ],
-   "score": 3,
-   "hits": [],
-   "fields": {
-    "gegenstand": "La Solution de Gestion de la Charge (SGC) constitue l'élément central de pilotage des opérations de recharge des véhicules électriques de movodis. Elle devra s'interfacer avec les infrastructures de recharge des différents sites d'exploitation ainsi qu'avec les systèmes d'information de movodis et de ses filiales. La solution assurera notamment les fonctions de : · planification des sessions de recharge ; · pilotage et contrôle des infrastructures de recharge ; · allocation dynamique de la puissance disponible ; · optimisation énergétique et opérationnelle ; · supervision en temps réel des équipements et des opérations ; · gestion des alarmes et événements ; · gestion des utilisateurs et des droits d'accès ; · production de rapports, de statistiques et d'indicateurs de performance. La solution devra permettre une gestion centralisée de l'ensemble des sites actuels et futurs exploités par movodis, tout en tenant compte des contraintes d'exploitation, des besoins énergétiques des véhicules et des capacités des infrastructures électriques disponibles.",
-    "eignung": "gemäss Ausschreibungsunterlagen",
-    "zuschlag": "gemäss Ausschreibungsunterlagen",
-    "lose": "",
-    "verfahren": "offen"
-   },
-   "url": "https://www.simap.ch/de/project-detail/309b3130-eed5-4559-94f5-ed19d34d7f91",
-   "text": "\n  project-info:\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 1110\n      name: MBC Transports de la région Morges Bière Cossonay SA - Service Achats\n      street: Av. de la Gottaz 28\n      city: Morges 2\n    procurementRecipientAddress:\n      name: movodis SA\n    title: Acquisition d’un système de gestion de la charge (SGC/CMS)\n    documentsLanguages:\n      - fr\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - fr\n    offerTypes:\n      - offer_digital_simap\n    publicationLanguages:\n      - fr\n    processType: open\n    orderType: supply\n  procurement:\n    orderDescription: La Solution de Gestion de la Charge (SGC) constitue l'élément central de pilotage des opérations de recharge des véhicules électriques de movodis.\n      Elle devra s'interfacer avec les infrastructures de recharge des différents sites d'exploitation ainsi qu'avec les systèmes d'information de movodis et de ses filiales. La solution assurera notamment les fonctions de :\n      ·       planification des sessions de recharge ;\n      ·       pilotage et contrôle des infrastructures de recharge ;\n      ·       allocation dynamique de la puissance disponible ;\n      ·       optimisation énergétique et opérationnelle ;\n      ·       supervision en temps réel des équipements et des opérations ;\n      ·       gestion des alarmes et événements ;\n      ·       gestion des utilisateurs et des droits d'accès ;\n      ·       production de rapports, de statistiques et d'indicateurs de performance.\n      La solution devra permettre une gestion centralisée de l'ensemble des sites actuels et futurs exploités par movodis, tout en tenant compte des contraintes d'exploitation, des besoins énergétiques des véhicules et des capacités des infrastructures électriques disponibles.\n    processType: open\n    orderType: supply\n    additionalCpvCodes:\n      - code: 71314200\n        label: Verwaltungsdienste für Energieversorgung\n      - code: 71314300\n        label: Beratung im Bereich Energieeinsparung\n    supplyType: buy\n    orderAddressOnlyDescription: yes\n    orderAddressDescription: Canton de Vaud\n    executionDeadlineType: not_specified\n    variants: no\n    partialOffers: no\n    contractDeadlineType: not_specified\n    canContractBeExtended: no\n    options: yes\n    optionsNote: Onglet \"Options\" de l'Annexe_R1 - Montant de l'offre en rapport avec le cahier des charges _SGC\n    cpvCode:\n      code: 48150000\n      label: Softwarepaket für die Industrieprozesssteuerung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: yes\n    processType: open\n    orderType: supply\n    remediesNotice: Le présent appel d’offres peut faire l’objet d’un recours à la Cour de droit administratif et public du Tribunal cantonal, Route du Signal 8 (Palais de Justice de l’Hermitage), 1014 Lausanne, dans les vingt jours dès sa notification par publication ; le recours doit être signé et indiquer les conclusions et ses motifs. La décision attaquée est jointe au recours.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: no\n    qnas:\n      - date: 2026-11-19\n    processType: open\n    orderType: supply\n    publicationDate: 2026-11-10\n    offerDeadline: 2026-12-01T13:00:00+01:00\n    offerValidityDeadlineDays: 365\n  type: tender\n  projectType: tender\n  criteria:\n    qualificationCriteriaInDocuments: yes\n    awardCriteriaSelection: criteria_in_documents\n    processType: open\n    orderType: supply\n  base:\n    cpvCode:\n      code: 48150000\n      label: Softwarepaket für die Industrieprozesssteuerung\n    orderType: supply\n    publicationTed: ja\n    title: Acquisition d’un système de gestion de la charge (SGC/CMS)\n    projectType: tender\n    processType: open\n    lotsType: without\n    type: tender\n    publicationNumber: 46179-01\n    publicationDate: 2026-11-10\n    creationLanguage: fr\n    projectNumber: 46179\n  hasProjectDocuments: ja"
   },
   {
    "id": "659c9e27-1472-4fbf-b304-f111d23e3f85",
