@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02T06:18:18+00:00",
- "since": "2026-11-02",
+ "generatedAt": "2026-12-03T08:05:43+00:00",
+ "since": "2026-11-03",
  "keywords": [
   "SAP",
   "S/4HANA",
@@ -70,7 +70,7 @@
   "participant_selection",
   "advance_notice"
  ],
- "candidates": 335,
+ "candidates": 345,
  "searchWords": [
   "SAP",
   "S/4HANA",
@@ -128,34 +128,34 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 1544,
- "detailsCached": 179,
- "detailsLoaded": 2,
+ "durationSec": 1538,
+ "detailsCached": 178,
+ "detailsLoaded": 5,
  "dropped": {
-  "vorab": 126,
-  "cpv": 32,
-  "score": 45,
-  "frist": 5,
+  "vorab": 132,
+  "cpv": 31,
+  "score": 43,
+  "frist": 6,
   "ausschluss": 8,
   "zeit": 6,
   "limit": 0
  },
- "count": 74,
+ "count": 76,
  "diagnostics": [
   "Cookies nach Seed: SCDID_S",
-  "Suche «ERP»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «ERP-System»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «CRM»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Vertriebslösung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «SuccessFactors»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Datasphere»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Fiori»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «AMS»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Instandhaltung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Schuladministration»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Testmanagement»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Wiederholt: 11 Suchen, weiterhin fehlgeschlagen: keine",
-  "Details 48550: URLError bei /publications/v1/project/14b1170f-e013-4d6d-89b9-b4dcecc268d8/publication-details/25d4209f-c892-49f3-a19d-af41a5a6b29c: <urlopen error [Errno 111] Connection refused>"
+  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Ariba»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Order-to-Cash»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «E-Shop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Onlineshop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Fakturierung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Webshop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «E-Commerce»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Immobilienverwaltung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Personaladministration»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Wiederholt: 10 Suchen, weiterhin fehlgeschlagen: BTP",
+  "Details 30239: URLError bei /publications/v1/project/595127cc-c636-4396-b7ab-c54c1c80a8f3/publication-details/191e944a-0df8-4920-934b-d201f80beec7: <urlopen error [Errno 111] Connection refused>"
  ],
  "rejected": [
   {
@@ -167,11 +167,6 @@
    "title": "Beschaffung von digital souveränen schulischen Arbeitsumgebungen für alle Schulen der Schw",
    "score": 2,
    "why": " | CPV 48000000"
-  },
-  {
-   "title": "(26079) 609 IT-DL in Bereichen Plattform-, Middleware-, Automationsservices & Integration",
-   "score": 2,
-   "why": " | CPV 72000000"
   },
   {
    "title": "Ausschreibung Digitales Netz - GIS, Netzberechnung, Niederspannungsleitsystem",
@@ -379,11 +374,6 @@
    "why": " | CPV 72200000,72260000"
   },
   {
-   "title": "IT-Beratungs- und Umsetzungsleistungen",
-   "score": 1,
-   "why": ""
-  },
-  {
    "title": "Serviceunterstützung Messaging und SQL",
    "score": 0,
    "why": "«Infrastruktur» im Titel ohne SAP-/ERP-Bezug"
@@ -399,9 +389,9 @@
    "why": "«Infrastruktur» im Titel ohne SAP-/ERP-Bezug"
   },
   {
-   "title": "Bauherrenvertretung & Projektsteuerung neuer Hauptsitz SZU / neue Instandhaltungsanlage",
+   "title": "Palo Alto Firewalls mit Subscriptions und Support",
    "score": 0,
-   "why": "Haupt-CPV 71000000 ausserhalb Software/Beratung"
+   "why": "Haupt-CPV 32424000 ausserhalb Software/Beratung"
   },
   {
    "title": "(26031) 402 Einführungskommunikation e-ID und swiyu Ökosystem",
@@ -557,6 +547,16 @@
    "title": "Kampagne E-Trendfahrzeuge",
    "score": 0,
    "why": "Haupt-CPV 79340000 ausserhalb Software/Beratung"
+  },
+  {
+   "title": "PRINTING@Neuenhof",
+   "score": 0,
+   "why": "Haupt-CPV 51500000 ausserhalb Software/Beratung"
+  },
+  {
+   "title": "IWB, Server und Virtualisierungs-Infrastruktur",
+   "score": 0,
+   "why": "Haupt-CPV 48800000 (Hardware)"
   }
  ],
  "items": [
@@ -660,6 +660,45 @@
    },
    "url": "https://www.simap.ch/de/project-detail/60d9b89f-dd64-41cd-89ca-3db7c98718ee",
    "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 8090\n      name: Kanton Zürich Finanzdirektion Amt für Informatik\n      street: Waltersbachstrasse 5\n      city: Zürich\n    title: Implementation & Transformation Services\n    documentsLanguages:\n      - de\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n    offerTypes:\n      - offer_digital_simap\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: service\n  procurement:\n    orderDescription: Die Abteilung Business Solutions im Amt für Informatik verantwortet den Betrieb, den Support, die Weiterentwicklung und die kontinuierliche Optimierung einer vielfältigen Applikationslandschaft. Das Aufgabenspektrum umfasst insbesondere die SAP- und SAP-nahen Anwendungen in den Bereichen Finanzen, Logistik, Immobilien, Kliniken und Personal. Damit stellt die Abteilung den zuverlässigen und bedarfsgerechten Betrieb geschäftskritischer Systeme sicher und unterstützt gleichzeitig deren fachliche und technologische Weiterentwicklung.\n      \n      Neben der Sicherstellung des laufenden Applikationsbetriebs ist Business Solutions mit einer zunehmenden Anzahl an Transformationsvorhaben sowie Kundenprojekten konfrontiert. Das Kundensegment von Business Solutions reicht von der Staatskanzlei und Direktionen inkl. deren Ämter über Behörden/ Rechtspflege bis hin zu Selbstständigen Anstalten.\n    processType: open\n    orderType: service\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: yes\n    processType: open\n    orderType: service\n    remediesNotice: Gegen diese Ausschreibung kann innert 20 Tagen, von der Publikation an gerechnet, beim Verwaltungsgericht des Kantons Zürich, Freischützgasse 1, Postfach, 8090 Zürich, schriftlich Beschwerde eingereicht werden. Die Beschwerdeschrift ist im Doppel einzureichen. Sie muss einen Antrag und dessen Begründung enthalten. Die angefochtene Ausschreibung ist beizulegen. Die angerufenen Beweismittel sind genau zu bezeichnen und, soweit möglich, beizulegen.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: days_after\n    offerValidityNotes: Die Angebote sind für sechs (6) Monate ab Schlusstermin für den Eingang der Angebote verbindlich. Im Fall eines Beschwerdeverfahrens verlängert sich die Gültigkeit um die Dauer des Beschwerdeverfahrens zuzüglich ein (1) Monat.\n    publicOfferOpening: no\n    qnas:\n      - date: 2026-11-29\n    processType: open\n    orderType: service\n    publicationDate: 2026-11-13\n    offerDeadline: 2027-01-11T11:00:00+01:00\n    offerValidityDeadlineDays: 180\n  type: tender\n  projectType: tender\n  lots:\n    - lotNumber: 1\n      title: SAP Finanzen\n      projectSubType: service\n      orderDescription: Im Los 1 «SAP Finanzen» werden Fachexperten unter anderem im Bereich der SAP-Module FI, CO, AA, SAC gesucht, die die Weiterentwicklung sowie die individuellen Eigenentwicklungen vorantreiben können (siehe Beilage III Los 1).\n      qualificationCriteriaInDocuments: yes\n      awardCriteriaSelection: criteria_in_documents\n      weightedQualificationCriteriaInDocuments: no\n      processType: open\n      orderType: service\n      orderAddressOnlyDescription: no\n      executionDeadlineType: not_specified\n      variants: no\n      partialOffers: no\n      orderAddress:\n        postalCode: 8090\n        city: Zürich\n      contractDeadlineType: not_specified\n      canContractBeExtended: yes\n      options: no\n    - lotNumber: 2\n      title: SAP CM & CX\n      projectSubType: service\n      orderDescription: Für das Los 2 «SAP CM & CX» wird umfassende Fach- und Umsetzungsexpertise für SAP S/4HANA for Customer Management und SAP Service Cloud V2 benötigt. Der Schwerpunkt liegt auf Architektur, Business Analyse, Beratung, Projektleitung, Support, Entwicklung sowie Integration mit SAP-Modulen (SD, MM, FI/CO, PSCD) und angebundenen Drittsystemen über SAP Cloud Platform Integration (CPI). Die zentralen Verwaltungsprozesse werden u.a. mit Social Services Management, Case Management, Aktivitäts- und Serviceauftragsmanagement abgebildet.\n      qualificationCriteriaInDocuments: yes\n      awardCriteriaSelection: criteria_in_documents\n      weightedQualificationCriteriaInDocuments: no\n      processType: open\n      orderType: service\n      orderAddressOnlyDescription: no\n      executionDeadlineType: not_specified\n      variants: no\n      partialOffers: no\n      orderAddress:\n        postalCode: 8090\n        city: Zürich\n      contractDeadlineType: not_specified\n      canContractBeExtended: yes\n      options: no\n    - lotNumber: 3\n      title: SAP Forderungsmanagement & Rechnungswesen\n      projectSubType: service\n      orderDescription: Im Bereich des öffentlichen Forderungsmanagements und Zahlungsverkehrs (SAP PSCD) wird umfassende Expertise mit Schwerpunkt auf Beratung, Entwicklung und erfolgreicher technischen Umsetzung gesucht. Die Sicherstellung der Geschäftspartnerintegration sowie der durchgängigen Integration von PSCD in die Finanz- und Controllingprozesse sind Hauptbestandteile.\n        Im Bereich des SAP Inkasso-, Kassenmanagements, Mahnverfahren, Debitorenbuchhaltung und des Zahlungsverkehrs wird ebenso bei der Beratung, Entwicklung und Implementierung, Unterstützungsleistung gesucht (siehe Beilage III Los 3).\n      qualificationCriteriaInDocuments: yes\n      awardCriteriaSelection: criteria_in_documents\n      weightedQualificationCriteriaInDocuments: no\n      processType: open\n      orderType: service\n      orderAddressOnlyDescription: no\n      executionDeadlineType: not_specified\n      variants: no\n      partialOffers: no\n      orderAddress:\n        postalCode: 8090\n        city: Zürich\n      contractDeadlineType: not\n  [… gekürzt]"
+  },
+  {
+   "id": "14b1170f-e013-4d6d-89b9-b4dcecc268d8",
+   "nr": "48550",
+   "title": "IT-Beratungs- und Umsetzungsleistungen",
+   "office": "Eidgenössische Hochschule für Berufsbildung EHB",
+   "date": "2026-12-02",
+   "type": "tender",
+   "process": "open",
+   "deadline": "2027-01-23T00:00:00+01:00",
+   "cpv": [
+    "72000000",
+    "72220000",
+    "72221000",
+    "72222000",
+    "72224000",
+    "72263000",
+    "72266000",
+    "72590000",
+    "72600000"
+   ],
+   "score": 20,
+   "hits": [
+    "ERP",
+    "progiciel",
+    "CRM",
+    "Künstliche Intelligenz",
+    "Digitalisierung",
+    "Prozessanalyse"
+   ],
+   "fields": {
+    "gegenstand": "Gegenstand der Beschaffung ist der Abschluss von Rahmenverträgen für den Abruf externer IT-Beratungs- und Umsetzungsleistungen für die EHB. Die Leistungen sind in fünf strategische Leistungscluster gegliedert, die je einem Los entsprechen.",
+    "eignung": "",
+    "zuschlag": "",
+    "lose": "Los 1: M365 & Digital Workplace; Los 2: Security & Compliance; Los 3: Infrastruktur; Los 4: Business Applications; Los 5: Cluster-übergreifende Beratungsleistungen",
+    "verfahren": "offen"
+   },
+   "url": "https://www.simap.ch/de/project-detail/14b1170f-e013-4d6d-89b9-b4dcecc268d8",
+   "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    procOfficeAddress:\n      postalCode: 3052\n      name: Eidgenössische Hochschule für Berufsbildung EHB\n      street: Kirchlindachstrasse 79\n      city: Zollikofen\n    title: IT-Beratungs- und Umsetzungsleistungen\n    documentsLanguages:\n      - de\n      - fr\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n      - fr\n      - it\n    offerTypes:\n      - offer_digital_simap\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: service\n    participantLotsLimitationNote: Die Anbietenden können ein Angebot für ein Los, einzelne Lose oder für alle Lose einreichen.\n    documentsLanguagesNote: Die Ausschreibungsunterlagen in der deutschen Sprachversion gelten als verbindliche Referenzfassung.\n  procurement:\n    orderDescription: Gegenstand der Beschaffung ist der Abschluss von Rahmenverträgen für den Abruf externer IT-Beratungs- und Umsetzungsleistungen für die EHB. Die Leistungen sind in fünf strategische Leistungscluster gegliedert, die je einem Los entsprechen.\n    processType: open\n    orderType: service\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: no\n    subContractorMultiApplicationAllowed: no\n    processType: open\n    orderType: service\n    remediesNotice: Gegen diese Verfügung kann gemäss Art. 56 Abs. 1 des Bundesgesetzes über das öffentliche Beschaffungswesen (BöB) innert 20 Tagen seit Eröffnung schriftlich Beschwerde beim Bundesverwaltungsgericht, Postfach, 9023 St. Gallen, erhoben werden. Die Beschwerde ist im Doppel einzureichen und hat die Begehren, deren Begründung mit Angabe der Beweismittel sowie die Unterschrift der beschwerdeführenden Person oder ihrer Vertretung zu enthalten. Eine Kopie der vorliegenden Verfügung und vorhandene Beweismittel sind beizulegen.\n      Die Bestimmungen des Verwaltungsverfahrensgesetzes (VwVG) über den Fristenstillstand finden gemäss Art. 56 Abs. 2 BöB keine Anwendung.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: no\n    qnas:\n      - date: 2026-12-11\n    processType: open\n    orderType: service\n    publicationDate: 2026-12-02\n    offerDeadline: 2027-01-23T00:00:00+01:00\n    offerValidityDeadlineDays: 180\n  type: tender\n  projectType: tender\n  lots:\n    - additionalCpvCodes:\n        - code: 72263000\n          label: Software-Implementierung\n        - code: 72266000\n          label: Software-Beratung\n      lotNumber: 1\n      title: M365 & Digital Workplace\n      projectSubType: service\n      orderDescription: Umfasst Unterstützungsleistungen in den Rollen «Business-Analyst:in», «ICT-Architekt:in», «ICT-System-Ingenieur:in» und «Projektleiter:in» mit Fokus auf Design, Setup bzw. anschliessende Massnahmen für die Einführung (Adoption & Change Management) der\n        - M365-Architektur & M365-Governance: M365-Tenant-Architektur: Mandantenstruktur, Namenskonventionen, Lebenszyklusmanagement (Teams, Sites, Gruppen), Richtlinien und Governance-Rahmen.\n        - SharePoint Online & OneDrive: Informationsarchitektur, Berechtigungskonzepte, Sitestrukturen und Metadatensysteme. Ablösung von klassischen Netzlaufwerken und Dateiablagen. Künstliche Intelligenz (z. B. Copilot, Agents, KI-Anbindung an EHB-Datenbestände).\n        - Information Management, Knowledge Management, Record Management & Dokumentmanagement: Microsoft Purview, Aufbewahrungsrichtlinien.\n        - Microsoft Teams inkl. Teams Telefonie: Teams-Plattform: Kanäle, Governance-Automation, Gastnutzer-Konzepte, Teams Phone sowie Konferenz- und Meeting-Lösungen.\n        - Power Platform (Low-Code): Power Apps, Power Automate und Power BI für die Digitalisierung interner Hochschulprozesse ohne klassische Softwareentwicklung.\n        - Adoption & Change Management: Schulungskonzepte, Train-the-Trainer, Kommunikationsplanung und Nutzerakzeptanz.\n      qualificationCriteriaInDocuments: yes\n      awardCriteriaSelection: criteria_in_documents\n      weightedQualificationCriteriaInDocuments: no\n      processType: open\n      orderType: service\n      orderAddressOnlyDescription: no\n      executionDeadlineType: not_specified\n      variants: no\n      partialOffers: no\n      orderAddress:\n        postalCode: 3052\n        city: Zollikofen\n      contractDeadlineType: not_specified\n      canContractBeExtended: yes\n      canContractBeExtendedNote: Die EHB kann die Laufzeit einseitig, zweimal um 1 Jahr verlängern. Die Gesamtlaufzeit beträgt maximal 5 Jahre.\n      options: no\n    - additionalCpvCodes:\n        - code: 72220000\n          label: Systemberatung und technische Beratung\n        - code: 72590000\n          label: Computer-Fachdienste\n      lotNumber: 2\n      title: Security & Compliance\n      projectSubType: service\n      orderDescription: Umfasst Unterstützungsleistungen in den Rollen «Business-Analyst:in», «ICT-Security-Spezialist:in» und «Projektleiter:in» mit Fokus auf Design, Setup bzw. anschliessende Massnahmen für die Einführung (Adoption & Change Management)\n        - Microsoft Entra ID (Identity): Identity-Management: Entra Connect (AD-Sync), MFA, Conditional Access, Privileged Identity Management (PIM) sowie Gast- und Externe Identitäten.\n        - Endpoint Security & Intune: Geräteverwaltung (MDM/MAM) für hochschuleigene und private Geräte (BYOD): Compliance-Richtlinien, App-Schutz, Konfigurationsprofile und Patch-Management via Microsoft Intune.\n        - Microsoft Purview Information Protection & Compliance: Datenklassifikation gemäss EHB-Vorgaben (kritisch/unkritisch), Vertraulichkeitsbezeichnungen, Data Loss Prevention, eDiscovery, Audit, Insider Risk Management und Compliance Manager (DSG, DSGVO).\n        - Netzwerk- & Mail-Security: Sicherheitslösungen für Netzwerk und E-Mail: Firewall (Palo Alto), DNS-S\n  [… gekürzt]"
   },
   {
    "id": "2812268e-17d6-49a0-bcfa-0186fecc2ab0",
@@ -1627,6 +1666,54 @@
    "text": "\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: Die Matterhorn Gotthard Bahn (MGBahn) – die öffentliche Verkehrsleistungen im Auftrag des Bundes sowie der Kantone Wallis, Uri und Graubünden erbringt – sowie die Gornergrat Bahn AG (GGB) – die touristische Fahrten auf den Gornergrat anbietet – sind Tochtergesellschaften der BVZ Holding AG.\n      Für beide Unternehmen stellt der digitale Vertrieb einen zentralen Verkaufskanal dar. Im Rahmen dieses Projekts wird eine öffentliche Ausschreibung durchgeführt, um einen geeigneten Anbieter für die Bereitstellung einer neuen Backend- und Middleware-Lösung zu evaluieren.\n    additionalCpvCodes:\n      - code: 48480000\n        label: Softwarepaket für Vertrieb, Marketing und Business-Intelligence\n    cpvCode:\n      code: 72232000\n      label: Entwicklung von Transaktionsverarbeitungssoftware und kundenspezifischer Software\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 3900\n      name: Beschaffungsstelle Matterhorn Gotthard Bahn\n      street: Dammweg 80\n      city: Glis\n    procurementRecipientAddress:\n      postalCode: 3900\n      name: BVZ Holding und deren Tochtergesellschaften\n      contactPerson: Kilian Bumann\n      street: Dammweg 80\n      city: Glis\n    title: Digitale Vertriebsplattform MGB/GGB\n    stateContractArea: ja\n    publicationTed: ja\n  decision:\n    awardDecisionWithJustification: ja\n    vendors:\n      - vendorName: Scheidt & Bachmann (Schweiz) GmbH\n        vendorAddress:\n          street: Güterstrasse 5\n          city: Ostermundigen\n          postalCode: 3072\n        price:\n          currency: chf\n          price: 3799715.0\n          vatType: full\n    numberOfSubmissions: 8\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-11-19\n    awardDecisionJustification: Das Angebot erreicht bei der Bewertung anhand der publizierten Zuschlagskriterien die höchste Gesamtpunktzahl und überzeugt insbesondere hinsichtlich Preis, Erfüllung der technischen Anforderungen sowie Vorgehens- und Betriebskonzept. In der Gesamtbewertung stellt es das vorteilhafteste Angebot dar.\n    remediesNotice: Gegen diese Verfügung kann gemäss Art. 56 Abs. 1 des Bundesgesetzes über das öffentliche Beschaffungswesen (BöB) innert 20 Tagen seit Eröffnung schriftlich Beschwerde beim Bundesverwaltungsgericht, Postfach, 9023 St. Gallen, erhoben werden. Die Beschwerde ist im Doppel einzureichen und hat die Begehren, deren Begründung mit Angabe der Beweismittel sowie die Unterschrift der beschwerdeführenden Person oder ihrer Vertretung zu enthalten. Eine Kopie der vorliegenden Verfügung und vorhandene Beweismittel sind beizulegen.\n      Die Bestimmungen des Verwaltungsverfahrensgesetzes (VwVG) über den Fristenstillstand finden gemäss Art. 56 Abs. 2 BöB keine Anwendung.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    publicationNumber: 41398-01\n    publicationDate: 2026-08-01\n  base:\n    publicationTed: ja\n    title: Digitale Vertriebsplattform MGB/GGB\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: award\n    publicationNumber: 41398-02\n    publicationDate: 2026-11-20\n    creationLanguage: de\n    projectNumber: 41398"
   },
   {
+   "id": "46e8fe6a-579c-4e84-833b-c6be2020cbe7",
+   "nr": "35187",
+   "title": "Software-Entwicklungspartner für Applikationen der mobilen Bahnkommunikation ",
+   "office": "SBB AG",
+   "date": "2026-12-03",
+   "type": "tender",
+   "process": "selective",
+   "deadline": "2027-01-08T15:00:00+01:00",
+   "cpv": [
+    "72000000"
+   ],
+   "score": 3,
+   "hits": [],
+   "fields": {
+    "gegenstand": "Im Bereich der mobilen Bahnkommunikation sind rund 10'000 Anwender (Zug‑ und Lokpersonal, Rangierpersonal, Intervention, Elvetino sowie weitere EVU/KTU) mit GSM‑R‑Smart Devices und GSM‑R‑SIM‑Karten ausgerüstet. Es handelt sich um handelsübliche Android‑Smartphones und ‑Tablets, die einerseits funktionale Kommunikationsdienste (Zug‑ und Rangierkommunikation) und andererseits betriebsrelevante Zusatzservices (z. B. Abfahrerlaubnis, ZP‑Nothalt, kundenorientierter Abfahrprozess, FGLM‑App für Fahrstrassenanforderungen) bereitstellen. Die SBB Telecom sucht einen erfahrenen Software‑Entwicklungspartner für die Weiterentwicklung, Wartung und den 3rd‑Level‑Support der bestehenden Applikationen im Umfeld der GSM-R Bahnkommunikation. Die Umsetzung erfolgt in enger Zusammenarbeit mit SBB Telecom / DSO CNS. Umfang und relevante Applikationen (Auszug) - GSM‑R Service App (Android): Funktionale Anmeldung, Presence‑Abfrage etc. für Zug‑ und Rangierkommunikation (GSM‑R) - Abfahrerlaubnis App (Android): Zugs-Abfertigung via SMS/IP - Kundenorientierter Abfahrprozess (Android): Neue App‑Lösung nach neuem Abfahrprozess - RACO Dialer App (Android): Rangierkommunikation mit Steuerung eines Handmonofons …",
+    "eignung": "EK 1 - Service Erbringung in der Schweiz; EK 2.1 - Hinreichende Fachkompetenz und Erfahrung zur Auftragserfüllung; EK 2.2 - Erfahrung in Entwickeln nach CENELEC EN 50128 oder neu EN 50716; EK 3 - Vertraulichkeitserklärung einseitig verpflichtend für Anbieterinnen im Beschaffungsverfahren; EK 4 - Genügende wirtschaftliche Leistungsfähigkeit",
+    "zuschlag": "gemäss Ausschreibungsunterlagen (Die Bekanntgabe, Prüfung und Bewertung der Zuschlagskriterien erfolgen erst im Rahmen der Angebotsphase.)",
+    "lose": "",
+    "verfahren": "selektiv"
+   },
+   "url": "https://www.simap.ch/de/project-detail/46e8fe6a-579c-4e84-833b-c6be2020cbe7",
+   "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    procOfficeAddress:\n      postalCode: 3000\n      name: SBB AG\n      street: Hilfikerstrasse 3\n      city: Bern\n    title: Software-Entwicklungspartner für Applikationen der mobilen Bahnkommunikation\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n      - fr\n      - it\n    offerTypes:\n      - offer_digital_external_platform\n    publicationLanguages:\n      - de\n      - fr\n    processType: selective\n    orderType: service\n    participantLimitation: 3\n    offerSpecificNote: Die Anbieterinnen beantragen den Zugang zum Beschaffungsereignis auf SAP Ariba mit dem Formular„Teilnahme an öffentlicher Ausschreibung (SIMAP)“.\n      🔗Link:Teilnahme an öffentlicher Ausschreibung (Simap)\n      \n      Insbesondere sind folgende Angaben relevant:\n      ·        Doc-ID: (Doc3395071038)\n      ·        Ausschreibung GSM-R App Entwicklungspartner 2027+\n      Wichtiger Hinweis:\n       Die Freischaltung des Zugangs zur Ausschreibung in SAP Ariba kann einige Zeit in Anspruch nehmen. Es gilt zu beachten, dass die geforderten Angaben sowie die verlangten Nachweise in den entsprechenden Abschnitten in SAP Ariba hochzuladen, beziehungsweise zu beantworten sind. \n      Die Beschaffungsstelle der SBB empfiehlt, genügend Vorlauf dazu einzuplanen. Idealerweise beantragen Sie daher den Zugang zur Ausschreibung mindestens zehn Arbeitstage vor Ablauf der Einreichefrist. \n      Bei Fragen oder Unklarheiten wenden Sie sich bitte an den Ariba Support oder den SBB Support unter einkauf.services@sbb.ch .\n       \n      Um an der Ausschreibug teilnehmen zu können, muss die Anbieterin auf SAP Ariba für die SBB registriert sein. Angebote können nach Ablauf der Eingabefrist nicht mehr auf SAP Ariba hochgeladen werden.\n    offerDigitalExternalPlatformUrl: https://service.ariba.com\n    publicationLanguagesComment: Die Präqualifikationsunterlagen sind in deutscher und französischer Sprache erhältlich. Bei Widersprüchen oder Differenzen ist die deutsche Version massgebend. Der Vertrag wird ausschliesslich in deutscher Sprache abgeschlossen.\n      Die Angebotsunterlagen werden abhängig von der Sprache der Teilnahmeanträge der präqualifizierten Anbieter in deutscher / französischer Sprache zur Verfügung gestellt.\n  procurement:\n    orderDescription: Im Bereich der mobilen Bahnkommunikation sind rund 10'000 Anwender (Zug‑ und Lokpersonal, Rangierpersonal, Intervention, Elvetino sowie weitere EVU/KTU) mit GSM‑R‑Smart Devices und GSM‑R‑SIM‑Karten ausgerüstet. Es handelt sich um handelsübliche Android‑Smartphones und ‑Tablets, die einerseits funktionale Kommunikationsdienste (Zug‑ und Rangierkommunikation) und andererseits betriebsrelevante Zusatzservices (z. B. Abfahrerlaubnis, ZP‑Nothalt, kundenorientierter Abfahrprozess, FGLM‑App für Fahrstrassenanforderungen) bereitstellen. \n      Die SBB Telecom sucht einen erfahrenen Software‑Entwicklungspartner für die Weiterentwicklung, Wartung und den 3rd‑Level‑Support der bestehenden Applikationen im Umfeld der GSM-R Bahnkommunikation. Die Umsetzung erfolgt in enger Zusammenarbeit mit SBB Telecom / DSO CNS. \n      \n      Umfang und relevante Applikationen (Auszug) \n      - GSM‑R Service App (Android): Funktionale Anmeldung, Presence‑Abfrage etc. für Zug‑ und Rangierkommunikation (GSM‑R) \n      - Abfahrerlaubnis App (Android): Zugs-Abfertigung via SMS/IP \n      - Kundenorientierter Abfahrprozess (Android): Neue App‑Lösung nach neuem Abfahrprozess \n      - RACO Dialer App (Android): Rangierkommunikation mit Steuerung eines Handmonofons via Bluetooth \n      - Zugpersonal Nothalt App (Android) \n      - Carrier App (Android): Operator‑spezifische Smartphone‑Einstellungen für das SBB GSM‑R‑Netz \n      - FGLM-App (Android und iOS): Einstellungen für Fahrstrassenanforderungen sowie Bedienung von Barrieren und Toren via Fernwirken (Android und iOS, Smartphones und Tablets) \n      - GLMIPC Applications‑Server (Wildfly): Serverfunktionen für FGLM, Fernwirken (FW), Weichenlokalbetrieb (WLB) sowie Schnittstelle zu ILTIS \n      - Weitere kleinere Betriebs‑Apps (Windows, Android) sowie Entwicklung neuer Anwendungen im Kontext Bahnkommunikation \n      \n      Leistungsumfang des Mandats \n      - Konzeptionierung von Applikationen inkl. Erstellung von Software‑, End‑to‑End‑Datenfluss‑ und Security‑Architekturen \n      - Full‑Stack‑Entwicklung (Smartdevice‑Apps, Backends, Datenbanken) unter Berücksichtigung aktueller Security‑Mechanismen \n      - Projektmanagement und Koordination der involvierten Stakeholder während Konzeption, Umsetzung und formeller Abnahme \n      - Entwicklung und Dokumentation gemäss CENELEC‑Norm SN EN 50716 & SN EN 50128\n      - Kontinuierliche Wartung und Security‑Updates der Applikationen \n      - 3rd‑Level‑Support während Büroarbeitszeiten \n      - Proaktive Mitarbeit und Einbringen von Verbesserungsvorschlägen und Innovationen \n      - Agile Zusammenarbeit mit SBB Telecom / DSO CNS \n      \n      Auftragsentwicklung: Die Software-Lösungen befinden sich im Eigentum der SBB. Es ist Voraussetzung, dass auch künftige Entwicklungsleistungen als Auftragsentwicklungen umgesetzt werden und alle Rechte (inkl. Quellcode und Dokumentation) vollständig im Eigentum der SBB sind. \n       \n      Die Vertragsdauer ist 5 Jahre plus Option für 2 x 1 Jahr.\n    processType: selective\n    orderType: service\n    orderAddressOnlyDescription: yes\n    orderAddressDescription: In der Schweiz\n    executionDeadlineType: not_specified\n    variants: yes\n    partialOffers: no\n    contractDeadlineType: date_time\n    contractPeriod:\n      dateRange:\n        - 2027-08-09\n        - 2032-08-08\n    canContractBeExtended: yes\n    canContractBeExtendedNote: Der Vertrag kann um 2 x 1 Jahr verlängert werden.\n    options: no\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortium\n  [… gekürzt]"
+  },
+  {
+   "id": "3ee6eabd-f262-4dc8-bd6d-01e08295ee15",
+   "nr": "48695",
+   "title": "Mise à jour, recalage, mise en œuvre des scénarios et gestion du Modèle Multimodal Transfrontalier (MMT 4.0) du Grand Genève",
+   "office": "GLCT des Transports Publics Transfrontaliers",
+   "date": "2026-12-03",
+   "type": "tender",
+   "process": "open",
+   "deadline": "2027-01-15T12:00:00+01:00",
+   "cpv": [
+    "72242000"
+   ],
+   "score": 3,
+   "hits": [],
+   "fields": {
+    "gegenstand": "Le présent marché porte sur la mise à jour majeure du Modèle Multimodal Transfrontalier actuellement exploité en version MMT 3.2, afin de construire et mettre en service d’ici juin 2028 une nouvelle version dénommée MMT 4.0.",
+    "eignung": "gemäss Ausschreibungsunterlagen",
+    "zuschlag": "gemäss Ausschreibungsunterlagen",
+    "lose": "",
+    "verfahren": "offen"
+   },
+   "url": "https://www.simap.ch/de/project-detail/3ee6eabd-f262-4dc8-bd6d-01e08295ee15",
+   "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 74160\n      name: GLCT des Transports Publics Transfrontaliers\n      contactPerson: Patrice DUNAND\n      street: 480 rue Gurley Drew\n      city: ARCHAMPS\n    title: Mise à jour, recalage, mise en œuvre des scénarios et gestion du Modèle Multimodal Transfrontalier (MMT 4.0) du Grand Genève\n    documentsLanguages:\n      - fr\n    documentsSourceType: documents_source_url\n    offerLanguages:\n      - fr\n    offerTypes:\n      - offer_digital_external_platform\n    publicationLanguages:\n      - fr\n    processType: open\n    orderType: service\n    documentsSourceUrl: https://www.synapse-entreprises.com\n    offerSpecificNote: Remise sous forme dématérialisée selon indications des documents de consultation\n    offerDigitalExternalPlatformUrl: https://www.synapse-entreprises.com\n  procurement:\n    orderDescription: Le présent marché porte sur la mise à jour majeure du Modèle Multimodal Transfrontalier actuellement exploité en version MMT 3.2, afin de construire et mettre en service d’ici juin 2028 une nouvelle version dénommée MMT 4.0.\n    processType: open\n    orderType: service\n    orderAddressOnlyDescription: no\n    executionDeadlineType: days_after\n    executionDays: 1460\n    variants: no\n    partialOffers: no\n    orderAddress:\n      postalCode: 74160\n      city: ARCHAMPS\n    contractDeadlineType: days_after\n    contractDays: 1460\n    canContractBeExtended: no\n    options: no\n    cpvCode:\n      code: 72242000\n      label: Entwurfsmodellierung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: yes\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: no\n    processType: open\n    orderType: service\n    remediesNotice: Pour obtenir des renseignements relatifs à l’introduction des recours, les candidats devront s’adresser à :\n      Tribunal Administratif de Grenoble\n      2 Place de Verdun\n      38022 Grenoble Cedex\n      Téléphone : 04 76 42 90 00\n      Télécopie : 04 76 42 22 69 ou 04 76 51 89 44\n      Courriel : greffe.ta-grenoble@juradm.fr\n      Les voies et délais des recours dont dispose le candidat sont :\n      - Référé précontractuel prévu aux articles L. 551-1 à L. 551-12 et R.551-1 à R.551-6 du Code de justice administrative (CJA), et pouvant être exercé avant la signature du contrat.\n      - Référé contractuel prévu aux articles L.551-13 à L.551-23 et R.551-7 à 551-10 du CJA, et pouvant être exercé dans les délais prévus à l’article R. 551-7 du CJA, après la signature du contrat.\n      - Recours de pleine juridiction en contestation de la validité du contrat, ouvert aux tiers dans le délai de 2 mois à compter de l’accomplissement des mesures de publicité appropriées.\n      \n      Le tribunal administratif peut-être saisi par l’application informatique « Télérecours citoyens » accessible à l’adresse internet www.telerecours.fr\n  dates:\n    qnaRoundSourceType: external_system\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: no\n    qnas:\n      - date: 2027-01-05\n    processType: open\n    orderType: service\n    publicationDate: 2026-12-03\n    offerDeadline: 2027-01-15T12:00:00+01:00\n    documentsAvailable:\n      dateRange:\n        - 2026-12-03\n        - 2027-01-15\n    offerValidityDeadlineDays: 120\n  type: tender\n  projectType: tender\n  criteria:\n    qualificationCriteriaInDocuments: yes\n    awardCriteriaSelection: criteria_in_documents\n    processType: open\n    orderType: service\n  base:\n    cpvCode:\n      code: 72242000\n      label: Entwurfsmodellierung\n    orderType: service\n    publicationTed: ja\n    title: Mise à jour, recalage, mise en œuvre des scénarios et gestion du Modèle Multimodal Transfrontalier (MMT 4.0) du Grand Genève\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: tender\n    publicationNumber: 48695-01\n    publicationDate: 2026-12-03\n    creationLanguage: fr\n    projectNumber: 48695"
+  },
+  {
    "id": "8a56e1d7-ca9a-4b34-a87c-8f5f3cb4e663",
    "nr": "47991",
    "title": "Neuer Steuerbezug und Rahmenvertragspartner Ablösung Applikationslandschaft",
@@ -1945,30 +2032,6 @@
    },
    "url": "https://www.simap.ch/de/project-detail/2efe5d03-a873-4cdf-a7b0-405021c661cc",
    "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 3000\n      name: Schweizerische Bundesbahnen SBB, Informatik Einkauf\n      street: Hilfikerstrasse 1\n      city: Bern 65\n    procurementRecipientAddress:\n      postalCode: 3000\n      name: Schweizerische Bundesbahnen SBB, Informatik Einkauf\n      street: Hilfikerstrasse 1\n      city: Bern 65\n    title: Compute4SBB II - Data Center\n    documentsLanguages:\n      - de\n      - fr\n      - en\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n      - fr\n      - it\n      - en\n    offerTypes:\n      - offer_digital_simap\n      - offer_specific\n    publicationLanguages:\n      - de\n    processType: selective\n    orderType: service\n    offerSpecificNote: Der Antrag auf Teilnahme wird ausschliesslich digital über simap.ch entgegengenommen. Die SBB behält sich vor, in den Angebotsunterlagen (AGU) für die Einreichung des Angebots andere Einreichungsmodalitäten vorzusehen.\n  procurement:\n    orderDescription: Zielsetzung des Beschaffungsprojekts\n      Compute4SBB II ist Teil eines übergreifenden Beschaffungsvorhabens der SBB. Das Vorhaben ist technologieoffen: Die SBB legt sich nicht auf ein einzelnes Betriebsmodell oder einen einzelnen Technologieanbieter fest. Stattdessen beschafft sie ein umfassendes Leistungsportfolio. Es deckt unterschiedliche Anforderungen an Sicherheit, Compliance, Datenhoheit, Innovationsfähigkeit und Wirtschaftlichkeit ab. Zudem werden die heute verteilten Rechenzentren und Rechenräume der SBB konsolidiert.\n      \n      Das Vorhaben besteht aus drei Beschaffungsprojekten, die zeitlich leicht versetzt publiziert werden:\n      - Compute4SBB I – Sovereign Cloud und Public Cloud\n      - Compute4SBB II – Data Center\n      - Compute4SBB III – Compute & Platform Services und Private Cloud\n      \n      Zusammen bilden diese Leistungen einen modularen Baukasten. Daraus kann für jede Anwendung die Plattform gewählt werden, die ihren Anforderungen am besten entspricht. Der Grund: Nicht alle Anwendungen haben die gleichen Anforderungen. Manche profitieren von der hohen Innovationsgeschwindigkeit, der Skalierbarkeit und dem breiten Serviceangebot der Public Cloud. Andere brauchen mehr Kontrolle und Steuerbarkeit, weil regulatorische, datenschutzrechtliche, geschäftskritische oder souveränitätsbezogene Anforderungen gelten. Für sie stehen Sovereign Cloud, Private Cloud und Data Center zur Verfügung.\n      \n      Welche Anwendung auf welche Plattform kommt, entscheidet die SBB nach definierten Kriterien. Dazu gehören der Schutzbedarf, die Datenklassifikation, regulatorische Anforderungen, die Verfügbarkeit, die Souveränität sowie wirtschaftliche und technische Gesichtspunkte. Die Wahl erfolgt damit nicht pauschal, sondern bedarfsgerecht und nachvollziehbar. Grundlage ist eine standardisierte Bewertung.\n      \n      Weil alle vier Betriebsmodelle parallel beschafft werden, steht für jede Anwendung ein geeignetes Modell bereit. Auch hohe Anforderungen an Sicherheit, Compliance, Datenhoheit und digitale Souveränität können so erfüllt werden. Damit stärkt die SBB ihre technologische Flexibilität und vermeidet einseitige Abhängigkeiten von einzelnen Betriebsmodellen. Die neue Zielarchitektur verbindet Innovationsfähigkeit mit digitaler Souveränität. Sie bildet einen ausgewogenen Rahmen für die langfristige Weiterentwicklung der IT-Landschaft.\n      \n      Beschaffungsgegenstand\n      Im Rahmen des Programms Compute4SBB verfolgt die SBB das Ziel, ihre zukünftige IT-Landschaft auf einer modernen, sicheren und resilienten Infrastrukturplattform zu betreiben. Neben Public Cloud-, Sovereign Cloud- und Private Cloud-Lösungen bilden leistungsfähige Rechenzentrumsstandorte eine wesentliche Grundlage für den langfristigen Betrieb geschäftskritischer Anwendungen und Infrastrukturservices.\n      \n      Gegenstand dieser Präqualifikation ist die Beschaffung von Data Center-Leistungen für die Bereitstellung von Rechenzentrumsinfrastruktur in der Schweiz. Ziel der Beschaffung ist die langfristige Bereitstellung von Rechenzentrumskapazitäten zur Unterbringung von Anwendungen und Plattformen mit hohen Anforderungen an Verfügbarkeit, Sicherheit, Resilienz und Skalierbarkeit.\n      \n      Der vollständige Beschaffungsgegenstand kann den Ausschreibungsunterlagen entnommen werden.\n    processType: selective\n    orderType: service\n    orderAddressOnlyDescription: yes\n    orderAddressDescription: Die Leistungen sind an den Rechenzentrumsstandorten des Antragstellers/Anbieters zu erbringen.\n    executionDeadlineType: not_specified\n    executionNote: Die Leistungserbringung beginnt voraussichtlich am 01.01.2028 bzw. nach Unterzeichnung des Vertrags.\n    variants: no\n    partialOffers: no\n    contractDeadlineType: days_after\n    contractDays: 3650\n    canContractBeExtended: yes\n    canContractBeExtendedNote: Der Vertrag wird über eine Vertragsdauer von zehn (10) Jahren abgeschlossen, mit der Option diesen zehn (10) Mal um je ein (1) Jahr zu verlängern.\n    options: no\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: yes\n    processType: selective\n    orderType: service\n    termsNote: Die Auftraggeberin vergibt diesen Auftrag nur an Anbieter, welche die in den Ausschreibungsunterlagen und der Gesetzgebung festgelegten Teilnahmebedingungen einhalten. Dies betrifft insbesondere die Einhaltung der Arbeitsschutzbestimmungen, der Arbeitsbedingungen, der Lohngleichheit, des Umweltrechts und das wettbewerbskonforme und korruptionsfreie Verhalten.\n    subContractorNote: Nicht als Subunternehmer gelten «verbundene Unternehmen des Anbieters». Ein «verbundenes Unternehmen des Anbieters» ist ein Unternehmen, das von der\n  [… gekürzt]"
-  },
-  {
-   "id": "c382a44f-6955-46d3-b625-ce1e51fbc062",
-   "nr": "45997",
-   "title": "Kantonale Dateninfrastruktur (KDI) – Geoportal Basel-Stadt, Entwicklung und Betrieb sowie Wartung und Support eines Geoportals",
-   "office": "Bau- und Verkehrsdepartement des Kantons Basel-Stadt, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)",
-   "date": "2026-11-21",
-   "type": "tender",
-   "process": "open",
-   "deadline": "2026-12-02T12:00:00+01:00",
-   "cpv": [
-    "48000000"
-   ],
-   "score": 3,
-   "hits": [],
-   "fields": {
-    "gegenstand": "Die im April 2023 verabschiedete kantonale Datenstrategie von Basel-Stadt setzt sich für eine transparente, vernetzte und sichere Datenbewirtschaftung ein. Dies ist eine wichtige Grundlage für zukunftsgerichtete Dienstleistungen. Im Rahmen des gesamtkantonalen Projekts „Kantonale Dateninfrastruktur” (KDI) wird unter anderem die kantonale Geodateninfrastruktur erneuert. Dazu gehören das Geoportal (www.geo.bs.ch), das WebGIS (www.map.geo.bs.ch) sowie alle Schnittstellen, Dienste und Softwarekomponenten, die an der Geodatenintegration und -publikation beteiligt sind. Die vorliegende Ausschreibung bezieht sich auf das Geoportal als zentrales Element der kantonalen Geodateninfrastruktur. Es diente bisher als zentraler Einstiegspunkt zu sämtlichen Daten, Diensten und Angeboten der Fachstelle für Geoinformation. Mit der kantonalen Initiative und der strategischen Neuausrichtung der Geoinformation soll das Geoportal Basel-Stadt zukünftig der zentrale Einstiegspunkt zu Geodaten und Angeboten im gesamten Kanton werden. Auch Angebote anderer Dienststellen sollen auffindbar sein, beispielsweise über Links oder einbinden externer Suchresultate. Nutzende sollen über das neue Geoportal einfach, …",
-    "eignung": "gemäss Ausschreibungsunterlagen",
-    "zuschlag": "gemäss Ausschreibungsunterlagen",
-    "lose": "",
-    "verfahren": "offen"
-   },
-   "url": "https://www.simap.ch/de/project-detail/c382a44f-6955-46d3-b625-ce1e51fbc062",
-   "text": "\n  project-info:\n    dialog: no\n    documentsWithCosts: no\n    procOfficeAddress:\n      postalCode: 4001\n      name: Bau- und Verkehrsdepartement des Kantons Basel-Stadt, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)\n      street: Münsterplatz 11, Postfach\n      city: Basel\n    procurementRecipientAddress:\n      name: Bau- und Verkehrsdepartement des Kantons Basel-Stadt, Grundbuch- und Vermessungsamt\n    title: Kantonale Dateninfrastruktur (KDI) – Geoportal Basel-Stadt, Entwicklung und Betrieb sowie Wartung und Support eines Geoportals\n    documentsLanguages:\n      - de\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n    offerTypes:\n      - offer_external\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: supply\n    offerAddress:\n      postalCode: 4001\n      name: Bau- und Verkehrsdepartement des Kantons Basel-Stadt, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)\n      street: Münsterplatz 11, Postfach\n      city: Basel\n  procurement:\n    orderDescription: Die im April 2023 verabschiedete kantonale Datenstrategie von Basel-Stadt setzt sich für eine transparente, vernetzte und sichere Datenbewirtschaftung ein. Dies ist eine wichtige Grundlage für zukunftsgerichtete Dienstleistungen. Im Rahmen des gesamtkantonalen Projekts „Kantonale Dateninfrastruktur” (KDI) wird unter anderem die kantonale Geodateninfrastruktur erneuert. Dazu gehören das Geoportal (www.geo.bs.ch), das WebGIS (www.map.geo.bs.ch) sowie alle Schnittstellen, Dienste und Softwarekomponenten, die an der Geodatenintegration und -publikation beteiligt sind.\n      Die vorliegende Ausschreibung bezieht sich auf das Geoportal als zentrales Element der kantonalen Geodateninfrastruktur. Es diente bisher als zentraler Einstiegspunkt zu sämtlichen Daten, Diensten und Angeboten der Fachstelle für Geoinformation. Mit der kantonalen Initiative und der strategischen Neuausrichtung der Geoinformation soll das Geoportal Basel-Stadt zukünftig der zentrale Einstiegspunkt zu Geodaten und Angeboten im gesamten Kanton werden. Auch Angebote anderer Dienststellen sollen auffindbar sein, beispielsweise über Links oder einbinden externer Suchresultate. Nutzende sollen über das neue Geoportal einfach, schnell und nutzerfreundlich Zugang zu den im Kanton vorhandenen Ressourcen, Applikationen und Informationen im Zusammenhang mit Geoinformationen und -daten sowie wichtiger angrenzender Bereiche wie z.B. das kantonale Datenportal, das auch Daten mit Raumbezug publiziert, erhalten. Ziele des neuen Geoportals sind eine einfache, intuitive Nutzerführung sowie die Funktion als Einstiegspunkt für die Geodaten des Kantons. Das bestehende Geoportal wird abgelöst; Weiterleitungen von bestehenden URLs (geo.bs.ch) sind vorzusehen. Nicht Bestandteil des Vorhabens (out of scope) ist die Rückverlinkung aus MapBS ins Geoportal, die Einbettung der Hilfe in die Applikationen sowie die Karteneinbindung und Verlinkung relevanter Inhalte auf WebBS-Themenseiten.\n    processType: open\n    orderType: supply\n    supplyType: buy\n    orderAddressOnlyDescription: no\n    executionDeadlineType: date_time\n    executionPeriod:\n      dateRange:\n        - 2027-03-01\n        - 2032-08-31\n    variants: no\n    partialOffers: no\n    orderAddress:\n      postalCode: 4000\n      city: Basel\n    contractDeadlineType: not_specified\n    canContractBeExtended: no\n    options: yes\n    optionsNote: Gemäss Ausschreibungsunterlagen\n    cpvCode:\n      code: 48000000\n      label: Softwarepaket und Informationssysteme\n  terms:\n    termsType: in_documents\n    consortiumAllowed: yes\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: yes\n    processType: open\n    orderType: supply\n    remediesNotice: Gegen diese Verfügung kann innert 20 Tagen seit der Eröffnung auf www.simap.ch beim Verwaltungsgericht Basel-Stadt, Bäumleingasse 1, 4051 Basel, schriftlich Beschwerde erhoben werden. Die Beschwerdeschrift muss einen Antrag, dessen Begründung sowie eine genaue Bezeichnung der Beweismittel enthalten. Die angefochtene Verfügung und, soweit möglich, die genannten Beweismittel sind beizulegen.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: days_after\n    reductionMinimumOfferDeadline: ja\n    publicOfferOpening: no\n    qnas:\n      - date: 2026-11-02\n    processType: open\n    orderType: supply\n    publicationDate: 2026-11-21\n    initialPublicationDate: 2026-10-20\n    offerDeadline: 2026-12-02T12:00:00+01:00\n    offerValidityDeadlineDays: 180\n    offerOpening:\n      dateTime: 2026-12-03T00:00:00+01:00\n      ignoreTime: ja\n  type: tender\n  projectType: tender\n  correction:\n    initialPublicationDate: 2026-10-20\n    correctionDiffKeys:\n      - dates.offerDeadline\n      - dates.offerOpening.dateTime\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    publicationNumber: 45997-01\n    publicationDate: 2026-10-20\n  criteria:\n    qualificationCriteriaInDocuments: yes\n    awardCriteriaSelection: criteria_in_documents\n    processType: open\n    orderType: supply\n  base:\n    corrected: ja\n    cpvCode:\n      code: 48000000\n      label: Softwarepaket und Informationssysteme\n    orderType: supply\n    title: Kantonale Dateninfrastruktur (KDI) – Geoportal Basel-Stadt, Entwicklung und Betrieb sowie Wartung und Support eines Geoportals\n    projectType: tender\n    processType: open\n    lotsType: without\n    type: tender\n    publicationNumber: 45997-02\n    publicationDate: 2026-11-21\n    creationLanguage: de\n    initialPublicationDate: 2026-10-20\n    projectNumber: 45997"
   },
   {
    "id": "f148e56b-e8dd-47e6-a64f-7dd808272656",
