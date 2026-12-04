@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T07:07:14+00:00",
+ "generatedAt": "2026-12-04T16:19:13+00:00",
  "since": "2026-11-04",
  "keywords": [
   "SAP",
@@ -70,7 +70,7 @@
   "participant_selection",
   "advance_notice"
  ],
- "candidates": 343,
+ "candidates": 329,
  "searchWords": [
   "SAP",
   "S/4HANA",
@@ -128,11 +128,11 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 942,
- "detailsCached": 172,
- "detailsLoaded": 16,
+ "durationSec": 1069,
+ "detailsCached": 188,
+ "detailsLoaded": 0,
  "dropped": {
-  "vorab": 125,
+  "vorab": 115,
   "cpv": 30,
   "score": 48,
   "frist": 6,
@@ -143,11 +143,14 @@
  "count": 77,
  "diagnostics": [
   "Cookies nach Seed: SCDID_S",
-  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «SuccessFactors»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «Lohnverarbeitung»: URLError bei /publications/v2/project/project-search: <urlopen error _ssl.c:994: The handshake operation timed out>",
-  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error _ssl.c:994: The handshake operation timed out>",
-  "Wiederholt: 3 Suchen, weiterhin fehlgeschlagen: BTP"
+  "Suche «S/4HANA»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Ariba»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Onlineshop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Auftragsabwicklung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Personaladministration»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Lohnverarbeitung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «S/4HANA»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Wiederholt: 6 Suchen, weiterhin fehlgeschlagen: S/4HANA"
  ],
  "rejected": [
   {
