@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-10T21:16:01+00:00",
- "since": "2026-11-10",
+ "generatedAt": "2026-12-11T22:17:23+00:00",
+ "since": "2026-11-11",
  "keywords": [
   "SAP",
   "S/4HANA",
@@ -70,7 +70,7 @@
   "participant_selection",
   "advance_notice"
  ],
- "candidates": 344,
+ "candidates": 350,
  "searchWords": [
   "SAP",
   "S/4HANA",
@@ -128,38 +128,32 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 1102,
- "detailsCached": 169,
- "detailsLoaded": 9,
+ "durationSec": 880,
+ "detailsCached": 170,
+ "detailsLoaded": 11,
  "dropped": {
-  "vorab": 131,
-  "cpv": 34,
+  "vorab": 126,
+  "cpv": 36,
   "score": 38,
-  "frist": 8,
-  "ausschluss": 9,
+  "frist": 7,
+  "ausschluss": 10,
   "zeit": 0,
   "limit": 0
  },
  "count": 75,
  "diagnostics": [
   "Cookies nach Seed: SCDID_S",
-  "Suche «progiciel»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «Order-to-Cash»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «PSCD»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «Workshop»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Wiederholt: 4 Suchen, weiterhin fehlgeschlagen: keine",
-  "Details 45952: URLError bei /publications/v1/project/daa412d7-23ea-4693-b888-773c30629e72/publication-details/c89e20ba-2866-4a73-8573-6f0983a46339: <urlopen error timed out>"
+  "Suche «Warenwirtschaft»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «Datasphere»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «Anforderungsanalyse»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «Warenwirtschaft»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Wiederholt: 3 Suchen, weiterhin fehlgeschlagen: Warenwirtschaft"
  ],
  "rejected": [
   {
    "title": "(25109) 609 ITSM/ESM",
    "score": 2,
    "why": " | CPV 48000000,48400000"
-  },
-  {
-   "title": "(26018) 810 StorMe 3 Naturereigniskataster: Weiterentwicklung, Wartung, Support",
-   "score": 2,
-   "why": " | CPV 72000000"
   },
   {
    "title": "Ausschreibung Digitales Netz - GIS, Netzberechnung, Niederspannungsleitsystem",
@@ -170,6 +164,16 @@
    "title": "Kernapplikation Prävention NG",
    "score": 2,
    "why": " | CPV 48000000,48100000,72000000"
+  },
+  {
+   "title": "Handelssystem für Strom",
+   "score": 2,
+   "why": " | CPV 72000000"
+  },
+  {
+   "title": "(26018) 810 StorMe 3 Naturereigniskataster: Weiterentwicklung, Wartung, Support",
+   "score": 2,
+   "why": " | CPV 72000000"
   },
   {
    "title": "IDENTITY PROVIDER LÖSUNG (IDP)",
@@ -205,6 +209,11 @@
    "title": "ggst.sz Neue Applikation Grundstückgewinnsteuer",
    "score": 2,
    "why": " | CPV 48100000,72211000,72212100"
+  },
+  {
+   "title": "Mandataires pour prestations de business analyse et de coordination de programme et des ou",
+   "score": 2,
+   "why": " | CPV 72220000,72221000,72224000"
   },
   {
    "title": "(25139) 609 Neuer Signaturvalidator Schweiz",
@@ -332,19 +341,9 @@
    "why": " | CPV 72268000"
   },
   {
-   "title": "IWB, eProcurement-Lösung",
-   "score": 2,
-   "why": " | CPV 72000000"
-  },
-  {
-   "title": "LSE sécurité SI 2027-2031",
-   "score": 1,
-   "why": ""
-  },
-  {
-   "title": "Rahmenvertragspartner UIPath",
+   "title": "MP-260000 Gesamterneuerung Osttangente Basel / Digitalisierung Archiv",
    "score": 0,
-   "why": "Ausschlusswort im Titel: Lizenz"
+   "why": "Haupt-CPV 71500000 ausserhalb Software/Beratung"
   },
   {
    "title": "ODA Oracle Database Appliance für Briefsortierzentren",
@@ -365,6 +364,21 @@
    "title": "Serviceunterstützung Messaging und SQL",
    "score": 0,
    "why": "«Infrastruktur» im Titel ohne SAP-/ERP-Bezug"
+  },
+  {
+   "title": "Delivery of 12 zero-emission MINI-class electric buses for the Municipality of Końskie, Po",
+   "score": 0,
+   "why": "Haupt-CPV 34144910 ausserhalb Software/Beratung"
+  },
+  {
+   "title": "LSE sécurité SI 2027-2031",
+   "score": 0,
+   "why": "Haupt-CPV 79620000 ausserhalb Software/Beratung"
+  },
+  {
+   "title": "Rahmenvertragspartner UIPath",
+   "score": 0,
+   "why": "Ausschlusswort im Titel: Lizenz"
   },
   {
    "title": "Rahmenvertrag Projekterfassung und Nachführung im RIS Designer Region Mitte und Ost",
@@ -442,9 +456,14 @@
    "why": "Auftragsart construction"
   },
   {
-   "title": "Mandat: Entwicklung, Umsetzung und Einführung der Versorgungsregion Brugg (Alters- und Lan",
+   "title": "Beschaffung ICT-Infrastruktur",
    "score": 0,
-   "why": "Haupt-CPV 85100000 ausserhalb Software/Beratung"
+   "why": "«Infrastruktur» im Titel ohne SAP-/ERP-Bezug"
+  },
+  {
+   "title": "Prestations d’exploitation IT externalisées  ",
+   "score": 0,
+   "why": "Haupt-CPV 72514000 (Betrieb/Infrastruktur) ohne SAP-/ERP-Bezug"
   },
   {
    "title": "Schweizerische Brandschutzvorschriften – Webshop – Druck – Logistik",
@@ -477,9 +496,9 @@
    "why": "Ausschlusswort im Titel: Lizenz"
   },
   {
-   "title": "Primarschule Greifensee: Präsentationsperipherie",
+   "title": "Mandat: Entwicklung, Umsetzung und Einführung der Versorgungsregion Brugg (Alters- und Lan",
    "score": 0,
-   "why": "Haupt-CPV 30232000 ausserhalb Software/Beratung"
+   "why": "Haupt-CPV 85100000 ausserhalb Software/Beratung"
   },
   {
    "title": "Attribution de 34 postes externes pour l’OCSIN (LSE 2026-01)",
@@ -530,26 +549,6 @@
    "title": "Services informatiques liés à la cloudification et à l’infogérance de l’environnement IT",
    "score": 0,
    "why": "Haupt-CPV 72514300 (Betrieb/Infrastruktur) ohne SAP-/ERP-Bezug"
-  },
-  {
-   "title": "Client Lifecycle Management (LCM)",
-   "score": 0,
-   "why": "Haupt-CPV 50300000 ausserhalb Software/Beratung"
-  },
-  {
-   "title": "ICT an der Schule Interlaken",
-   "score": 0,
-   "why": "Haupt-CPV 30213000 ausserhalb Software/Beratung"
-  },
-  {
-   "title": "PRINTING@VSG AHS",
-   "score": 0,
-   "why": "Haupt-CPV 51500000 ausserhalb Software/Beratung"
-  },
-  {
-   "title": "Kampagne E-Trendfahrzeuge",
-   "score": 0,
-   "why": "Haupt-CPV 79340000 ausserhalb Software/Beratung"
   }
  ],
  "items": [
@@ -722,6 +721,35 @@
    "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 6002\n      name: Dienststelle Personal\n      url: https://personal.lu.ch\n      street: Hirschengraben 36\n      city: Luzern\n    procurementRecipientAddress:\n      postalCode: 6002\n      name: Dienststelle Personal\n      url: https://personal.lu.ch\n      street: Hirschengraben 36\n      city: Luzern\n    title: Rahmenvertragspartner  HR-IT-Weiterentwicklung: Dienstleistungen für SAP SuccessFactors und Fiori, aconso-Cloud und HR-IT-Projektmanagement\n    documentsLanguages:\n      - de\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n    offerTypes:\n      - offer_digital_simap\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: service\n  procurement:\n    orderDescription: Mit der vorliegenden Ausschreibung werden Rahmenvertragspartnerinnen gesucht, welche die Dienststelle Personal des Kantons Luzern bei der Umsetzung der HR-IT-Roadmap mit spezialisierten Dienstleistungen unterstützen.\n      Gegenstand der Ausschreibung sind Beratungs-, Konzeptions-, Implementierungs-, Migrations-, Projektleitungs- und Unterstützungsleistungen im Umfeld der HR-IT-Weiterentwicklung. Dabei erfolgt eine Unterteilung des Beratungsbedarfs in folgende Themenbereiche / Lose:\n      - Los 1: Dienstleistungen im Umfeld SAP SuccessFactors, SAP Fiori, Workflow-, Prozess- und BPM-Funktionalitäten\n      - Los 2: Dienstleistungen im Umfeld Migration und Implementierung aconso-Cloud\n      - Los 3: Dienstleistungen für HR-IT-Projektmanagement und HR-IT-Projektleitung\n    processType: open\n    orderType: service\n    cpcCode:\n      code: b7f1e45b-1fe5-4e19-8cbb-98006291267d\n      label: Datenverarbeitung und verbundene Dienstleistungen\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: yes\n    processType: open\n    orderType: service\n    termsNote: Zur Wahrung einer unabhängigen Projektleitungs- oder Projektmanagementfunktion auf Seiten der Auftraggeberin für das Los 3 gelten folgende Bedingungen resp. folgende Ausschlussregelungen:\n      \n      •\tEin Zuschlag sowohl für Los 3 als auch für Los 1 und/oder 2 ist ausgeschlossen. Falls die Anbieterin im Los 3 und auch in einem oder in beiden anderen Losen 1 oder 2 auf einem zuschlagsberechtigen Rang steht, erfolgt der Zuschlag prioritär nur für das Los 1 und/oder Los 2.\n      •\tAnbieterinnen im Los 3, die wirtschaftlich oder organisatorisch eng mit einem Unternehmen verbunden sind, die in einem oder in beiden anderen Losen 1 und 2 auf einem zuschlagsberechtigen Rang stehen, werden vom Zuschlag für das Los 3 ausgeschlossen, soweit dadurch die unabhängige Wahrnehmung der Projektleitungs- oder Projektmanagementfunktion auf Seiten der Auftraggeberin beeinträchtigt werden könnte.\n      •\tDie Anbieterin handelt ausschliesslich im Interesse der Auftraggeberin und sichert im HR-IT-Umfeld produkt- und herstellerunabhängige Beratungsleistungen (Projektmanagement, Projektleitungen) sicher. Es dürfen im HR-IT-Umfeld keine Bindungen (vertraglich, finanziell, organisatorisch, strategisch etc.) an einen Hersteller oder an ein Produkt bestehen, die im Rahmen der vorliegenden Ausschreibung für die beiden Lose 1 und 2 von Relevanz sind. Implementierungs-, Business- oder Vertriebspartner o.ä. sowie Lieferanten/Hersteller der HR-IT-Lösungen SAP HCM, SAP SuccessFactors HCM-Suite oder aconso sind für das Los 3 daher nicht zugelassen.\n    subContractorNote: Für die Leistungserbringung sind nur für Los 2 Subunternehmen zugelassen. Mehrfachbewerbungen für Los 2 sind zugelassen.\n      \n      Für die Lose 1 und 3 sind keine Subunternehmen zugelassen.\n    remediesNotice: Gegen diese Ausschreibung kann innert 20 Tagen seit Publikation beim Kantonsgericht Luzern, 4.Abteilung, Obergrundstrasse 46, Postfach 3569, 6002 Luzern, Beschwerde eingereicht werden. Die Beschwerde hat einen Antrag und dessen Begründung zu enthalten und ist im Doppel einzureichen. Die angefochtene Ausschreibung und die vorhandenen Beweismittel sind beizulegen.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: days_after\n    offerValidityNotes: Das eingereichte Angebot muss eine Gültigkeit von mindestens sechs Monaten ab Eingabedatum aufweisen. Sie verlängert sich um die Dauer eines allfälligen Beschwerdeverfahrens.\n    publicOfferOpening: no\n    qnas:\n      - date: 2026-11-25\n    processType: open\n    orderType: service\n    publicationDate: 2026-11-13\n    offerDeadline: 2027-01-06T12:00:00+01:00\n    specificDeadlinesAndFormalRequirements: Das Angebot muss vollständig ausgefüllt und mit allen verlangten Anhängen ausschliesslich digital über www.simap.ch eingereicht werden.\n    offerValidityDeadlineDays: 180\n    offerOpening:\n      dateTime: 2027-01-06T14:00:00+01:00\n  type: tender\n  projectType: tender\n  lots:\n    - additionalCpvCodes:\n        - code: 72000000\n          label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n      lotNumber: 1\n      title: SAP SuccessFactors, SAP Fiori, Workflow-, Prozess- und BPM-Funktionalitäten\n      projectSubType: service\n      orderDescription: Im Los 1 werden maximal drei Anbieterinnen gesucht, welche die genannten Dienstleistungen im Bereich \"SAP SuccessFactors, SAP Fiori, Workflow-, Prozess- und BPM-Funktionalität\" auf zuverlässige und wirtschaftlich günstige Weise erbringen.\n      qualificationCriteriaInDocuments: yes\n      awardCriteriaSelection: criteria_in_documents\n      weightedQualificationCriteriaInDocuments: no\n      processType: open\n      orderType: service\n      orderAddressOnlyDescription: no\n      executionDeadlineType: date_time\n      executionPeriod:\n        dateRange:\n          - 2027-04-01\n          - 2032\n  [… gekürzt]"
   },
   {
+   "id": "90b09a41-675d-454c-aee5-fc39b751cfa0",
+   "nr": "47789",
+   "title": "Projet GVA Core - Intégration solution ERP - SAP S4/HANA",
+   "office": "Genève Aéroport",
+   "date": "2026-12-11",
+   "type": "tender",
+   "process": "open",
+   "deadline": "2027-01-12T11:00:00+01:00",
+   "cpv": [
+    "72000000",
+    "72227000"
+   ],
+   "score": 16,
+   "hits": [
+    "SAP (Titel)",
+    "S/4HANA",
+    "ERP (Titel)"
+   ],
+   "fields": {
+    "gegenstand": "Dans le cadre de son programme GVA Core, Genève Aéroport recherche un intégrateur chargé de la mise en œuvre de la solution SAP S/4HANA Cloud Private Edition ainsi que les solutions satellites associées. Le présent marché couvre l'ensemble des prestations d'intégration nécessaires à la mise en œuvre de l’ensemble de solutions proposées par SAP dans sa réponse, de la conception au déploiement, hypercare inclus.",
+    "eignung": "gemäss Ausschreibungsunterlagen",
+    "zuschlag": "gemäss Ausschreibungsunterlagen",
+    "lose": "",
+    "verfahren": "offen"
+   },
+   "url": "https://www.simap.ch/de/project-detail/90b09a41-675d-454c-aee5-fc39b751cfa0",
+   "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 1218\n      name: Genève Aéroport\n      street: Route de l'aéroport 21\n      city: Le Grand Saconnex\n    procurementRecipientAddress:\n      postalCode: 1218\n      name: Genève Aéroport\n      street: Route de l'aéroport 21\n      city: Le Grand Saconnex\n    title: Projet GVA Core - Intégration solution ERP - SAP S4/HANA\n    documentsLanguages:\n      - fr\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - fr\n    offerTypes:\n      - offer_external\n    publicationLanguages:\n      - fr\n    processType: open\n    orderType: service\n    offerSpecificNote: Les offres peuvent être déposées directement à la réception de GA située au 5ème étage, sise au 21 route de l’Aéroport, 1218 Le Grand-Saconnex, Suisse ou envoyées à l’adresse postale indiquée ci-après.\n      Seul le moment de la réception de l’offre fait foi.\n    offerAddress:\n      postalCode: 1215\n      name: Genève Aéroport\n      contactPerson: Charles Parmentier\n      street: case postale 100\n      city: GENEVE 15\n  procurement:\n    orderDescription: Dans le cadre de son programme GVA Core, Genève Aéroport recherche un intégrateur chargé de la mise en œuvre de la solution SAP S/4HANA Cloud Private Edition ainsi que les solutions satellites associées.\n      Le présent marché couvre l'ensemble des prestations d'intégration nécessaires à la mise en œuvre de l’ensemble de solutions proposées par SAP dans sa réponse, de la conception au déploiement, hypercare inclus.\n    processType: open\n    orderType: service\n    additionalCpvCodes:\n      - code: 72227000\n        label: Beratung im Bereich Software-Integration\n    orderAddressOnlyDescription: no\n    executionDeadlineType: not_specified\n    variants: no\n    partialOffers: no\n    orderAddress:\n      postalCode: 1215\n      city: GENEVE 15\n    contractDeadlineType: not_specified\n    canContractBeExtended: no\n    options: no\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: yes\n    processType: open\n    orderType: service\n    subContractorNote: La sous-traitance est autorisée selon les modalités décrites dans le document \"2.1.2.1_Conditions_administratives_appel_offres_Intégrateur_GVA_Core\".\n    remediesNotice: Le présent appel d’offres peut faire l’objet d’un recours auprès de la Chambre administrative de la Cour de justice, 10 rue Saint-Léger, case postale 1956, 1211 Genève 1, dans les dix jours dès sa publication. Le recours doit être signé, se référer au présent appel d'offres, contenir les conclusions dûment motivées avec indication des moyens de preuve.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: no\n    qnas:\n      - date: 2026-12-09\n    processType: open\n    orderType: service\n    publicationDate: 2026-12-11\n    initialPublicationDate: 2026-11-25\n    offerDeadline: 2027-01-12T11:00:00+01:00\n    documentsAvailable:\n      dateRange:\n        - 2026-11-25\n        - 2027-01-05\n    expressionOfInterestUntil: 2027-01-12\n    offerValidityDeadlineDays: 180\n  type: tender\n  projectType: tender\n  correction:\n    initialPublicationDate: 2026-11-25\n    correctionDiffKeys:\n      - dates.offerDeadline\n      - dates.expressionOfInterestUntil\n    remarks: 1) Nouveau délai de remise des offres fixés au 12 janvier 2027 ainsi que les dates de soutenance potentielles (nouveau document de \"Conditions administratives\" annule et remplace le précédent).\n      2) Ajout du document 2.1.3.6.GVA CORE_Interfaces existantes.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    publicationNumber: 47789-01\n    publicationDate: 2026-11-25\n  criteria:\n    qualificationCriteriaInDocuments: yes\n    awardCriteriaSelection: criteria_in_documents\n    processType: open\n    orderType: service\n  base:\n    corrected: ja\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    orderType: service\n    publicationTed: ja\n    title: Projet GVA Core - Intégration solution ERP - SAP S4/HANA\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: tender\n    publicationNumber: 47789-02\n    publicationDate: 2026-12-11\n    creationLanguage: fr\n    initialPublicationDate: 2026-11-25\n    projectNumber: 47789\n  hasProjectDocuments: ja"
+  },
+  {
    "id": "94e1597d-409a-4a6c-87fb-b4c6365e0bfe",
    "nr": "42278",
    "title": "SAP-Dienstleistungen für den Kanton Bern",
@@ -778,35 +806,6 @@
    },
    "url": "https://www.simap.ch/de/project-detail/277798f3-73be-48e3-9696-e7df6c1473a1",
    "text": "\n  project-info:\n    dialog: no\n    documentsWithCosts: no\n    procOfficeAddress:\n      postalCode: 6600\n      name: Società Elettrica Sopracenerina SA (SES)\n      contactPerson: Maurizio Bellanca\n      street: Piazza Grande 5\n      city: Locarno\n    procurementRecipientAddress:\n      postalCode: 6600\n      name: Società Elettrica Sopracenerina SA (SES)\n      contactPerson: Maurizio Bellanca\n      street: Piazza Grande 5\n      city: Locarno\n    title: Migrazione a SAP S/4\n    documentsLanguages:\n      - it\n    documentsSourceType: documents_source_email\n    offerLanguages:\n      - it\n    offerTypes:\n      - offer_external\n    publicationLanguages:\n      - it\n    processType: open\n    orderType: service\n    documentsSourceEmail: Concorso.IT@ses.ch\n    offerSpecificNote: L’offerta deve pervenire in busta chiusa con la seguente dicitura esterna:\n      \n      NON APRIRE!\n      Offerta per la migrazione a SAP S/4\n    offerAddress:\n      postalCode: 6600\n      name: Società Elettrica Sopracenerina SA (SES)\n      street: Piazza Grande 5\n      city: Locarno\n  procurement:\n    orderDescription: Migrazione a SAP S/4 \n      L'obiettivo della commessa è la migrazione del sistema gestionale SAP ECC HANA a SAP S/4HANA mediante approccio Brownfield, finalizzata all’ammodernamento della piattaforma ERP aziendale e alla sua evoluzione verso l’architettura SAP di nuova generazione. Il progetto comprende la conversione del sistema e dei dati, l’adeguamento dei processi e delle personalizzazioni esistenti, la revisione delle integrazioni con i sistemi aziendali, l’introduzione delle evolutive previste, l’adeguamento dei ruoli e dei profili autorizzativi, le attività di test, formazione e preparazione al Go-Live.\n      L’analisi dettagliata della situazione AS IS e TO BE, come pure la pianificazione temporale del progetto, sono definite nel documento denominato” SES move to S4 assessment”, allegato al capitolato.\n    processType: open\n    orderType: service\n    cpcCode:\n      code: b7f1e45b-1fe5-4e19-8cbb-98006291267d\n      label: Datenverarbeitung und verbundene Dienstleistungen\n    orderAddressOnlyDescription: no\n    executionDeadlineType: not_specified\n    variants: no\n    partialOffers: no\n    orderAddress:\n      postalCode: 6600\n      city: Locarno\n    contractDeadlineType: date_time\n    contractPeriod:\n      dateRange:\n        - 2027-03-01\n        - 2028-04-08\n    canContractBeExtended: no\n    options: no\n    cpvCode:\n      code: 72200000\n      label: Softwareprogrammierung und -beratung\n  terms:\n    termsType: defined\n    termsCriteria:\n      - description: La lingua utilizzata per la documentazione, le e-mail e tutte le interazioni con gli utenti business SES deve essere l’italiano ad eccezione dei seguenti due casi che potranno essere in lingua inglese:\n           -     I documenti tecnici o standard SAP.\n          -     Le interazioni prettamente IT tra specialisti SES e quelli del fornitore.\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: no\n    subContractorMultiApplicationAllowed: no\n    processType: open\n    orderType: service\n    preInvolvedVendor: La seguente ditta, che ha supportato SES durante le fasi di preparazione del presente capitolato, può partecipare alla presente gara:\n      Avvale Sagl\n      Via Tesserete 67\n      6942 Savosa\n      in quanto tutta la documentazione prodotta in queste fasi e ritenuta necessaria per la preparazione della presente documentazione di gara.\n    walkThroughNotes: non necessario\n    subContractorNote: Non sono ammessi subappalti.\n      La partecipazione al progetto di aziende dello stesso gruppo è ammessa e non è considerata quale subappalto ai fini della presente gara.\n    remediesNotice: Contro la presente documentazione di gara è data facoltà di ricorso al Tribunale cantonale amministrativo entro 10 (dieci) giorni dalla data di messa a disposizione degli atti. il ricorso non ha di principio effetto sospensivo.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: days_after\n    offerValidityNotes: Validità dell'offerta: 6 mesi dal termine per la presentazione delle offerte.\n    publicOfferOpening: yes\n    qnas:\n      - date: 2026-12-10\n        note: Domande pervenute oltre il termine indicato non saranno prese in considerazione.\n          Eventuali informazioni relative all’appalto dovranno essere richieste direttamente tramite il sito www.simap.ch. \n          Le risposte verranno messe a disposizione entro il 17.12.2026.\n          Nella misura in cui le risposte contengano modifiche agli atti di gara, contro tali modifiche è data facoltà di ricorso entro 10 (dieci) giorni a partire dalla messa a disposizione delle stesse.\n    processType: open\n    orderType: service\n    publicationDate: 2026-11-27\n    offerDeadline: 2027-01-12T11:00:00+01:00\n    offerValidityDeadlineDays: 180\n    offerOpening:\n      dateTime: 2027-01-12T11:15:00+01:00\n    offerOpeningNotes: presso la sede principale della \n      Società Elettrica Sopracenerina SA (SES) \n      Piazza Grande 5\n      6600 Locarno\n  type: tender\n  projectType: tender\n  criteria:\n    qualificationCriteriaInDocuments: no\n    qualificationCriteria:\n      - description: Al concorso sono ammesse unicamente le ditte che rispettano cumulativamente i requisiti seguenti:\n          a.\tL’offerente deve aver svolto almeno tre progetti di migrazione di sistemi esistenti da SAP ECC a  \n              SAP S/4 negli ultimi 5 anni (quale data di riferimento fa stato quella della fattura finale). \n              Sono ammessi solo progetti di migrazione eseguiti per clienti esterni e non progetti svolti per i\n              sistemi propri dell’offerente. \n          b.\tL’offerente deve rispettare tutti i criteri d’idoneità stabiliti dalla LCPubb e dal relativo regolamento\n              d’applicazione.\n        title: Criteri di ammissione\n        verification: Dichiarazioni o contratti, controfirmati dai committenti, che comprovino l'avvenuta esecuzione dei progetti di\n  [… gekürzt]"
-  },
-  {
-   "id": "90b09a41-675d-454c-aee5-fc39b751cfa0",
-   "nr": "47789",
-   "title": "Projet GVA Core - Intégration solution ERP - SAP S4/HANA",
-   "office": "Genève Aéroport",
-   "date": "2026-11-25",
-   "type": "tender",
-   "process": "open",
-   "deadline": "2027-01-05T11:00:00+01:00",
-   "cpv": [
-    "72000000",
-    "72227000"
-   ],
-   "score": 16,
-   "hits": [
-    "SAP (Titel)",
-    "S/4HANA",
-    "ERP (Titel)"
-   ],
-   "fields": {
-    "gegenstand": "Dans le cadre de son programme GVA Core, Genève Aéroport recherche un intégrateur chargé de la mise en œuvre de la solution SAP S/4HANA Cloud Private Edition ainsi que les solutions satellites associées. Le présent marché couvre l'ensemble des prestations d'intégration nécessaires à la mise en œuvre de l’ensemble de solutions proposées par SAP dans sa réponse, de la conception au déploiement, hypercare inclus.",
-    "eignung": "gemäss Ausschreibungsunterlagen",
-    "zuschlag": "gemäss Ausschreibungsunterlagen",
-    "lose": "",
-    "verfahren": "offen"
-   },
-   "url": "https://www.simap.ch/de/project-detail/90b09a41-675d-454c-aee5-fc39b751cfa0",
-   "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 1218\n      name: Genève Aéroport\n      street: Route de l'aéroport 21\n      city: Le Grand Saconnex\n    procurementRecipientAddress:\n      postalCode: 1218\n      name: Genève Aéroport\n      street: Route de l'aéroport 21\n      city: Le Grand Saconnex\n    title: Projet GVA Core - Intégration solution ERP - SAP S4/HANA\n    documentsLanguages:\n      - fr\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - fr\n    offerTypes:\n      - offer_external\n    publicationLanguages:\n      - fr\n    processType: open\n    orderType: service\n    offerSpecificNote: Les offres peuvent être déposées directement à la réception de GA située au 5ème étage, sise au 21 route de l’Aéroport, 1218 Le Grand-Saconnex, Suisse ou envoyées à l’adresse postale indiquée ci-après.\n      Seul le moment de la réception de l’offre fait foi.\n    offerAddress:\n      postalCode: 1215\n      name: Genève Aéroport\n      contactPerson: Charles Parmentier\n      street: case postale 100\n      city: GENEVE 15\n  procurement:\n    orderDescription: Dans le cadre de son programme GVA Core, Genève Aéroport recherche un intégrateur chargé de la mise en œuvre de la solution SAP S/4HANA Cloud Private Edition ainsi que les solutions satellites associées.\n      Le présent marché couvre l'ensemble des prestations d'intégration nécessaires à la mise en œuvre de l’ensemble de solutions proposées par SAP dans sa réponse, de la conception au déploiement, hypercare inclus.\n    processType: open\n    orderType: service\n    additionalCpvCodes:\n      - code: 72227000\n        label: Beratung im Bereich Software-Integration\n    orderAddressOnlyDescription: no\n    executionDeadlineType: not_specified\n    variants: no\n    partialOffers: no\n    orderAddress:\n      postalCode: 1215\n      city: GENEVE 15\n    contractDeadlineType: not_specified\n    canContractBeExtended: no\n    options: no\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: yes\n    processType: open\n    orderType: service\n    subContractorNote: La sous-traitance est autorisée selon les modalités décrites dans le document \"2.1.2.1_Conditions_administratives_appel_offres_Intégrateur_GVA_Core\".\n    remediesNotice: Le présent appel d’offres peut faire l’objet d’un recours auprès de la Chambre administrative de la Cour de justice, 10 rue Saint-Léger, case postale 1956, 1211 Genève 1, dans les dix jours dès sa publication. Le recours doit être signé, se référer au présent appel d'offres, contenir les conclusions dûment motivées avec indication des moyens de preuve.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: no\n    qnas:\n      - date: 2026-12-09\n    processType: open\n    orderType: service\n    publicationDate: 2026-11-25\n    offerDeadline: 2027-01-05T11:00:00+01:00\n    documentsAvailable:\n      dateRange:\n        - 2026-11-25\n        - 2027-01-05\n    expressionOfInterestUntil: 2027-01-05\n    offerValidityDeadlineDays: 180\n  type: tender\n  projectType: tender\n  criteria:\n    qualificationCriteriaInDocuments: yes\n    awardCriteriaSelection: criteria_in_documents\n    processType: open\n    orderType: service\n  base:\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    orderType: service\n    publicationTed: ja\n    title: Projet GVA Core - Intégration solution ERP - SAP S4/HANA\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: tender\n    publicationNumber: 47789-01\n    publicationDate: 2026-11-25\n    creationLanguage: fr\n    projectNumber: 47789\n  hasProjectDocuments: ja"
   },
   {
    "id": "d9f5b9de-09ee-455c-ac97-a9d37ef7055d",
@@ -1654,6 +1653,58 @@
    "text": "\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: Die Matterhorn Gotthard Bahn (MGBahn) – die öffentliche Verkehrsleistungen im Auftrag des Bundes sowie der Kantone Wallis, Uri und Graubünden erbringt – sowie die Gornergrat Bahn AG (GGB) – die touristische Fahrten auf den Gornergrat anbietet – sind Tochtergesellschaften der BVZ Holding AG.\n      Für beide Unternehmen stellt der digitale Vertrieb einen zentralen Verkaufskanal dar. Im Rahmen dieses Projekts wird eine öffentliche Ausschreibung durchgeführt, um einen geeigneten Anbieter für die Bereitstellung einer neuen Backend- und Middleware-Lösung zu evaluieren.\n    additionalCpvCodes:\n      - code: 48480000\n        label: Softwarepaket für Vertrieb, Marketing und Business-Intelligence\n    cpvCode:\n      code: 72232000\n      label: Entwicklung von Transaktionsverarbeitungssoftware und kundenspezifischer Software\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 3900\n      name: Beschaffungsstelle Matterhorn Gotthard Bahn\n      street: Dammweg 80\n      city: Glis\n    procurementRecipientAddress:\n      postalCode: 3900\n      name: BVZ Holding und deren Tochtergesellschaften\n      contactPerson: Kilian Bumann\n      street: Dammweg 80\n      city: Glis\n    title: Digitale Vertriebsplattform MGB/GGB\n    stateContractArea: ja\n    publicationTed: ja\n  decision:\n    awardDecisionWithJustification: ja\n    vendors:\n      - vendorName: Scheidt & Bachmann (Schweiz) GmbH\n        vendorAddress:\n          street: Güterstrasse 5\n          city: Ostermundigen\n          postalCode: 3072\n        price:\n          currency: chf\n          price: 3799715.0\n          vatType: full\n    numberOfSubmissions: 8\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-11-19\n    awardDecisionJustification: Das Angebot erreicht bei der Bewertung anhand der publizierten Zuschlagskriterien die höchste Gesamtpunktzahl und überzeugt insbesondere hinsichtlich Preis, Erfüllung der technischen Anforderungen sowie Vorgehens- und Betriebskonzept. In der Gesamtbewertung stellt es das vorteilhafteste Angebot dar.\n    remediesNotice: Gegen diese Verfügung kann gemäss Art. 56 Abs. 1 des Bundesgesetzes über das öffentliche Beschaffungswesen (BöB) innert 20 Tagen seit Eröffnung schriftlich Beschwerde beim Bundesverwaltungsgericht, Postfach, 9023 St. Gallen, erhoben werden. Die Beschwerde ist im Doppel einzureichen und hat die Begehren, deren Begründung mit Angabe der Beweismittel sowie die Unterschrift der beschwerdeführenden Person oder ihrer Vertretung zu enthalten. Eine Kopie der vorliegenden Verfügung und vorhandene Beweismittel sind beizulegen.\n      Die Bestimmungen des Verwaltungsverfahrensgesetzes (VwVG) über den Fristenstillstand finden gemäss Art. 56 Abs. 2 BöB keine Anwendung.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    publicationNumber: 41398-01\n    publicationDate: 2026-08-01\n  base:\n    publicationTed: ja\n    title: Digitale Vertriebsplattform MGB/GGB\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: award\n    publicationNumber: 41398-02\n    publicationDate: 2026-11-20\n    creationLanguage: de\n    projectNumber: 41398"
   },
   {
+   "id": "ed0d604c-909c-4eae-bef6-69c8f1dfeaf2",
+   "nr": "48906",
+   "title": "Schulmanagement-Software Gemeinde Ostermundigen",
+   "office": "Bildung Kultur Sport Ostermundigen",
+   "date": "2026-12-11",
+   "type": "tender",
+   "process": "open",
+   "deadline": "2027-02-26T00:00:00+01:00",
+   "cpv": [
+    "48000000",
+    "48190000",
+    "72212190",
+    "72260000",
+    "72263000"
+   ],
+   "score": 3,
+   "hits": [],
+   "fields": {
+    "gegenstand": "Die Gemeinde Ostermundigen beabsichtigt, für die Schulen Ostermundigen eine neue, integrierte Schulmanagement-Software zu beschaffen. Die Lösung soll die bestehenden Anwendungen iCampus, LehrerOffice und Klapp soweit sinnvoll ablösen und die schulischen, administrativen, organisatorischen und pädagogischen Prozesse auf einer einheitlichen Plattform unterstützen. Die neue Software soll insbesondere die Verwaltung von Schülerinnen und Schülern, Klassen, Schulen und Personaldaten, die schulische Planung und Organisation, die pädagogische Dokumentation, die Kommunikation mit Erziehungsberechtigten sowie die Prozesse der Tagesschulen und Schulsozialarbeit abdecken. Zudem sind die erforderlichen Schnittstellen zu bestehenden Umsystemen sicherzustellen. Der Auftrag umfasst die Bereitstellung und Konfiguration der Software, die Migration bestehender Datenbestände, die Realisierung der erforderlichen Schnittstellen, die Durchführung von Tests, die Schulung der Anwenderinnen und Anwender sowie die Einführung und Inbetriebnahme. Ebenfalls Bestandteil der Beschaffung sind der anschliessende Betrieb, die Wartung, der Support und die Weiterentwicklung der Lösung. Die Einführung ist ab dem viert…",
+    "eignung": "gemäss Ausschreibungsunterlagen",
+    "zuschlag": "gemäss Ausschreibungsunterlagen",
+    "lose": "",
+    "verfahren": "offen"
+   },
+   "url": "https://www.simap.ch/de/project-detail/ed0d604c-909c-4eae-bef6-69c8f1dfeaf2",
+   "text": "\n  project-info:\n    dialog: no\n    documentsWithCosts: no\n    procOfficeAddress:\n      postalCode: 3072\n      name: Bildung Kultur Sport Ostermundigen\n      street: 6 Mitteldorfstrasse\n      city: Ostermundigen\n    procurementRecipientAddress:\n      postalCode: 3072\n      name: Bildung Kultur Sport Ostermundigen\n      street: 6 Mitteldorfstrasse\n      city: Ostermundigen\n    title: Schulmanagement-Software Gemeinde Ostermundigen\n    documentsLanguages:\n      - de\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n    offerTypes:\n      - offer_external\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: service\n    offerAddress:\n      postalCode: 3072\n      name: Bildung Kultur Sport Ostermundigen\n      contactPerson: Andrea Rechsteiner\n      street: 6 Mitteldorfstrasse\n      city: Ostermundigen\n  procurement:\n    orderDescription: Die Gemeinde Ostermundigen beabsichtigt, für die Schulen Ostermundigen eine neue, integrierte Schulmanagement-Software zu beschaffen. Die Lösung soll die bestehenden Anwendungen iCampus, LehrerOffice und Klapp soweit sinnvoll ablösen und die schulischen, administrativen, organisatorischen und pädagogischen Prozesse auf einer einheitlichen Plattform unterstützen.\n      \n      Die neue Software soll insbesondere die Verwaltung von Schülerinnen und Schülern, Klassen, Schulen und Personaldaten, die schulische Planung und Organisation, die pädagogische Dokumentation, die Kommunikation mit Erziehungsberechtigten sowie die Prozesse der Tagesschulen und Schulsozialarbeit abdecken. Zudem sind die erforderlichen Schnittstellen zu bestehenden Umsystemen sicherzustellen.\n      \n      Der Auftrag umfasst die Bereitstellung und Konfiguration der Software, die Migration bestehender Datenbestände, die Realisierung der erforderlichen Schnittstellen, die Durchführung von Tests, die Schulung der Anwenderinnen und Anwender sowie die Einführung und Inbetriebnahme. Ebenfalls Bestandteil der Beschaffung sind der anschliessende Betrieb, die Wartung, der Support und die Weiterentwicklung der Lösung.\n      \n      Die Einführung ist ab dem vierten Quartal 2027 vorgesehen und soll bis zum Schulstart 2029 abgeschlossen sein\n    processType: open\n    orderType: service\n    additionalCpvCodes:\n      - code: 48000000\n        label: Softwarepaket und Informationssysteme\n      - code: 72212190\n        label: Entwicklung von Unterrichtssoftware\n      - code: 72260000\n        label: Dienstleistungen in Verbindung mit Software\n      - code: 72263000\n        label: Software-Implementierung\n    orderAddressOnlyDescription: no\n    executionDeadlineType: not_specified\n    variants: no\n    partialOffers: no\n    orderAddress:\n      postalCode: 3072\n      city: Ostermundigen\n    contractDeadlineType: not_specified\n    canContractBeExtended: yes\n    options: yes\n    optionsNote: Gemäss den in den Dokumenten genannten Inhalten.\n    cpvCode:\n      code: 48190000\n      label: Unterrichtssoftwarepaket\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: yes\n    processType: open\n    orderType: service\n    remediesNotice: Diese Ausschreibung kann innert 20 Tagen seit ihrer Publikation auf www.simap.ch mit Beschwerde beim Regierungsstatthalteramt Bern-Mittelland, Poststrasse 25 in 3071 Ostermundigen angefochten werden. Eine allfällige Beschwerde muss einen Antrag, die Angabe von Tatsachen und Beweismitteln, eine Begründung sowie eine Unterschrift enthalten. Die angefochtene Ausschreibung und greifbare Beweismittel sind beizulegen.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: date_time\n    publicOfferOpening: no\n    qnas:\n      - date: 2027-02-01\n    otherAppointments:\n      - name: Fachgespräche\n        date: 2027-04-06\n    processType: open\n    orderType: service\n    publicationDate: 2026-12-11\n    offerDeadline: 2027-02-26T00:00:00+01:00\n    offerValidityDeadlineDate: 2027-12-31\n    offerOpening:\n      dateTime: 2027-03-01T00:00:00+01:00\n      ignoreTime: ja\n  type: tender\n  projectType: tender\n  criteria:\n    qualificationCriteriaInDocuments: yes\n    awardCriteriaSelection: criteria_in_documents\n    processType: open\n    orderType: service\n  base:\n    cpvCode:\n      code: 48190000\n      label: Unterrichtssoftwarepaket\n    orderType: service\n    title: Schulmanagement-Software Gemeinde Ostermundigen\n    projectType: tender\n    processType: open\n    lotsType: without\n    type: tender\n    publicationNumber: 48906-01\n    publicationDate: 2026-12-11\n    creationLanguage: de\n    projectNumber: 48906\n  hasProjectDocuments: ja"
+  },
+  {
+   "id": "aad992e4-e9bf-4428-9289-c62a59177015",
+   "nr": "48262",
+   "title": "AO Maintenance Oracle DISTIC 2027-30",
+   "office": "Service de conseil et de soutien pour les marchés publics de l'Université de Genève",
+   "date": "2026-12-11",
+   "type": "tender",
+   "process": "open",
+   "deadline": "2027-02-01T12:00:00+01:00",
+   "cpv": [
+    "72212218"
+   ],
+   "score": 3,
+   "hits": [],
+   "fields": {
+    "gegenstand": "La DISTIC opère les services informatiques centraux de l’Université de Genève. Une partie de ces services informatiques reposent sur la technologie Oracle, notamment les bases de données, les serveurs applicatifs WebLogic et des outils de gestion. Les licences ont été achetées il y a plusieurs années et les Services de Support Technique (“Oracle Technical Support Services”) de ces licences sont renouvelés régulièrement, sur la base d’un contrat pluriannuel. Les Services de Support Technique d’Oracle nous permet d’accéder au support officiel Oracle et de bénéficier des mises à jour des logiciels Oracle licenciés.",
+    "eignung": "Être officiellement autorisé",
+    "zuschlag": "Prix (Gewichtung 80); Qualité de l'entreprise: développement durable (Gewichtung 10); Qualité de l'offre (Gewichtung 10)",
+    "lose": "",
+    "verfahren": "offen"
+   },
+   "url": "https://www.simap.ch/de/project-detail/aad992e4-e9bf-4428-9289-c62a59177015",
+   "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 1211\n      name: Service de conseil et de soutien pour les marchés publics de l'Université de Genève\n      street: Rue du Général- Dufour 24\n      city: Genève 4\n    procurementRecipientAddress:\n      postalCode: 1211\n      name: Division du Système et des Technologies de l'Information et de la Communication (DISTIC)\n      street: Rue du Général- Dufour 24\n      city: Genève 4\n    title: AO Maintenance Oracle DISTIC 2027-30\n    documentsLanguages:\n      - fr\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - fr\n    offerTypes:\n      - offer_digital_simap\n    publicationLanguages:\n      - fr\n    processType: open\n    orderType: service\n    offerSpecificNote: Voir dossier administratif\n  procurement:\n    orderDescription: La DISTIC opère les services informatiques centraux de l’Université de Genève. Une partie de ces services informatiques reposent sur la technologie Oracle, notamment les bases de données, les serveurs applicatifs WebLogic et des outils de gestion. Les licences ont été achetées il y a plusieurs années et les Services de Support Technique (“Oracle Technical Support Services”) de ces licences sont renouvelés régulièrement, sur la base d’un contrat pluriannuel. Les Services de Support Technique d’Oracle nous permet d’accéder au support officiel Oracle et de bénéficier des mises à jour des logiciels Oracle licenciés.\n    processType: open\n    orderType: service\n    orderAddressOnlyDescription: no\n    executionDeadlineType: not_specified\n    executionNote: Voir cahier des charges\n    variants: no\n    partialOffers: no\n    orderAddress:\n      postalCode: 1211\n      city: Genève\n    contractDeadlineType: not_specified\n    canContractBeExtended: no\n    options: no\n    cpvCode:\n      code: 72212218\n      label: Entwicklung von Lizenzmanagementsoftware\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: no\n    subContractorMultiApplicationAllowed: no\n    processType: open\n    orderType: service\n    walkThroughNotes: Non\n    termsNote: Notamment P2/P6\n    remediesNotice: Le présent appel d’offres peut faire l’objet d’un recours auprès de la Chambre administrative de la Cour de justice, 10 rue Saint-Léger, case postale 1956, 1211 Genève 1, dans les dix jours dès sa publication. Le recours doit être signé, se référer au présent appel d'offres, contenir les conclusions dûment motivées avec indication des moyens de preuve.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: no\n    qnas:\n      - date: 2026-12-22\n    processType: open\n    orderType: service\n    publicationDate: 2026-12-11\n    offerDeadline: 2027-02-01T12:00:00+01:00\n    offerValidityDeadlineDays: 90\n  type: tender\n  projectType: tender\n  criteria:\n    qualificationCriteriaInDocuments: no\n    qualificationCriteria:\n      - description: à vendre ou revendre de la maintenance Oracle\n        title: Être officiellement autorisé\n        verification: voir cahier des charges\n    awardCriteriaSelection: criteria_defined\n    awardCriteria:\n      - description: Selon point 4.9 du dossier administratif\n        title: Prix\n        isPriceCriterion: ja\n        weighting: 80\n      - description: Voir point 4.6 du dossier administratif\n        title: Qualité de l'entreprise: développement durable\n        weighting: 10\n      - description: Voir point 4.6 du dossier administratif\n        title: Qualité de l'offre\n        weighting: 10\n    processType: open\n    orderType: service\n  base:\n    cpvCode:\n      code: 72212218\n      label: Entwicklung von Lizenzmanagementsoftware\n    orderType: service\n    publicationTed: ja\n    title: AO Maintenance Oracle DISTIC 2027-30\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: tender\n    publicationNumber: 48262-01\n    publicationDate: 2026-12-11\n    creationLanguage: fr\n    projectNumber: 48262\n  hasProjectDocuments: ja"
+  },
+  {
    "id": "f76d9d2f-d05d-4e77-9bdd-4acbabc06a05",
    "nr": "49142",
    "title": "Programme PACTE   « Renforcer les capacités de gestion et de reporting financiers de l’EVAM et simplifier les mécanismes financiers avec le Canton »",
@@ -2494,55 +2545,6 @@
    },
    "url": "https://www.simap.ch/de/project-detail/62a1ffbd-8a0e-472b-8135-03abc61ba380",
    "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    procOfficeAddress:\n      postalCode: 8092\n      name: ETH Zürich - Abt. Procurement Services VPIN\n      contactPerson: Thomas Benz\n      url: https://www.ethz.ch\n      street: Binzmühlestrasse 130\n      city: Zürich\n    procurementRecipientAddress:\n      postalCode: 8092\n      name: ETH Zürich - Abt. Real Estate Management\n      url: https://www.ethz.ch\n      street: Binzmühlestrasse 130\n      city: Zürich\n    title: Common Data Environment (CDE) für Bauprojekte der ETH Zürich\n    documentsLanguages:\n      - de\n      - it\n      - en\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n      - en\n    offerTypes:\n      - offer_digital_simap\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: service\n    offerSpecificNote: Gemäss Ausschreibungsunterlagen\n  procurement:\n    orderDescription: Die ETH Zürich sucht eine Plattform für die Abwicklung ihrer Bauprojekte. Die neue Plattform organisiert Modelle, Pläne, Dokumente, Aufgaben und Protokolle an einem zentralen Ort und ermöglicht so für alle Beteiligten eine strukturierte, nachvollziehbare und einheitliche Projektabwicklung der ETH Bauprojekte.\n    processType: open\n    orderType: service\n    additionalCpvCodes:\n      - code: 72000000\n        label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    orderAddressOnlyDescription: no\n    executionDeadlineType: not_specified\n    executionNote: Gemäss Ausschreibungsunterlagen\n    variants: no\n    partialOffers: no\n    orderAddress:\n      postalCode: 8092\n      city: Zürich\n    contractDeadlineType: not_specified\n    canContractBeExtended: yes\n    options: yes\n    optionsNote: Optionale Dienstleistungen gemäss Ausschreibungsunterlagen.\n    cpvCode:\n      code: 48100000\n      label: Branchenspezifisches Softwarepaket\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: yes\n    processType: open\n    orderType: service\n    subContractorNote: Zieht die Anbieterin zur Leistungserfüllung Subunternehmer bei, übernimmt sie die Gesamtverantwortung. Sie führt alle beteiligten Subunternehmer mit den ihnen zugewiesenen Rollen auf.\n    remediesNotice: Gegen diese Verfügung kann gemäss Art. 56 Abs. 1 des Bundesgesetzes über das öffentliche Beschaffungswesen (BöB) innert 20 Tagen seit Eröffnung schriftlich Beschwerde beim Bundesverwaltungsgericht, Postfach, 9023 St. Gallen, erhoben werden. Die Beschwerde ist im Doppel einzureichen und hat die Begehren, deren Begründung mit Angabe der Beweismittel sowie die Unterschrift der beschwerdeführenden Person oder ihrer Vertretung zu enthalten. Eine Kopie der vorliegenden Verfügung und vorhandene Beweismittel sind beizulegen.\n      Die Bestimmungen des Verwaltungsverfahrensgesetzes (VwVG) über den Fristenstillstand finden gemäss Art. 56 Abs. 2 BöB keine Anwendung.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: no\n    qnas:\n      - date: 2026-11-26\n        note: Bitte Formvorschriften in den Ausschreibungsunterlagen beachten.\n    processType: open\n    orderType: service\n    publicationDate: 2026-11-12\n    offerDeadline: 2026-12-22T23:59:00+01:00\n    specificDeadlinesAndFormalRequirements: Gemäss Ausschreibungsunterlagen\n    offerValidityDeadlineDays: 180\n  type: tender\n  projectType: tender\n  referencingPub:\n    pubType: advance_notice\n    projectType: tender\n    processType: open\n    publicationNumber: 45155-01\n    publicationDate: 2026-10-01\n  criteria:\n    qualificationCriteriaInDocuments: yes\n    awardCriteriaSelection: criteria_in_documents\n    processType: open\n    orderType: service\n  base:\n    cpvCode:\n      code: 48100000\n      label: Branchenspezifisches Softwarepaket\n    orderType: service\n    title: Common Data Environment (CDE) für Bauprojekte der ETH Zürich\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: tender\n    publicationNumber: 45155-02\n    publicationDate: 2026-11-12\n    creationLanguage: de\n    translationLanguages:\n      - language: fr\n        type: complete\n      - language: it\n        type: complete\n    projectNumber: 45155\n  hasProjectDocuments: ja"
-  },
-  {
-   "id": "e244b250-40d4-4d09-9639-296ef07ff814",
-   "nr": "44163",
-   "title": "E-Learning Bibliothek",
-   "office": "Kanton Zürich",
-   "date": "2026-11-10",
-   "type": "tender",
-   "process": "open",
-   "deadline": "2026-12-22T12:00:00+01:00",
-   "cpv": [
-    "72000000",
-    "80420000"
-   ],
-   "score": 3,
-   "hits": [],
-   "fields": {
-    "gegenstand": "Mit der vorliegenden Ausschreibung soll eine E-Learning Bibliothek beschafft werden, die das bestehende Lern- und Weiterbildungsangebot gezielt um kleinformatige, zeit- und ortsunabhängig nutzbare Lernformate wie E-Learnings, Videos, Podcasts oder weitere digitale Lernformate ergänzt.",
-    "eignung": "gemäss Ausschreibungsunterlagen",
-    "zuschlag": "gemäss Ausschreibungsunterlagen",
-    "lose": "",
-    "verfahren": "offen"
-   },
-   "url": "https://www.simap.ch/de/project-detail/e244b250-40d4-4d09-9639-296ef07ff814",
-   "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 8090\n      name: Kanton Zürich\n      street: Walcheplatz 1\n      city: Zürich\n    title: E-Learning Bibliothek\n    documentsLanguages:\n      - de\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n    offerTypes:\n      - offer_digital_simap\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: service\n  procurement:\n    orderDescription: Mit der vorliegenden Ausschreibung soll eine E-Learning Bibliothek beschafft werden, die das bestehende Lern- und Weiterbildungsangebot gezielt um kleinformatige, zeit- und ortsunabhängig nutzbare Lernformate wie E-Learnings, Videos, Podcasts oder weitere digitale Lernformate ergänzt.\n    processType: open\n    orderType: service\n    additionalCpvCodes:\n      - code: 80420000\n        label: E-Learning\n    orderAddressOnlyDescription: no\n    executionDeadlineType: not_specified\n    executionNote: Bedingungen in den Dokumenten\n    variants: no\n    partialOffers: no\n    orderAddress:\n      postalCode: 8090\n      city: Zürich\n    contractDeadlineType: days_after\n    contractDays: 30\n    canContractBeExtended: no\n    options: no\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: yes\n    processType: open\n    orderType: service\n    remediesNotice: Gegen diese Ausschreibung kann innert 20 Tagen, von der Publikation an gerechnet, beim Verwaltungsgericht des Kantons Zürich, Freischützgasse 1, Postfach, 8090 Zürich, schriftlich Beschwerde eingereicht werden. Die Beschwerdeschrift ist im Doppel einzureichen. Sie muss einen Antrag und dessen Begründung enthalten. Die angefochtene Ausschreibung ist beizulegen. Die angerufenen Beweismittel sind genau zu bezeichnen und, soweit möglich, beizulegen.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: no\n    qnas:\n      - date: 2026-11-24\n    processType: open\n    orderType: service\n    publicationDate: 2026-11-10\n    offerDeadline: 2026-12-22T12:00:00+01:00\n    offerValidityDeadlineDays: 180\n    offerOpening:\n      dateTime: 2026-12-22T00:00:00+01:00\n      ignoreTime: ja\n  type: tender\n  projectType: tender\n  criteria:\n    qualificationCriteriaInDocuments: yes\n    awardCriteriaSelection: criteria_in_documents\n    processType: open\n    orderType: service\n  base:\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    orderType: service\n    publicationTed: ja\n    title: E-Learning Bibliothek\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: tender\n    publicationNumber: 44163-01\n    publicationDate: 2026-11-10\n    creationLanguage: de\n    translationLanguages:\n      - language: fr\n        type: summary\n    projectNumber: 44163\n  hasProjectDocuments: ja"
-  },
-  {
-   "id": "659c9e27-1472-4fbf-b304-f111d23e3f85",
-   "nr": "47143",
-   "title": "regiosuisse: Kommunikationsdienstleistungen, Website und Events",
-   "office": "Staatssekretariat für Wirtschaft (SECO) - Standortförderung",
-   "date": "2026-11-10",
-   "type": "tender",
-   "process": "open",
-   "deadline": "2027-01-12T23:59:00+01:00",
-   "cpv": [
-    "79416000"
-   ],
-   "score": 3,
-   "hits": [],
-   "fields": {
-    "gegenstand": "Diese Ausschreibung und die damit verbundenen Dienstleistungen tragen zur Umsetzung des Auftrags der Wissensmanagement- und Netzwerkstelle regiosuisse (nachfolgend «regiosuisse») zwischen Januar 2028 und Juni 2032 bei. Die Dienstleistungen ergänzen diejenigen des Los1 des 2023 vergebenen regiosuisse-Auftrags (regiosuisse-Leistungen «Leitung der Netzwerkstelle, wissensintensive Veranstaltungen und Analysen»), der sich ebenfalls bis 2032 erstreckt. Neben der Mandatsführung betrifft der Grossteil der Leistungen die Umsetzung von Kommunikationsmassnahmen, insbesondere über die Website regiosuisse.ch, sowie die Organisation von Events. regiosuisse wurde 2008 gegründet und hat sich als wichtige Akteurin im Bereich des Wissensmanagements und der Wissensverbreitung zur Regionalentwicklung sowie bei der Vernetzung relevanter Akteure etabliert. Die Neue Regionalpolitik (NRP) stand von Anfang an im Mittelpunkt ihres Auftrags. Das Staatssekretariat für Wirtschaft (SECO) ist für die Umsetzung der NRP und damit für den Auftrag von regiosuisse zuständig. Ab 2016 wurde das Wissensmanagement im Zusammenhang mit der Agglomerationspolitik (AggloPol) und der Politik für die ländlichen Räume und Bergg…",
-    "eignung": "EK 1; EK 2; EK 3; EK 4; EK 5; EK 6; EK 7; EK 8",
-    "zuschlag": "ZK 1; ZK 2; ZK 3; ZK 4; ZK 5; ZK 6; ZK 7; ZK 8; ZK 9; ZK 10; ZK 11; ZK 12",
-    "lose": "",
-    "verfahren": "offen"
-   },
-   "url": "https://www.simap.ch/de/project-detail/659c9e27-1472-4fbf-b304-f111d23e3f85",
-   "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    procOfficeAddress:\n      postalCode: 3003\n      name: Staatssekretariat für Wirtschaft (SECO) - Standortförderung\n      street: Holzikofenweg 36\n      city: Bern\n    procurementRecipientAddress:\n      postalCode: 3003\n      name: Staatssekretariat für Wirtschaft (SECO) - Standortförderung\n      street: Holzikofenweg 36\n      city: Bern\n    title: regiosuisse: Kommunikationsdienstleistungen, Website und Events\n    documentsLanguages:\n      - de\n      - fr\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n      - fr\n      - it\n    offerTypes:\n      - offer_digital_simap\n    publicationLanguages:\n      - de\n      - fr\n    processType: open\n    orderType: service\n    offerSpecificNote: Hinweise:\n      \n      - Bitte laden Sie keine einzelnen Dokumente hoch, sondern fügen Sie vor dem Hochladen alle Angebotsbestandteile in einem ZIP-Ordner zusammen.\n      - Stellen Sie sicher, dass Sie die Übermittlung des Angebots mittels der Schaltfläche «Angebot einreichen» abschliessen und der Status auf «Angebot eingereicht» in grüner Farbe wechselt, ansonsten Ihr Angebot nicht als eingereicht gilt. Sie erhalten eine von der simap-Plattform automatisch generierte Bestätigung via E-Mail.\n      \n      Zudem ist Folgendes zu beachten:\n      Das Angebot ist durch die zeichnungsberechtigte(n) Person(en) gültig zu unterzeichnen.\n  procurement:\n    orderDescription: Diese Ausschreibung und die damit verbundenen Dienstleistungen tragen zur Umsetzung des Auftrags der Wissensmanagement- und Netzwerkstelle regiosuisse (nachfolgend «regiosuisse») zwischen Januar 2028 und Juni 2032 bei. Die Dienstleistungen ergänzen diejenigen des Los1 des 2023 vergebenen regiosuisse-Auftrags (regiosuisse-Leistungen «Leitung der Netzwerkstelle, wissensintensive Veranstaltungen und Analysen»), der sich ebenfalls bis 2032 erstreckt. Neben der Mandatsführung betrifft der Grossteil der Leistungen die Umsetzung von Kommunikationsmassnahmen, insbesondere über die Website regiosuisse.ch, sowie die Organisation von Events.\n      regiosuisse wurde 2008 gegründet und hat sich als wichtige Akteurin im Bereich des Wissensmanagements und der Wissensverbreitung zur Regionalentwicklung sowie bei der Vernetzung relevanter Akteure etabliert. Die Neue Regionalpolitik (NRP) stand von Anfang an im Mittelpunkt ihres Auftrags. Das Staatssekretariat für Wirtschaft (SECO) ist für die Umsetzung der NRP und damit für den Auftrag von regiosuisse zuständig. Ab 2016 wurde das Wissensmanagement im Zusammenhang mit der Agglomerationspolitik (AggloPol) und der Politik für die ländlichen Räume und Berggebiete (P-LRB) in die Leistungsvereinbarung mit regiosuisse aufgenommen.\n    processType: open\n    orderType: service\n    orderAddressOnlyDescription: yes\n    orderAddressDescription: In der Schweiz in den Räumlichkeiten des Auftragnehmers.\n    executionDeadlineType: not_specified\n    executionNote: 01.01.2028 – 31.12.2031 für den Grundauftrag; 01.01.2032 – 30.06.2032 für die Optionen\n    variants: no\n    partialOffers: no\n    contractDeadlineType: date_time\n    contractPeriod:\n      dateRange:\n        - 2028-01-01\n        - 2032-06-30\n    canContractBeExtended: no\n    options: yes\n    optionsNote: Die Optionen entsprechen den Leistungsgegenständen P2–3, die insgesamt den Zeitraum vom 1. Januar 2032 bis zum 30. Juni 2032 abdecken. Diese Optionen beziehen sich zum einen auf die Aufgaben, die zu dem Abschluss des Mandats erforderlich sind. Andererseits ermöglichen sie einen bestmöglichen Übergang zu den Anbieterinnen, die regiosuisse nach 2031 übernehmen werden, vorausgesetzt, das regiosuisse-Mandat wird ab 2032 in ähnlicher Form fortgeführt.\n    cpvCode:\n      code: 79416000\n      label: Öffentlichkeitsarbeit\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: no\n    processType: open\n    orderType: service\n    remediesNotice: Gegen diese Verfügung kann gemäss Art. 56 Abs. 1 des Bundesgesetzes über das öffentliche Beschaffungswesen (BöB) innert 20 Tagen seit Eröffnung schriftlich Beschwerde beim Bundesverwaltungsgericht, Postfach, 9023 St. Gallen, erhoben werden. Die Beschwerde ist im Doppel einzureichen und hat die Begehren, deren Begründung mit Angabe der Beweismittel sowie die Unterschrift der beschwerdeführenden Person oder ihrer Vertretung zu enthalten. Eine Kopie der vorliegenden Verfügung und vorhandene Beweismittel sind beizulegen.\n      Die Bestimmungen des Verwaltungsverfahrensgesetzes (VwVG) über den Fristenstillstand finden gemäss Art. 56 Abs. 2 BöB keine Anwendung.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: no\n    qnas:\n      - date: 2026-11-30\n        note: Falls sich beim Erstellen des Angebots Fragen ergeben, können Sie diese anonymisiert ins Frageforum auf www.simap.ch stellen.\n          Zu spät eingereichte Fragen können nicht mehr beantwortet werden.\n          Die Anbieter werden per E-Mail informiert, sobald die Antworten auf www.simap.ch publiziert sind.\n    processType: open\n    orderType: service\n    publicationDate: 2026-11-10\n    offerDeadline: 2027-01-12T23:59:00+01:00\n    offerValidityDeadlineDays: 180\n  type: tender\n  projectType: tender\n  criteria:\n    qualificationCriteriaInDocuments: no\n    qualificationCriteria:\n      - description: Wirtschaftliche/finanzielle Leistungsfähigkeit\n          Die Anbieterin verfügt über eine genügende wirtschaftliche/finanzielle Leistungsfähigkeit, um den Auftrag erfüllen zu können.\n        title: EK 1\n        verification: Auszug aus dem Betreibungsregister nicht älter als 3 Monate zum Zeitpunkt der Aufforderung durch die Bedarfsstelle. Bei Anbietern aus dem Ausland vergleichbare aktuelle, amtliche Urkunde des Auslandes. \n          Hinweis: Die Vergabestelle überprüft elektronisch den Auszug aus dem Zentralen\n  [… gekürzt]"
   }
  ]
 }
