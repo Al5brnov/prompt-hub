@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T18:10:04+00:00",
+ "generatedAt": "2026-12-17T22:14:27+00:00",
  "since": "2026-11-17",
  "keywords": [
   "SAP",
@@ -128,7 +128,7 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 799,
+ "durationSec": 112,
  "detailsCached": 170,
  "detailsLoaded": 0,
  "dropped": {
@@ -142,12 +142,7 @@
  },
  "count": 74,
  "diagnostics": [
-  "Cookies nach Seed: SCDID_S",
-  "Suche «Beschaffungslösung»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «Signavio»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «AMS»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «Testmanagement»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Wiederholt: 4 Suchen, weiterhin fehlgeschlagen: keine"
+  "Cookies nach Seed: SCDID_S"
  ],
  "rejected": [
   {
