@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T11:59:47+00:00",
+ "generatedAt": "2026-12-17T18:10:04+00:00",
  "since": "2026-11-17",
  "keywords": [
   "SAP",
@@ -70,7 +70,7 @@
   "participant_selection",
   "advance_notice"
  ],
- "candidates": 346,
+ "candidates": 348,
  "searchWords": [
   "SAP",
   "S/4HANA",
@@ -128,11 +128,11 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 926,
+ "durationSec": 799,
  "detailsCached": 170,
  "detailsLoaded": 0,
  "dropped": {
-  "vorab": 137,
+  "vorab": 139,
   "cpv": 31,
   "score": 31,
   "frist": 11,
@@ -143,15 +143,11 @@
  "count": 74,
  "diagnostics": [
   "Cookies nach Seed: SCDID_S",
-  "Suche «Beschaffungslösung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Beschaffungsplattform»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Order-to-Cash»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «E-Shop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «gestionale»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Onlineschalter»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Beschaffungslösung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Beschaffungsplattform»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Wiederholt: 6 Suchen, weiterhin fehlgeschlagen: Beschaffungslösung, Beschaffungsplattform"
+  "Suche «Beschaffungslösung»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «Signavio»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «AMS»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «Testmanagement»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Wiederholt: 4 Suchen, weiterhin fehlgeschlagen: keine"
  ],
  "rejected": [
   {
