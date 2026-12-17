@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-16T23:25:15+00:00",
- "since": "2026-11-16",
+ "generatedAt": "2026-12-17T11:59:47+00:00",
+ "since": "2026-11-17",
  "keywords": [
   "SAP",
   "S/4HANA",
@@ -70,7 +70,7 @@
   "participant_selection",
   "advance_notice"
  ],
- "candidates": 352,
+ "candidates": 346,
  "searchWords": [
   "SAP",
   "S/4HANA",
@@ -128,13 +128,13 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 1150,
- "detailsCached": 168,
- "detailsLoaded": 5,
+ "durationSec": 926,
+ "detailsCached": 170,
+ "detailsLoaded": 0,
  "dropped": {
-  "vorab": 139,
+  "vorab": 137,
   "cpv": 31,
-  "score": 34,
+  "score": 31,
   "frist": 11,
   "ausschluss": 10,
   "zeit": 0,
@@ -143,15 +143,15 @@
  "count": 74,
  "diagnostics": [
   "Cookies nach Seed: SCDID_S",
-  "Suche «ERP-System»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Warenwirtschaft»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Onlineshop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Kundenportal»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «Webshop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Instandhaltung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Lagerverwaltung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «ERP-System»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Wiederholt: 7 Suchen, weiterhin fehlgeschlagen: ERP-System"
+  "Suche «Beschaffungslösung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Beschaffungsplattform»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Order-to-Cash»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «E-Shop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «gestionale»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Onlineschalter»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Beschaffungslösung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Beschaffungsplattform»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Wiederholt: 6 Suchen, weiterhin fehlgeschlagen: Beschaffungslösung, Beschaffungsplattform"
  ],
  "rejected": [
   {
@@ -308,21 +308,6 @@
    "title": "Leitsystem für TGB",
    "score": 2,
    "why": " | CPV 48000000,65100000,65300000"
-  },
-  {
-   "title": "COP - Cadastre des ouvrages de protection",
-   "score": 2,
-   "why": " | CPV 72000000"
-  },
-  {
-   "title": "Prestation de Technical Leader Java",
-   "score": 2,
-   "why": " | CPV 72000000"
-  },
-  {
-   "title": "Renouvellement souscription Ping Identity 2027-2029",
-   "score": 2,
-   "why": " | CPV 72000000"
   },
   {
    "title": "MP-260000 Gesamterneuerung Osttangente Basel / Digitalisierung Archiv",
