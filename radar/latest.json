@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T18:01:21+00:00",
+ "generatedAt": "2026-12-18T22:28:21+00:00",
  "since": "2026-11-18",
  "keywords": [
   "SAP",
@@ -128,9 +128,9 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 1009,
- "detailsCached": 172,
- "detailsLoaded": 2,
+ "durationSec": 1264,
+ "detailsCached": 174,
+ "detailsLoaded": 0,
  "dropped": {
   "vorab": 125,
   "cpv": 33,
@@ -143,13 +143,14 @@
  "count": 76,
  "diagnostics": [
   "Cookies nach Seed: SCDID_S",
+  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «Beschaffungslösung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Kundenportal»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «WalkMe»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Workshop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Anforderungsanalyse»: URLError bei /publications/v2/project/project-search: <urlopen error _ssl.c:994: The handshake operation timed out>",
   "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Ariba»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Softwareevaluation»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Webshop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Rechnungswesen»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Fallbearbeitung»: URLError bei /publications/v2/project/project-search: <urlopen error _ssl.c:994: The handshake operation timed out>",
-  "Wiederholt: 6 Suchen, weiterhin fehlgeschlagen: keine"
+  "Wiederholt: 6 Suchen, weiterhin fehlgeschlagen: BTP"
  ],
  "rejected": [
   {
