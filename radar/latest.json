@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T11:47:26+00:00",
+ "generatedAt": "2026-12-18T18:01:21+00:00",
  "since": "2026-11-18",
  "keywords": [
   "SAP",
@@ -128,13 +128,13 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 1337,
- "detailsCached": 164,
- "detailsLoaded": 8,
+ "durationSec": 1009,
+ "detailsCached": 172,
+ "detailsLoaded": 2,
  "dropped": {
   "vorab": 125,
-  "cpv": 32,
-  "score": 33,
+  "cpv": 33,
+  "score": 32,
   "frist": 10,
   "ausschluss": 10,
   "zeit": 0,
@@ -144,14 +144,12 @@
  "diagnostics": [
   "Cookies nach Seed: SCDID_S",
   "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Ariba»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «CRM»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Digitalisierung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «E-Government»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Personaladministration»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Wiederholt: 6 Suchen, weiterhin fehlgeschlagen: keine",
-  "Details 40105: URLError bei /publications/v1/project/89d79cf6-7047-408a-8b8a-08e2e044b3e2/publication-details/f8412210-b455-4982-9fe0-be61b2039b57: <urlopen error [Errno 111] Connection refused>",
-  "Details 36103: URLError bei /publications/v1/project/137d5d67-4834-4a47-b418-553ef21a943e/publication-details/5efd0b24-7128-406d-8eae-e83f6720fef4: <urlopen error [Errno 111] Connection refused>"
+  "Suche «Ariba»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Softwareevaluation»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Webshop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Rechnungswesen»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Fallbearbeitung»: URLError bei /publications/v2/project/project-search: <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "Wiederholt: 6 Suchen, weiterhin fehlgeschlagen: keine"
  ],
  "rejected": [
   {
@@ -168,6 +166,11 @@
    "title": "(25109) 609 ITSM/ESM",
    "score": 2,
    "why": " | CPV 48000000,48400000"
+  },
+  {
+   "title": "Nachfolgelösung Datenerhebung BiStat",
+   "score": 2,
+   "why": " | CPV 48000000,72000000"
   },
   {
    "title": "Ausschreibung Universalarchiv",
@@ -425,11 +428,6 @@
    "why": "Auftragsart construction"
   },
   {
-   "title": "Nachfolgelösung Datenerhebung BiStat",
-   "score": 0,
-   "why": ""
-  },
-  {
    "title": "DB Managed Services",
    "score": 0,
    "why": "Haupt-CPV 72510000 (Betrieb/Infrastruktur) ohne SAP-/ERP-Bezug"
@@ -437,7 +435,7 @@
   {
    "title": "Software zur Vorfallerfassung",
    "score": 0,
-   "why": ""
+   "why": "Haupt-CPV 51220000 ausserhalb Software/Beratung"
   },
   {
    "title": "AF05 Mutz Refit Ersatz Switch",
