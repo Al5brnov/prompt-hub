@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-21T21:53:39+00:00",
- "since": "2026-11-21",
+ "generatedAt": "2026-12-22T12:48:46+00:00",
+ "since": "2026-11-22",
  "keywords": [
   "SAP",
   "S/4HANA",
@@ -70,7 +70,7 @@
   "participant_selection",
   "advance_notice"
  ],
- "candidates": 325,
+ "candidates": 329,
  "searchWords": [
   "SAP",
   "S/4HANA",
@@ -128,25 +128,21 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 675,
- "detailsCached": 165,
- "detailsLoaded": 0,
+ "durationSec": 115,
+ "detailsCached": 160,
+ "detailsLoaded": 5,
  "dropped": {
-  "vorab": 116,
-  "cpv": 33,
+  "vorab": 118,
+  "cpv": 32,
   "score": 32,
-  "frist": 7,
-  "ausschluss": 10,
+  "frist": 6,
+  "ausschluss": 9,
   "zeit": 0,
   "limit": 0
  },
- "count": 72,
+ "count": 75,
  "diagnostics": [
-  "Cookies nach Seed: SCDID_S",
-  "Suche «Einkaufslösung»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «Auftragsabwicklung»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «Einkaufslösung»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Wiederholt: 2 Suchen, weiterhin fehlgeschlagen: Einkaufslösung"
+  "Cookies nach Seed: SCDID_S"
  ],
  "rejected": [
   {
@@ -165,11 +161,6 @@
    "why": " | CPV 48000000,48400000"
   },
   {
-   "title": "AS_2026_072 IAM Dienstleistungen",
-   "score": 2,
-   "why": " | CPV 48600000,48612000,72310000"
-  },
-  {
    "title": "Nachfolgelösung Datenerhebung BiStat",
    "score": 2,
    "why": " | CPV 48000000,72000000"
@@ -183,6 +174,16 @@
    "title": "Ausschreibung Digitales Netz - GIS, Netzberechnung, Niederspannungsleitsystem",
    "score": 2,
    "why": " | CPV 38221000,48000000,72000000"
+  },
+  {
+   "title": "Strategische & operative Beratung im Digital Marketing",
+   "score": 2,
+   "why": " | CPV 79413000"
+  },
+  {
+   "title": "AS_2026_072 IAM Dienstleistungen",
+   "score": 2,
+   "why": " | CPV 48600000,48612000,72310000"
   },
   {
    "title": "(26018) 810 StorMe 3 Naturereigniskataster: Weiterentwicklung, Wartung, Support",
@@ -305,19 +306,9 @@
    "why": " | CPV 79400000"
   },
   {
-   "title": "DDI-Lösung (DNS, DHCP, IPAM)",
-   "score": 2,
-   "why": " | CPV 48000000"
-  },
-  {
    "title": "MP-260000 Gesamterneuerung Osttangente Basel / Digitalisierung Archiv",
    "score": 0,
    "why": "Haupt-CPV 71500000 ausserhalb Software/Beratung"
-  },
-  {
-   "title": "Beschaffung Storage & Backup Infrastruktur",
-   "score": 0,
-   "why": "Haupt-CPV 50312600 ausserhalb Software/Beratung"
   },
   {
    "title": "Design, supply, installation, configuration, integration and commissioning of an integrate",
@@ -333,6 +324,11 @@
    "title": "Serviceunterstützung Messaging und SQL",
    "score": 0,
    "why": "«Infrastruktur» im Titel ohne SAP-/ERP-Bezug"
+  },
+  {
+   "title": "Beschaffung Storage & Backup Infrastruktur",
+   "score": 0,
+   "why": "Haupt-CPV 50312600 ausserhalb Software/Beratung"
   },
   {
    "title": "Outsourcing Betrieb und Unterhalt DF Infrastruktur 21 - 2027",
@@ -415,16 +411,6 @@
    "why": "Haupt-CPV 79212000 ausserhalb Software/Beratung"
   },
   {
-   "title": "Ladeinfrastruktur und Lastmanagement für E-Lastwagen",
-   "score": 0,
-   "why": "Haupt-CPV 31156000 ausserhalb Software/Beratung"
-  },
-  {
-   "title": "Medikamenten-Kommissionierautomaten",
-   "score": 0,
-   "why": "Haupt-CPV 33192000 ausserhalb Software/Beratung"
-  },
-  {
    "title": "Prestations d’exploitation IT externalisées  ",
    "score": 0,
    "why": "Haupt-CPV 72514000 (Betrieb/Infrastruktur) ohne SAP-/ERP-Bezug"
@@ -440,9 +426,14 @@
    "why": "Haupt-CPV 79998000 ausserhalb Software/Beratung"
   },
   {
-   "title": "IWB, Migration AC450 nach AC800M Node 22, 32, 41, 42 und 51",
+   "title": "Ladeinfrastruktur und Lastmanagement für E-Lastwagen",
    "score": 0,
-   "why": "Ausschlusswort im Titel: Hardware"
+   "why": "Haupt-CPV 31156000 ausserhalb Software/Beratung"
+  },
+  {
+   "title": "Medikamenten-Kommissionierautomaten",
+   "score": 0,
+   "why": "Haupt-CPV 33192000 ausserhalb Software/Beratung"
   },
   {
    "title": "DB Managed Services",
@@ -518,11 +509,6 @@
    "title": "Ablösung Bewohnerrufsystem",
    "score": 0,
    "why": "Haupt-CPV 32570000 ausserhalb Software/Beratung"
-  },
-  {
-   "title": "AO Storage S3 DISTIC 2026",
-   "score": 0,
-   "why": "Haupt-CPV 30233100 ausserhalb Software/Beratung"
   }
  ],
  "items": [
@@ -1011,6 +997,33 @@
    "text": "\n  project-info:\n    dialog: no\n    documentsWithCosts: no\n    procOfficeAddress:\n      postalCode: 8708\n      name: Spital Männedorf AG\n      street: Asylstrasse 10\n      city: Männedorf\n    procurementRecipientAddress:\n      postalCode: 8708\n      name: Spital Männedorf AG\n      street: Asylstrasse 10\n      city: Männedorf\n    title: Dienstleistungen für IT- und Digitalisierungsprojekte\n    documentsLanguages:\n      - de\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n    offerTypes:\n      - offer_digital_simap\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: service\n  procurement:\n    orderDescription: In den kommenden Jahren stehen verschiedene IT- und Digitalisierungsprojekte am Spital Männedorf an. Aktuell wird ein Projekt für die Ablösung des aktuellen Klinikinformationssystems durch KISIM von Cistec initialisiert (Go-live geplant für zweite Hälfte 2028). Weiter stehen Anpassungen im Bereich Microsoft 365, Mobile Device Management (MDM) und der Personaleinsatzplanung/Zeitwirtschaft (Workforce Management) an. Dafür ist die Unterstützung durch externe Partner in den nächsten Jahren erforderlich. Das Spital Männedorf verfolgt mit dieser Ausschreibung das Ziel, zuverlässige und kompetente Dienstleistungspartner für die beschriebenen Lose zu finden. Der Leistungsbezug soll mit verschiedenen Partnern auf der Grundlage von Rahmenverträgen organisiert werden.\n    processType: open\n    orderType: service\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: no\n    processType: open\n    orderType: service\n    remediesNotice: Gegen diese Ausschreibung kann innert 20 Tagen, von der Publikation an gerechnet, beim Verwaltungsgericht des Kantons Zürich, Freischützgasse 1, Postfach, 8090 Zürich, schriftlich Beschwerde eingereicht werden. Die Beschwerdeschrift ist im Doppel einzureichen. Sie muss einen Antrag und dessen Begründung enthalten. Die angefochtene Ausschreibung ist beizulegen. Die angerufenen Beweismittel sind genau zu bezeichnen und, soweit möglich, beizulegen.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: date_time\n    offerValidityNotes: Die Vergabestelle vergibt die Leistung für eine Laufzeit von vier Jahren für die Periode von Q1/2027 bis und mit Q4/2030. Die Vergabestelle hat das Recht, den Rahmenvertrag einmal um ein weiteres Jahr zu verlängern.\n    publicOfferOpening: no\n    qnas:\n      - date: 2026-12-09\n    otherAppointments:\n      - name: Angebotspräsentationen\n        date: 2027-01-18\n        note: Termine vom 18. - 29.01.2027 möglich\n    processType: open\n    orderType: service\n    publicationDate: 2026-11-26\n    offerDeadline: 2027-01-06T16:00:00+01:00\n    offerValidityDeadlineDate: 2030-12-31\n    offerOpening:\n      dateTime: 2027-01-07T00:00:00+01:00\n      ignoreTime: ja\n  type: tender\n  projectType: tender\n  lots:\n    - additionalCpvCodes:\n        - code: 72224000\n          label: Beratung im Bereich Projektleitung\n      lotNumber: 1\n      title: Projektleitung\n      projectSubType: service\n      orderDescription: Mit der vorliegenden Ausschreibung sucht das Spital Männedorf Partner für Projektdienstleistungen. Die gesuchten Profile werden in einzelnen Losen ausgeschrieben. Jedes Los besteht aus einem Profil für die Leistungserbringung.\n        Los 1: Projektleitung , Anforderung siehe Pflichtenheft\n      qualificationCriteriaInDocuments: yes\n      awardCriteriaSelection: criteria_in_documents\n      weightedQualificationCriteriaInDocuments: no\n      processType: open\n      orderType: service\n      orderAddressOnlyDescription: no\n      executionDeadlineType: not_specified\n      variants: no\n      partialOffers: no\n      orderAddress:\n        postalCode: 8708\n        city: Männedorf\n      contractDeadlineType: date_time\n      contractPeriod:\n        dateRange:\n          - 2027-02-01\n          - 2031-01-31\n      canContractBeExtended: yes\n      options: no\n    - additionalCpvCodes:\n        - code: 72224000\n          label: Beratung im Bereich Projektleitung\n      lotNumber: 2\n      title: Teilprojektleitung, Business Analyse\n      projectSubType: service\n      orderDescription: Mit der vorliegenden Ausschreibung sucht das Spital Männedorf Partner für Projektdienstleistungen. Die gesuchten Profile werden in einzelnen Losen ausgeschrieben. Jedes Los besteht aus einem Profil für die Leistungserbringung.\n        Los 2: Teilprojektleitung, Business Analyse , Anforderung siehe Pflichtenheft\n      qualificationCriteriaInDocuments: yes\n      awardCriteriaSelection: criteria_in_documents\n      weightedQualificationCriteriaInDocuments: no\n      processType: open\n      orderType: service\n      orderAddressOnlyDescription: no\n      executionDeadlineType: date_time\n      executionPeriod:\n        dateRange:\n          - 2027-02-01\n          - 2031-01-31\n      variants: no\n      partialOffers: no\n      orderAddress:\n        postalCode: 8708\n        city: Männedorf\n      contractDeadlineType: not_specified\n      canContractBeExtended: yes\n      options: no\n    - additionalCpvCodes:\n        - code: 72000000\n          label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n      lotNumber: 3\n      title: Schulung\n      projectSubType: service\n      orderDescription: Mit der vorliegenden Ausschreibung sucht das Spital Männedorf Partner für Projektdienstleistungen. Die gesuchten Profile werden in einzelnen Losen ausgeschrieben. Jedes Los besteht aus einem Profil für die Leistungserbringung.\n        Los 3: Schulung , Anforderung siehe Pflichtenheft\n      qualificationCriteriaInDocuments: yes\n      awardCriteriaSelection: criteria_in_documents\n      weightedQualificationCriteriaInDocuments: no\n      processType: open\n      orderType: service\n      orderAddres\n  [… gekürzt]"
   },
   {
+   "id": "c66ccc50-4a78-43d5-867b-da99be59ab4f",
+   "nr": "44065",
+   "title": "IT-Dienstleistungen Digital Transformation Services & AI Technical Solution & Operation Services",
+   "office": "Zürcher Hochschule der Künste, strategischer Einkauf",
+   "date": "2026-12-22",
+   "type": "award",
+   "process": "open",
+   "deadline": null,
+   "cpv": [
+    "72000000",
+    "75000000"
+   ],
+   "score": 7,
+   "hits": [
+    "AI (Titel)"
+   ],
+   "fields": {
+    "gegenstand": "In Ergänzung zu den Eigenleistungen werden Unternehmen gesucht, welche die ZHdK für drei Jahre (mit Option auf Verlängerung um einmal zwei Jahre oder zweimal ein Jahr) mit ihren Leistungen im Informatikbereich unterstützen. Es geht konkret um folgende Dienstleistungen: - Los 1: Digital Transformation Services: Expertise sowie Beratung und Unterstützung der ZHdK in der digitalen und agilen Trans-formation sowie dem damit verbundenen Kulturwandel Leitung von oder Unterstützung in Projekten oder Programmen im Bereich der digitalen und agilen Transformation - Los 2: AI Technical Solution & Operation Services: Aufbau, Weiterentwicklung und Betrieb von AI-Services sowie der dafür erforderlichen AI-Plattformen, Infrastrukturen und technischen Grundlagen Umsetzung, Integration und Governance von AI-Lösungen sowie Befähigung der ZHdK zum nachhaltigen und sicheren Einsatz von Künstlicher Intelligenz Die gesuchten Dienstleistungen sind in zwei Lose unterteilt. Jedes Los besteht aus einem oder meh-reren Profilen für die Leistungserbringung. Die konkreten Anforderungen und Tätigkeiten sind in den beiden Los-Beschreibungen in Kapitel 2 pro Los beschrieben. Es werden Unternehmen gesucht, deren K…",
+    "eignung": "",
+    "zuschlag": "",
+    "lose": "Los 1: Digital Transformation Services; Los 2: AI Technical Solution & Operation Services",
+    "verfahren": "offen"
+   },
+   "url": "https://www.simap.ch/de/project-detail/c66ccc50-4a78-43d5-867b-da99be59ab4f",
+   "text": "\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: In Ergänzung zu den Eigenleistungen werden Unternehmen gesucht, welche die ZHdK für drei Jahre (mit Option auf Verlängerung um einmal zwei Jahre oder zweimal ein Jahr) mit ihren Leistungen im Informatikbereich unterstützen.\n      Es geht konkret um folgende Dienstleistungen:\n      \n      - Los 1: Digital Transformation Services:\n      \n      Expertise sowie Beratung und Unterstützung der ZHdK in der digitalen und agilen Trans-formation sowie dem damit verbundenen Kulturwandel\n      \n      Leitung von oder Unterstützung in Projekten oder Programmen im Bereich der digitalen und agilen Transformation\n      \n      - Los 2: AI Technical Solution & Operation Services:\n      \n      Aufbau, Weiterentwicklung und Betrieb von AI-Services sowie der dafür erforderlichen AI-Plattformen, Infrastrukturen und technischen Grundlagen\n      \n      Umsetzung, Integration und Governance von AI-Lösungen sowie Befähigung der ZHdK zum nachhaltigen und sicheren Einsatz von Künstlicher Intelligenz\n      Die gesuchten Dienstleistungen sind in zwei Lose unterteilt. Jedes Los besteht aus einem oder meh-reren Profilen für die Leistungserbringung. Die konkreten Anforderungen und Tätigkeiten sind in den beiden Los-Beschreibungen in Kapitel 2 pro Los beschrieben.\n      Es werden Unternehmen gesucht, deren Kernkompetenzen in den beschriebenen Bereichen des In-formatikumfelds liegen und die über eigenes, qualifiziertes Personal verfügen.\n      Für jedes Los wird der Zuschlag an bis zu drei Unternehmen erteilt. Es besteht keine Begrenzung der Angebote, d.h. es dürfen für beide Lose Angebote eingereicht werden. Es ist allerdings erwünscht, dass sich Unternehmen auf Angebote in ihren jeweiligen Kernkompetenzen konzentrieren.\n    additionalCpvCodes:\n      - code: 72000000\n        label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n      - code: 75000000\n        label: Dienstleistungen der öffentlichen Verwaltung, Verteidigung und Sozialversicherung\n    cpcCode:\n      code: b7f1e45b-1fe5-4e19-8cbb-98006291267d\n      label: Datenverarbeitung und verbundene Dienstleistungen\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    projectOrderDescription: In Ergänzung zu den Eigenleistungen werden Unternehmen gesucht, welche die ZHdK für drei Jahre (mit Option auf Verlängerung um einmal zwei Jahre oder zweimal ein Jahr) mit ihren Leistungen im Informatikbereich unterstützen.\n      Es geht konkret um folgende Dienstleistungen:\n      \n      - Los 1: Digital Transformation Services:\n      \n      Expertise sowie Beratung und Unterstützung der ZHdK in der digitalen und agilen Trans-formation sowie dem damit verbundenen Kulturwandel\n      \n      Leitung von oder Unterstützung in Projekten oder Programmen im Bereich der digitalen und agilen Transformation\n      \n      - Los 2: AI Technical Solution & Operation Services:\n      \n      Aufbau, Weiterentwicklung und Betrieb von AI-Services sowie der dafür erforderlichen AI-Plattformen, Infrastrukturen und technischen Grundlagen\n      \n      Umsetzung, Integration und Governance von AI-Lösungen sowie Befähigung der ZHdK zum nachhaltigen und sicheren Einsatz von Künstlicher Intelligenz\n      Die gesuchten Dienstleistungen sind in zwei Lose unterteilt. Jedes Los besteht aus einem oder meh-reren Profilen für die Leistungserbringung. Die konkreten Anforderungen und Tätigkeiten sind in den beiden Los-Beschreibungen in Kapitel 2 pro Los beschrieben.\n      Es werden Unternehmen gesucht, deren Kernkompetenzen in den beschriebenen Bereichen des In-formatikumfelds liegen und die über eigenes, qualifiziertes Personal verfügen.\n      Für jedes Los wird der Zuschlag an bis zu drei Unternehmen erteilt. Es besteht keine Begrenzung der Angebote, d.h. es dürfen für beide Lose Angebote eingereicht werden. Es ist allerdings erwünscht, dass sich Unternehmen auf Angebote in ihren jeweiligen Kernkompetenzen konzentrieren.\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 8005\n      name: Zürcher Hochschule der Künste, strategischer Einkauf\n      contactPerson: Zürcher Hochschule der Künste, strategischer Einkauf\n      url: https://www.zhdk.ch\n      street: Pfingstweidstrasse 96\n      city: Zürich\n    procurementRecipientAddress:\n      postalCode: 8005\n      name: Zürcher Hochschule der Künste, strategischer Einkauf\n      contactPerson: Zürcher Hochschule der Künste, strategischer Einkauf\n      url: https://www.zhdk.ch\n      street: Pfingstweidstrasse 96\n      city: Zürich\n    title: IT-Dienstleistungen Digital Transformation Services & AI Technical Solution & Operation Services\n    stateContractArea: ja\n    publicationTed: ja\n  decision:\n    awardDecisionWithJustification: ja\n    vendors:\n      - vendorName: Eraneos Switzerland AG\n        vendorAddress:\n          street: Andreasstrasse 11\n          city: Zürich\n          postalCode: 8050\n        price:\n          currency: chf\n          price: 2356580.0\n          vatType: full\n      - vendorName: Hudson Goodman AG\n        vendorAddress:\n          street: Albisriederstrasse 253\n          city: Zürich\n          postalCode: 8047\n        price:\n          currency: chf\n          price: 2118760.0\n          vatType: full\n      - vendorName: kiwi Consultants AG\n        vendorAddress:\n          street: Beundenfeldstrasse 13\n          city: Bern\n          postalCode: 3013\n        price:\n          currency: chf\n          price: 2151622.4\n          vatType: full\n    numberOfSubmissions: 40\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-12-21\n    awardDecisionJustification: Gemäss Bewertungskriterien\n      35% Preis\n      60% Qualifikation\n      5% Nachhaltikeit\n    remediesNotice: Ab 1. Januar 2027 kann die Beschwerde elektronisch über die Plattform justitia.swiss eingereicht werden. Zu bea\n  [… gekürzt]"
+  },
+  {
    "id": "6adca218-6d8b-4977-8029-e404b09dc7b5",
    "nr": "45163",
    "title": "Renfort équipes SAP@EPFL",
@@ -1364,6 +1377,32 @@
    "text": "\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: Die Bundesanwaltschaft beabsichtigt eine zukunftsgerichtete, Branchenlösung zur Unterstützung ihrer Kerngeschäftsprozesse zu beschaffen. Die Branchenlösung muss die Digitalisierung im Justizbereich und die Einführung von BEKJ unterstützen. Der Betrieb und die Weiterentwicklung der Branchenlösung soll über 10 Jahre gewährleistet sein.\n      Mit der vorliegenden Ausschreibung verfolgt die BA die folgenden Ziele:\n      - Ersatz der bestehenden Applikationen durch ein Branchenprodukt zur Abdeckung der Kerngeschäftsprozesse der Bundesanwaltschaft.\n      - Umsetzung der gesetzlichen Vorgaben gemäss BEKJ\n      - Sicherstellung des Betriebes und der kontinuierlichen Weiterentwicklung der Lösung über 10 Jahre\n    additionalCpvCodes:\n      - code: 72211000\n        label: Programmierung von System- und Anwendersoftware\n      - code: 72212100\n        label: Entwicklung von branchenspezifischer Software\n    cpcCode:\n      code: b7f1e45b-1fe5-4e19-8cbb-98006291267d\n      label: Datenverarbeitung und verbundene Dienstleistungen\n    cpvCode:\n      code: 72200000\n      label: Softwareprogrammierung und -beratung\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 3003\n      name: Bundesanwaltschaft\n      contactPerson: Jolanda Boutellier\n      url: https://www.bundesanwaltschaft.ch\n      street: Guisanplatz 1\n      city: Bern\n    procurementRecipientAddress:\n      postalCode: 3003\n      name: Bundesanwaltschaft\n      contactPerson: Jolanda Boutellier\n      url: https://www.bundesanwaltschaft.ch\n      street: Guisanplatz 1\n      city: Bern\n    title: Neue Geschäftsverwaltung\n    stateContractArea: ja\n  decision:\n    awardDecisionWithJustification: ja\n    vendors:\n      - vendorName: LogObject AG\n        vendorAddress:\n          street: Thurgauerstrasse 101A\n          city: Opfikon\n          postalCode: 8152\n        price:\n          currency: chf\n          price: 6325634.0\n          vatType: full\n    numberOfSubmissions: 5\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-11-27\n    awardDecisionJustification: Den Zuschlag erhält die Firma LogObject AG, da das Angebot über alle Zuschlagskriterien insgesamt am besten bewertet wurde. Eine sehr hohe Bewertung erhielten insbesondere das Lösungskonzept (ZK2) und das Projektvorgehen (ZK3). Beim Zuschlagskriterium Preis (ZK1) erzielte das Angebot die zweithöchste Punktzahl. Daraus resultiert das vorteilhafteste Angebot.\n    remediesNotice: Gegen diese Verfügung kann gemäss Art. 56 Abs. 1 des Bundesgesetzes über das öffentliche Beschaffungswesen (BöB) innert 20 Tagen seit Eröffnung schriftlich Beschwerde beim Bundesverwaltungsgericht, Postfach, 9023 St. Gallen, erhoben werden. Die Beschwerde ist im Doppel einzureichen und hat die Begehren, deren Begründung mit Angabe der Beweismittel sowie die Unterschrift der beschwerdeführenden Person oder ihrer Vertretung zu enthalten. Eine Kopie der vorliegenden Verfügung und vorhandene Beweismittel sind beizulegen.\n      Die Bestimmungen des Verwaltungsverfahrensgesetzes (VwVG) über den Fristenstillstand finden gemäss Art. 56 Abs. 2 BöB keine Anwendung.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    publicationNumber: 36794-01\n    publicationDate: 2026-05-27\n  base:\n    title: Neue Geschäftsverwaltung\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: award\n    publicationNumber: 36794-02\n    publicationDate: 2026-11-30\n    creationLanguage: de\n    translationLanguages:\n      - language: fr\n        type: complete\n    projectNumber: 36794"
   },
   {
+   "id": "ded947f1-e86f-4f1a-93d9-d20be1635921",
+   "nr": "41511",
+   "title": "Projekt \"Gemeindesoftware 2028\"",
+   "office": "Einwohnergemeinde Trimbach",
+   "date": "2026-12-22",
+   "type": "award",
+   "process": "open",
+   "deadline": null,
+   "cpv": [
+    "48000000"
+   ],
+   "score": 4,
+   "hits": [
+    "Fakturierung"
+   ],
+   "fields": {
+    "gegenstand": "Die Ausschreibung umfasst folgende Teilbereiche. Eine detaillierte Zusammenstellung ist im Pflichtenheft zu finden. Software für Aufgaben in den Bereichen: Einwohnerkontrolle (mit Schnittstelle zur Geres-Plattform des Kantons Solothurn und zu Sedex/BFS) Finanzverwaltung - Hauptbuch - Nebenbücher (Debitoren, Kreditoren, Gebührenfakturierung und Registrierkasse) - Steuern und Steuerdebitoren (Steuerregister und Fakturierung) Service Level Agreement (SLA) für den Betrieb. Sicherstellung der Datenübernahme aus der bestehenden Softwarelösung. Erbringung der nötigen Dienstleistungen zur Realisierung des Projektes. IT-Betrieb Outsourcing (RZ oder Cloud beim SW-Anbieter)",
+    "eignung": "",
+    "zuschlag": "",
+    "lose": "",
+    "verfahren": "offen"
+   },
+   "url": "https://www.simap.ch/de/project-detail/ded947f1-e86f-4f1a-93d9-d20be1635921",
+   "text": "\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: Die Ausschreibung umfasst folgende Teilbereiche. Eine detaillierte Zusammenstellung ist im Pflichtenheft zu finden.\n      \n      Software für Aufgaben in den Bereichen:\n      Einwohnerkontrolle (mit Schnittstelle zur Geres-Plattform des Kantons Solothurn und zu Sedex/BFS)\n      Finanzverwaltung\n      - Hauptbuch\n      - Nebenbücher (Debitoren, Kreditoren, Gebührenfakturierung und Registrierkasse)\n      - Steuern und Steuerdebitoren (Steuerregister und Fakturierung)\n      Service Level Agreement (SLA) für den Betrieb.\n      Sicherstellung der Datenübernahme aus der bestehenden Softwarelösung.\n      Erbringung der nötigen Dienstleistungen zur Realisierung des Projektes.\n      \n      IT-Betrieb Outsourcing (RZ oder Cloud beim SW-Anbieter)\n    cpvCode:\n      code: 48000000\n      label: Softwarepaket und Informationssysteme\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 4632\n      name: Einwohnergemeinde Trimbach\n      street: Baslerstrasse 122\n      city: Trimbach\n    procurementRecipientAddress:\n      postalCode: 4632\n      name: Einwohnergemeinde Trimbach\n      url: https://www.trimbach.ch\n      street: Baslerstrasse 122\n      city: Trimbach\n    title: Projekt \"Gemeindesoftware 2028\"\n  decision:\n    awardDecisionWithJustification: ja\n    vendors:\n      - vendorName: Hürlimann Informatik AG\n        vendorAddress:\n          street: Bachstrasse 39\n          city: Obfelden\n          postalCode: 8912\n        price:\n          currency: chf\n          price: 155203.0\n          vatType: full\n    numberOfSubmissions: 5\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-12-16\n    awardDecisionJustification: Den Zuschlag erhält das vorteilhafteste Angebot. Das berücksichtigte Angebot ist preislich das günstigste und erfüllt bezüglich Zweckmässigkeit und Anforderungen an die Migration die Kriterien am besten.\n    remediesNotice: Gegen diesen Zuschlag  kann innert 20 Tagen, von der Publikation an gerechnet, beim Verwaltungsgericht, Amthaus 1, 4502 Solothurn, Beschwerde erhoben werden. Eine allfällige Beschwerde ist schriftlich einzureichen; sie muss einen Antrag und eine Begründung enthalten; die Beweismittel sind anzugeben.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    publicationNumber: 41511-01\n    publicationDate: 2026-07-29\n  base:\n    title: Projekt \"Gemeindesoftware 2028\"\n    projectType: tender\n    processType: open\n    lotsType: without\n    type: award\n    publicationNumber: 41511-02\n    publicationDate: 2026-12-22\n    creationLanguage: de\n    projectNumber: 41511"
+  },
+  {
    "id": "a5e428df-d3f8-4ca1-ba06-2bfbc7dc4fc9",
    "nr": "48142",
    "title": "Beschaffung Flexera One Subscriptions",
@@ -1415,6 +1454,33 @@
    },
    "url": "https://www.simap.ch/de/project-detail/9b1878fa-d189-469a-a145-da86aa5771a2",
    "text": "\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: Der sM-Client (sedex Message Client) ist eine im Auftrag der Schweizerischen Steuerkonferenz (SSK) und des Bundesamtes für Sozialversicherungen (BSV) entwickelte Middleware-Applikation für den Austausch von sedex-Meldungen gemäss eCH-0058; die seit über 15 Jahren bei über 150 sedex-Teilnehmern der sedex-Domänen SSK und BSV im produktiven Einsatz steht.\n      Da eine komplette Neuentwicklung dieser Applikation vorgesehen ist, wird mit der vorliegenden Ausschreibung ein Anbieter gesucht, der folgende Dienstleistungen erbringt:\n      \n      • Initiale Entwicklung der neuen Applikation im Rahmen eines Werkvertrags. Der Anbieter agiert im Sinne eines Generalunternehmens und trägt die Gesamtverantwortung für die Realisierung der neuen Applikation, inkl. sämtlicher Projektleistungen wie Erstellung der Detailspezifikation resp. User Stories (inkl. GUI-Mockup zur Abnahme), Lösungsarchitektur, ISDS-Grundlagen-Dokument, Testmanagement, Schulung und Dokumentation.\n      \n      • Weiterentwicklungs-, Wartungs- und Supportleistungen nach der Abnahme der Lösung über einen Zeitraum von 4 Jahren (+ 2 × 2 weitere Jahre als Option) im Rahmen eines Dienstleistungsvertrages, inkl. Support für die Erstinstallation.\n      \n      Der Anbieter hat auch sämtliche als Optionen bezeichneten Anforderungen (insbesondere die Verlängerungsoptionen für Wartung/Support) zu offerieren.\n    additionalCpvCodes:\n      - code: 72267000\n        label: Software-Wartung und -Reparatur\n    cpvCode:\n      code: 72200000\n      label: Softwareprogrammierung und -beratung\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 3018\n      name: Steuerverwaltung Kanton Bern\n      street: Brünnenstrasse 66\n      city: Bern\n    procurementRecipientAddress:\n      name: SSK Ressort Informatik\n      contactPerson: Andreas Lindenmann\n    title: Neuentwicklung sM-Client\n    stateContractArea: ja\n  decision:\n    awardDecisionWithJustification: ja\n    vendors:\n      - vendorName: corix AG\n        vendorAddress:\n          street: Zuchwilerstrasse 21\n          city: Solothurn\n          postalCode: 4500\n        price:\n          currency: chf\n          price: 2264803.1\n          vatType: full\n    numberOfSubmissions: 9\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-12-08\n    awardDecisionJustification: Der Zuschlag wird der corix AG erteilt. Ihr Angebot hat bei der Bewertung anhand der bekannt gegebenen Zuschlagskriterien die höchste Gesamtpunktzahl erreicht. Damit stellt es das vorteilhafteste Angebot im Sinne von Art. 41 IVöB dar.\n      Besonders hoch bewertet wurden insbesondere die Qualität des Lösungskonzepts (ZK2), die Qualifikationen und Erfahrungen der vorgesehenen Schlüsselpersonen (ZK3) sowie die Ergebnisse der Anbieterpräsentation (ZK6). Beim Zuschlagskriterium Preis (ZK5) erhielt das Angebot die dritthöchste Punktzahl.\n    remediesNotice: Diese Ausschreibungsunterlagen können innert 20 Tagen seit ihrer ersten Publikation mit Beschwerde bei der Finanzdirektion des Kantons Bern, Münsterplatz 12, 3011 Bern angefochten werden. Die Beschwerde muss einen Antrag, die Angabe von Tatsachen und Beweismitteln, eine Begründung sowie eine Unterschrift enthalten. Die Ausschreibungsunterlagen und greifbare Beweismittel sind beizulegen.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    corrected: ja\n    publicationNumber: 43465-02\n    publicationDate: 2026-09-25\n  base:\n    title: Neuentwicklung sM-Client\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: award\n    publicationNumber: 43465-03\n    publicationDate: 2026-12-09\n    creationLanguage: de\n    projectNumber: 43465"
+  },
+  {
+   "id": "bf2f6b2f-8474-4fe0-bf3d-75636ea0fe11",
+   "nr": "43958",
+   "title": "Simulationsanlagen Pflege",
+   "office": "Berner Fachhochschule BFH",
+   "date": "2026-12-22",
+   "type": "tender",
+   "process": "open",
+   "deadline": "2027-02-09T23:59:00+01:00",
+   "cpv": [
+    "30000000",
+    "32320000",
+    "48500000",
+    "72000000"
+   ],
+   "score": 3,
+   "hits": [],
+   "fields": {
+    "gegenstand": "Der auszuschreibende Gegenstand umfasst die Realisierung (Konzeption, Implementierung, Einführung) und den Betrieb (Wartung, Support) von mehreren audiovisuellen Recording- und Debriefingsystemen für Simulationstrainings in der Pflegeausbildung.",
+    "eignung": "gemäss Ausschreibungsunterlagen",
+    "zuschlag": "gemäss Ausschreibungsunterlagen",
+    "lose": "",
+    "verfahren": "offen"
+   },
+   "url": "https://www.simap.ch/de/project-detail/bf2f6b2f-8474-4fe0-bf3d-75636ea0fe11",
+   "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 3012\n      name: Berner Fachhochschule BFH\n      url: https://www.bfh.ch\n      street: Falkenplatz 24\n      city: Bern\n    procurementRecipientAddress:\n      postalCode: 3012\n      name: Berner Fachhochschule BFH\n      url: https://www.bfh.ch\n      street: Falkenplatz 24\n      city: Bern\n    title: Simulationsanlagen Pflege\n    documentsLanguages:\n      - de\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n    offerTypes:\n      - offer_digital_external_platform\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: supply\n    offerSpecificNote: Nachweise können in deutscher, französischer, italienischer oder englischer Sprache eingereicht werden.\n    offerDigitalExternalPlatformUrl: https://suite.suisseoffer.ch/suite/pages/public/wto.jsf?id=7dd78471-c4ed-4cde-a1cd-a497733829a6\n  procurement:\n    orderDescription: Der auszuschreibende Gegenstand umfasst die Realisierung (Konzeption, Implementierung, Einführung) und den Betrieb (Wartung, Support) von mehreren audiovisuellen Recording- und Debriefingsystemen für Simulationstrainings in der Pflegeausbildung.\n    processType: open\n    orderType: supply\n    additionalCpvCodes:\n      - code: 30000000\n        label: Maschinen, Material und Zubehör für Büro und Computer, ausser Möbeln und Softwarepaketen\n      - code: 32320000\n        label: Fernseh- und audiovisuelle Geräte\n      - code: 72000000\n        label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    supplyType: buy\n    orderAddressOnlyDescription: no\n    orderAddressDescription: Weitere Standorte in Bern\n    executionDeadlineType: not_specified\n    executionNote: Ab Sommer 2027\n    variants: no\n    partialOffers: no\n    orderAddress:\n      postalCode: 4142\n      city: Binningen\n    contractDeadlineType: date_time\n    contractPeriod:\n      dateRange:\n        - 2027-05-01\n        - 2032-04-30\n    canContractBeExtended: yes\n    canContractBeExtendedNote: Der Rahmenvertrag verlängert sich bis zum 30.04.2034, falls der geplante Campus Bern nach 2032 in Betrieb genommen und der Vertrag nicht vorher gekündigt wird. Nach Vertragsende können keine neuen Anlagen mehr bestellt werden. Die Serviceleistungen für bestehende Anlagen können bis maximal zu deren Ausserbertriebnahme zu den vereinbarten Konditionen weiter bezogen werden. \n      \n      Der Grundauftrag umfasst:\n      \n      Die Bereitstellung von je 2 Anlagen in Basel (vorgesehene Realisierung 2027) und in Bern (2028), jede Anlage bestehend aus Regie-, Simulations- und Debriefingraum, sowie Basisinfrastruktur zum Betrieb der Anlagen.\n      \n      Lizenz-, Support- und Wartungsleistungen, Hotline für die obigen Anlagen und die Basisinfrastruktur für vier Jahre ab Inbetriebnahme.\n    options: yes\n    optionsNote: Bereitstellung zusätzliche Anlagen Standort Bern (Option 1, 2028)\n      Bereitstellung Anlagen für Campus Bern (Option 2, frühestens 2032)\n      \n      Betriebsleistungen (SaaS, entweder on Premise beim Anbieter oder als Cloud-Lösung)\n      \n      Lizenz-, Support- und Wartungsleistungen, Hotline für alle Anlagen und die Basisinfrastruktur, soweit nicht im Grundauftrag inbegriffen.\n    cpvCode:\n      code: 48500000\n      label: Kommunikations- und Multimedia-Softwarepaket\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: no\n    processType: open\n    orderType: supply\n    remediesNotice: Diese Ausschreibung kann innert 20 Tagen seit ihrer Publikation auf www.simap.ch mit Beschwerde bei der Bildungs- und Kulturdirektion des Kantons Bern, Sulgeneckstrasse 70, 3005 Bern, angefochten werden. Eine allfällige Beschwerde muss einen Antrag, die Angabe von Tatsachen und Beweismitteln, eine Begründung sowie eine Unterschrift enthalten. Die angefochtene Ausschreibung und greifbare Beweismittel sind beizulegen\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: no\n    qnas:\n      - date: 2027-01-13\n        note: Fragen werden wenn möglich innert 5 Arbeitstagen nach Eingang beantwortet.\n    processType: open\n    orderType: supply\n    publicationDate: 2026-12-22\n    offerDeadline: 2027-02-09T23:59:00+01:00\n    offerValidityDeadlineDays: 180\n  type: tender\n  projectType: tender\n  criteria:\n    qualificationCriteriaInDocuments: yes\n    awardCriteriaSelection: criteria_in_documents\n    processType: open\n    orderType: supply\n  base:\n    cpvCode:\n      code: 48500000\n      label: Kommunikations- und Multimedia-Softwarepaket\n    orderType: supply\n    publicationTed: ja\n    title: Simulationsanlagen Pflege\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: tender\n    publicationNumber: 43958-01\n    publicationDate: 2026-12-22\n    creationLanguage: de\n    translationLanguages:\n      - language: fr\n        type: summary\n    projectNumber: 43958\n  hasProjectDocuments: ja"
   },
   {
    "id": "7563d4bd-3562-486c-8f43-3f9664319c36",
