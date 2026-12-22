@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T12:48:46+00:00",
+ "generatedAt": "2026-12-22T20:12:39+00:00",
  "since": "2026-11-22",
  "keywords": [
   "SAP",
@@ -128,9 +128,9 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 115,
- "detailsCached": 160,
- "detailsLoaded": 5,
+ "durationSec": 959,
+ "detailsCached": 165,
+ "detailsLoaded": 0,
  "dropped": {
   "vorab": 118,
   "cpv": 32,
@@ -142,7 +142,13 @@
  },
  "count": 75,
  "diagnostics": [
-  "Cookies nach Seed: SCDID_S"
+  "Cookies nach Seed: SCDID_S",
+  "Suche «Materialwirtschaft»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «progiciel»: URLError bei /publications/v2/project/project-search: <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "Suche «EWM»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Immobilienverwaltung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Materialwirtschaft»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Wiederholt: 4 Suchen, weiterhin fehlgeschlagen: Materialwirtschaft"
  ],
  "rejected": [
   {
