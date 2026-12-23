@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-22T20:12:39+00:00",
- "since": "2026-11-22",
+ "generatedAt": "2026-12-23T12:51:52+00:00",
+ "since": "2026-11-23",
  "keywords": [
   "SAP",
   "S/4HANA",
@@ -70,7 +70,7 @@
   "participant_selection",
   "advance_notice"
  ],
- "candidates": 329,
+ "candidates": 333,
  "searchWords": [
   "SAP",
   "S/4HANA",
@@ -128,27 +128,29 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 959,
- "detailsCached": 165,
+ "durationSec": 1623,
+ "detailsCached": 164,
  "detailsLoaded": 0,
  "dropped": {
-  "vorab": 118,
+  "vorab": 115,
   "cpv": 32,
   "score": 32,
   "frist": 6,
   "ausschluss": 9,
-  "zeit": 0,
+  "zeit": 7,
   "limit": 0
  },
- "count": 75,
+ "count": 74,
  "diagnostics": [
   "Cookies nach Seed: SCDID_S",
-  "Suche «Materialwirtschaft»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «progiciel»: URLError bei /publications/v2/project/project-search: <urlopen error _ssl.c:994: The handshake operation timed out>",
-  "Suche «EWM»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Immobilienverwaltung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Materialwirtschaft»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Wiederholt: 4 Suchen, weiterhin fehlgeschlagen: Materialwirtschaft"
+  "Suche «SAP»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «Materialwirtschaft»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «Lieferantenportal»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «Self-Service-Portal»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «Vertrieb»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «Instandhaltung»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «SAP»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Wiederholt: 6 Suchen, weiterhin fehlgeschlagen: SAP"
  ],
  "rejected": [
   {
@@ -182,11 +184,6 @@
    "why": " | CPV 38221000,48000000,72000000"
   },
   {
-   "title": "Strategische & operative Beratung im Digital Marketing",
-   "score": 2,
-   "why": " | CPV 79413000"
-  },
-  {
    "title": "AS_2026_072 IAM Dienstleistungen",
    "score": 2,
    "why": " | CPV 48600000,48612000,72310000"
@@ -195,11 +192,6 @@
    "title": "(26018) 810 StorMe 3 Naturereigniskataster: Weiterentwicklung, Wartung, Support",
    "score": 2,
    "why": " | CPV 72000000"
-  },
-  {
-   "title": "IDENTITY PROVIDER LÖSUNG (IDP)",
-   "score": 2,
-   "why": " | CPV 48100000"
   },
   {
    "title": "Aufbau und Betrieb einer Container-Plattform für das Amt für Informatik Kanton Schwyz",
@@ -225,6 +217,11 @@
    "title": "Projekt \"Informationssystem Strassenentwässerung (IS-STRE)\"",
    "score": 2,
    "why": " | CPV 38221000,48000000,72260000"
+  },
+  {
+   "title": "Strategische & operative Beratung im Digital Marketing",
+   "score": 2,
+   "why": " | CPV 79413000"
   },
   {
    "title": "ID602 – Renouvellement partiel Télécommande Centralisée TCC",
@@ -255,6 +252,11 @@
    "title": "Mandataires pour prestations de business analyse et de coordination de programme et des ou",
    "score": 2,
    "why": " | CPV 72220000,72221000,72224000"
+  },
+  {
+   "title": "IDENTITY PROVIDER LÖSUNG (IDP)",
+   "score": 2,
+   "why": " | CPV 48100000"
   },
   {
    "title": "(25139) 609 Neuer Signaturvalidator Schweiz",
@@ -1169,6 +1171,32 @@
    "text": "\n  procurement:\n    projectType: tender\n    processType: selective\n    pubType: award\n    orderType: service\n    orderDescription: Mit der vorliegenden Ausschreibung wird ein KI Assistent und die notwendige Infrastruktur zum Betrieb der Lösung beschafft. Der KI Assistent soll die digitale Transformation der Kantonalen Verwaltung Thurgau (KVTG) unterstützen, indem er Anfragen von Mitarbeitenden und Einwohnenden automatisiert, effizient und in natürlicher Sprache beantwortet.\n    additionalCpvCodes:\n      - code: 72211000\n        label: Programmierung von System- und Anwendersoftware\n      - code: 72262000\n        label: Software-Entwicklung\n      - code: 72263000\n        label: Software-Implementierung\n      - code: 72266000\n        label: Software-Beratung\n      - code: 72268000\n        label: Bereitstellung von Software\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 8510\n      name: Amt für Informatik Thurgau\n      url: https://www.informatik.tg.ch\n      street: Staubeggstrasse 3\n      city: Frauenfeld\n    procurementRecipientAddress:\n      postalCode: 8510\n      name: Amt für Informatik Thurgau\n      url: https://www.informatik.tg.ch\n      street: Staubeggstrasse 3\n      city: Frauenfeld\n    title: KI Assistent KVTG\n    stateContractArea: ja\n    publicationTed: ja\n  decision:\n    awardDecisionWithJustification: ja\n    vendors:\n      - vendorName: ti&m AG\n        vendorAddress:\n          street: Flüelastrasse 30\n          city: Zürich\n          postalCode: 8047\n        price:\n          currency: chf\n          price: 2565321.1\n          vatType: full\n    numberOfSubmissions: 5\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-11-26\n    awardDecisionJustification: Gemäss Art. 41 IVöB erhält das vorteilhafteste Angebot den Zuschlag. Als solches gilt dasjenige, welches die Zuschlagskriterien am besten erfüllt. Gemäss der oben dargestellten Bewertung trifft dies auf das Angebot der ti&m AG zu, welche am besten bewertet wurde (vgl. PDF).\n    remediesNotice: Gegen diesen Entscheid kann innert 20 Tagen seit Eröffnung beim Verwaltungsgericht des Kantons Thurgau, Frauenfelderstrasse 16, 8570 Weinfelden, schriftlich Beschwerde eingereicht werden. Die Beschwerdeschrift ist im Doppel einzureichen, sie muss einen Antrag und dessen Begründung enthalten. Der angefochtene Entscheid ist beizulegen. Die angerufenen Beweismittel sind genau zu bezeichnen und soweit möglich beizulegen. Es gelten keine Gerichtsferien.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: selective\n    publicationNumber: 27617-01\n    publicationDate: 2025-12-05\n  base:\n    publicationTed: ja\n    title: KI Assistent KVTG\n    projectType: tender\n    processType: selective\n    lotsType: without\n    stateContractArea: ja\n    type: award\n    publicationNumber: 27617-05\n    publicationDate: 2026-11-27\n    creationLanguage: de\n    projectNumber: 27617\n  hasProjectDocuments: ja"
   },
   {
+   "id": "c08a6aa3-ca24-4dd4-88a4-ca6fa39d67b6",
+   "nr": "41036",
+   "title": "Prestations spécialisées SAP Basis et bases de données (Oracle, SQL Server, PostgreSQL) avec service de piquet",
+   "office": "Services industriels de Genève (SIG) - Direction Achats",
+   "date": "2026-11-24",
+   "type": "award",
+   "process": "open",
+   "deadline": null,
+   "cpv": [
+    "72000000"
+   ],
+   "score": 7,
+   "hits": [
+    "SAP (Titel)"
+   ],
+   "fields": {
+    "gegenstand": "Prestations d’assistance SAP Basis ainsi qu’un service de piquet permettant d’assurer la continuité opérationnelle. / Prestations d’expertise bases de données (Oracle, SQL Server et PostgreSQL) ainsi qu’un service de piquet .",
+    "eignung": "",
+    "zuschlag": "",
+    "lose": "Los 1: Prestations SAP Basis avec service de piquet; Los 2: Prestations spécialisées en bases de données (Oracle, SQL Server, PostgreSQL) avec service de piquet",
+    "verfahren": "offen"
+   },
+   "url": "https://www.simap.ch/de/project-detail/c08a6aa3-ca24-4dd4-88a4-ca6fa39d67b6",
+   "text": "\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: Prestations d’assistance SAP Basis ainsi qu’un service de piquet permettant d’assurer la continuité opérationnelle.\n    additionalCpvCodes:\n      - code: 72000000\n        label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    projectOrderDescription: Le marché porte sur des prestations d’expertise technique et de support liées aux environnements SAP Basis et aux bases de données (Oracle, SQL Server, PostgreSQL), ainsi que sur la mise à disposition d’un service de piquet visant à garantir la continuité et la disponibilité des services.\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 1219\n      name: Services industriels de Genève (SIG) - Direction Achats\n      url: https://ww2.sig-ge.ch/\n      street: Chemin du Château-Bloch 2\n      city: Le Lignon\n    procurementRecipientAddress:\n      postalCode: 1219\n      name: Services industriels de Genève (SIG) - Direction Achats\n      url: https://ww2.sig-ge.ch/\n      street: Chemin du Château-Bloch 2\n      city: Le Lignon\n    title: Prestations spécialisées SAP Basis et bases de données (Oracle, SQL Server, PostgreSQL) avec service de piquet\n    stateContractArea: ja\n    publicationTed: ja\n  decision:\n    vendors:\n      - vendorName: Dina IT Solutions SA\n        vendorAddress:\n          street: Route de la Longeraie 9\n          city: Morges\n          postalCode: 1110\n        price:\n          currency: chf\n          price: 752393.75\n          vatType: no_vat\n    numberOfSubmissions: 3\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-11-18\n    remediesNotice: Les voies de droit ont été communiquées par courrier aux participants de l'appel d'offres.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    publicationNumber: 41036-01\n    publicationDate: 2026-07-21\n  base:\n    publicationTed: ja\n    title: Prestations spécialisées SAP Basis et bases de données (Oracle, SQL Server, PostgreSQL) avec service de piquet\n    projectType: tender\n    processType: open\n    lotsType: with\n    stateContractArea: ja\n    type: award\n    publicationNumber: 41036-03\n    publicationDate: 2026-11-24\n    creationLanguage: fr\n    projectNumber: 41036\n  lot:\n    lotNumber: 1\n    title: Prestations SAP Basis avec service de piquet\n    projectSubType: service\n\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: Prestations d’expertise bases de données (Oracle, SQL Server et PostgreSQL) ainsi qu’un service de piquet .\n    additionalCpvCodes:\n      - code: 72000000\n        label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    projectOrderDescription: Le marché porte sur des prestations d’expertise technique et de support liées aux environnements SAP Basis et aux bases de données (Oracle, SQL Server, PostgreSQL), ainsi que sur la mise à disposition d’un service de piquet visant à garantir la continuité et la disponibilité des services.\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 1219\n      name: Services industriels de Genève (SIG) - Direction Achats\n      url: https://ww2.sig-ge.ch/\n      street: Chemin du Château-Bloch 2\n      city: Le Lignon\n    procurementRecipientAddress:\n      postalCode: 1219\n      name: Services industriels de Genève (SIG) - Direction Achats\n      url: https://ww2.sig-ge.ch/\n      street: Chemin du Château-Bloch 2\n      city: Le Lignon\n    title: Prestations spécialisées SAP Basis et bases de données (Oracle, SQL Server, PostgreSQL) avec service de piquet\n    stateContractArea: ja\n    publicationTed: ja\n  decision:\n    vendors:\n      - vendorName: dbi services sa\n        vendorAddress:\n          street: Rue de la Jeunesse 2\n          city: Delémont\n          postalCode: 2800\n        price:\n          currency: chf\n          price: 759008.3\n          vatType: no_vat\n    numberOfSubmissions: 1\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-11-18\n    remediesNotice: La présente décision d’adjudication peut faire l’objet d’un recours auprès de la Chambre administrative de la Cour de justice, 10 rue Saint-Léger, case postale 1956, 1211 Genève 1, dans les dix jours dès sa publication. Le recours doit être signé, se référer à la décision contestée, contenir des conclusions dûment motivées avec indications des moyens de preuve. La décision contestée est jointe au recours.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    publicationNumber: 41036-01\n    publicationDate: 2026-07-21\n  base:\n    publicationTed: ja\n    title: Prestations spécialisées SAP Basis et bases de données (Oracle, SQL Server, PostgreSQL) avec service de piquet\n    projectType: tender\n    processType: open\n    lotsType: with\n    stateContractArea: ja\n    type: award\n    publicationNumber: 41036-02\n    publicationDate: 2026-11-24\n    creationLanguage: fr\n    projectNumber: 41036\n  lot:\n    lotNumber: 2\n    title: Prestations spécialisées en bases de données (Oracle, SQL Server, PostgreSQL) avec service de piquet\n    projectSubType: service"
+  },
+  {
    "id": "df1828ee-09b6-4d04-9b30-b0b4686aa011",
    "nr": "42445",
    "title": "Extended Workbench - Dienstleistungen SAP-Finance",
@@ -1194,32 +1222,6 @@
    },
    "url": "https://www.simap.ch/de/project-detail/df1828ee-09b6-4d04-9b30-b0b4686aa011",
    "text": "\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: Gegenstand dieser Ausschreibung ist die Versorgung des Universitätsspitals Zürich mit Dienstleistungen verschiedener Profile im SAP Finance-Umfeld.\n      Es werden drei Partner gesucht die spezialisierte Fachkräfte bei sich angestellt haben und keine Personalvermittler.\n      \n      Die Beschaffung von SAP-Dienstleistungen erfolgt über mehrere, thematisch getrennte Ausschreibungsverfahren.\n    additionalCpvCodes:\n      - code: 72260000\n        label: Dienstleistungen in Verbindung mit Software\n    cpvCode:\n      code: 72227000\n      label: Beratung im Bereich Software-Integration\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 8091\n      name: Universitätsspital Zürich\n      contactPerson: Bürgler, Patrick\n      street: Rämistrasse\n      city: Zürich\n    procurementRecipientAddress:\n      postalCode: 8091\n      name: Universitätsspital Zürich\n      contactPerson: Bürgler, Patrick\n      street: Rämistrasse\n      city: Zürich\n    title: Extended Workbench - Dienstleistungen SAP-Finance\n    stateContractArea: ja\n  decision:\n    awardDecisionWithJustification: ja\n    vendors:\n      - vendorName: Consit AG\n        vendorAddress:\n          street: Pfalzweg 27\n          city: Staufen\n          postalCode: 5603\n        price:\n          currency: chf\n          price: 3450000.0\n          vatType: no_vat\n      - vendorName: emineo AG\n        vendorAddress:\n          street: Grabenstrasse 2\n          city: Baar\n          postalCode: 6340\n        price:\n          currency: chf\n          price: 2760000.0\n          vatType: no_vat\n      - vendorName: Swisscom (Schweiz) AG\n        vendorAddress:\n          street: Alte Tiefenaustrasse 6\n          city: Bern\n          postalCode: 3050\n        price:\n          currency: chf\n          price: 3000000.0\n          vatType: no_vat\n    numberOfSubmissions: 6\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-11-23\n    awardDecisionJustification: Die Vergabe erfolgt an die drei vorteilhaftesten Angebote gemäss Zuschlagskriterien.\n    remediesNotice: Gegen diese Verfügung kann innert 20 Tagen, von der Publikation an gerechnet, beim Verwaltungsgericht des Kantons Zürich, Postfach, 8090 Zürich, schriftlich Beschwerde eingereicht werden. Die Beschwerdeschrift ist im Doppel einzureichen. Sie muss einen Antrag und dessen Begründung enthalten. Die angefochtene Verfügung ist beizulegen. Die angerufenen Beweismittel sind genau zu bezeichnen und, soweit möglich, beizulegen.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    publicationNumber: 42445-01\n    publicationDate: 2026-08-14\n  base:\n    title: Extended Workbench - Dienstleistungen SAP-Finance\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: award\n    publicationNumber: 42445-02\n    publicationDate: 2026-11-24\n    creationLanguage: de\n    projectNumber: 42445"
-  },
-  {
-   "id": "c08a6aa3-ca24-4dd4-88a4-ca6fa39d67b6",
-   "nr": "41036",
-   "title": "Prestations spécialisées SAP Basis et bases de données (Oracle, SQL Server, PostgreSQL) avec service de piquet",
-   "office": "Services industriels de Genève (SIG) - Direction Achats",
-   "date": "2026-11-24",
-   "type": "award",
-   "process": "open",
-   "deadline": null,
-   "cpv": [
-    "72000000"
-   ],
-   "score": 7,
-   "hits": [
-    "SAP (Titel)"
-   ],
-   "fields": {
-    "gegenstand": "Prestations d’assistance SAP Basis ainsi qu’un service de piquet permettant d’assurer la continuité opérationnelle. / Prestations d’expertise bases de données (Oracle, SQL Server et PostgreSQL) ainsi qu’un service de piquet .",
-    "eignung": "",
-    "zuschlag": "",
-    "lose": "Los 1: Prestations SAP Basis avec service de piquet; Los 2: Prestations spécialisées en bases de données (Oracle, SQL Server, PostgreSQL) avec service de piquet",
-    "verfahren": "offen"
-   },
-   "url": "https://www.simap.ch/de/project-detail/c08a6aa3-ca24-4dd4-88a4-ca6fa39d67b6",
-   "text": "\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: Prestations d’assistance SAP Basis ainsi qu’un service de piquet permettant d’assurer la continuité opérationnelle.\n    additionalCpvCodes:\n      - code: 72000000\n        label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    projectOrderDescription: Le marché porte sur des prestations d’expertise technique et de support liées aux environnements SAP Basis et aux bases de données (Oracle, SQL Server, PostgreSQL), ainsi que sur la mise à disposition d’un service de piquet visant à garantir la continuité et la disponibilité des services.\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 1219\n      name: Services industriels de Genève (SIG) - Direction Achats\n      url: https://ww2.sig-ge.ch/\n      street: Chemin du Château-Bloch 2\n      city: Le Lignon\n    procurementRecipientAddress:\n      postalCode: 1219\n      name: Services industriels de Genève (SIG) - Direction Achats\n      url: https://ww2.sig-ge.ch/\n      street: Chemin du Château-Bloch 2\n      city: Le Lignon\n    title: Prestations spécialisées SAP Basis et bases de données (Oracle, SQL Server, PostgreSQL) avec service de piquet\n    stateContractArea: ja\n    publicationTed: ja\n  decision:\n    vendors:\n      - vendorName: Dina IT Solutions SA\n        vendorAddress:\n          street: Route de la Longeraie 9\n          city: Morges\n          postalCode: 1110\n        price:\n          currency: chf\n          price: 752393.75\n          vatType: no_vat\n    numberOfSubmissions: 3\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-11-18\n    remediesNotice: Les voies de droit ont été communiquées par courrier aux participants de l'appel d'offres.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    publicationNumber: 41036-01\n    publicationDate: 2026-07-21\n  base:\n    publicationTed: ja\n    title: Prestations spécialisées SAP Basis et bases de données (Oracle, SQL Server, PostgreSQL) avec service de piquet\n    projectType: tender\n    processType: open\n    lotsType: with\n    stateContractArea: ja\n    type: award\n    publicationNumber: 41036-03\n    publicationDate: 2026-11-24\n    creationLanguage: fr\n    projectNumber: 41036\n  lot:\n    lotNumber: 1\n    title: Prestations SAP Basis avec service de piquet\n    projectSubType: service\n\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: Prestations d’expertise bases de données (Oracle, SQL Server et PostgreSQL) ainsi qu’un service de piquet .\n    additionalCpvCodes:\n      - code: 72000000\n        label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    projectOrderDescription: Le marché porte sur des prestations d’expertise technique et de support liées aux environnements SAP Basis et aux bases de données (Oracle, SQL Server, PostgreSQL), ainsi que sur la mise à disposition d’un service de piquet visant à garantir la continuité et la disponibilité des services.\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 1219\n      name: Services industriels de Genève (SIG) - Direction Achats\n      url: https://ww2.sig-ge.ch/\n      street: Chemin du Château-Bloch 2\n      city: Le Lignon\n    procurementRecipientAddress:\n      postalCode: 1219\n      name: Services industriels de Genève (SIG) - Direction Achats\n      url: https://ww2.sig-ge.ch/\n      street: Chemin du Château-Bloch 2\n      city: Le Lignon\n    title: Prestations spécialisées SAP Basis et bases de données (Oracle, SQL Server, PostgreSQL) avec service de piquet\n    stateContractArea: ja\n    publicationTed: ja\n  decision:\n    vendors:\n      - vendorName: dbi services sa\n        vendorAddress:\n          street: Rue de la Jeunesse 2\n          city: Delémont\n          postalCode: 2800\n        price:\n          currency: chf\n          price: 759008.3\n          vatType: no_vat\n    numberOfSubmissions: 1\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-11-18\n    remediesNotice: La présente décision d’adjudication peut faire l’objet d’un recours auprès de la Chambre administrative de la Cour de justice, 10 rue Saint-Léger, case postale 1956, 1211 Genève 1, dans les dix jours dès sa publication. Le recours doit être signé, se référer à la décision contestée, contenir des conclusions dûment motivées avec indications des moyens de preuve. La décision contestée est jointe au recours.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    publicationNumber: 41036-01\n    publicationDate: 2026-07-21\n  base:\n    publicationTed: ja\n    title: Prestations spécialisées SAP Basis et bases de données (Oracle, SQL Server, PostgreSQL) avec service de piquet\n    projectType: tender\n    processType: open\n    lotsType: with\n    stateContractArea: ja\n    type: award\n    publicationNumber: 41036-02\n    publicationDate: 2026-11-24\n    creationLanguage: fr\n    projectNumber: 41036\n  lot:\n    lotNumber: 2\n    title: Prestations spécialisées en bases de données (Oracle, SQL Server, PostgreSQL) avec service de piquet\n    projectSubType: service"
   },
   {
    "id": "bee7e27b-02cf-4057-9ba2-2d54c8787fbc",
@@ -1588,33 +1590,6 @@
    },
    "url": "https://www.simap.ch/de/project-detail/98d0abc0-f9c7-4acf-a81e-13a89a3e0945",
    "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    procOfficeAddress:\n      postalCode: 6330\n      name: Verein Schweizerische Städte- und Gemeinde-Informatik\n      url: https://www.ssgi.ch/\n      street: Seeblick 1\n      city: Cham\n    procurementRecipientAddress:\n      postalCode: 6330\n      name: Verein Schweizerische Städte- und Gemeinde-Informatik\n      url: https://www.ssgi.ch/\n      street: Seeblick 1\n      city: Cham\n    title: Bildungslösung SSGI\n    documentsLanguages:\n      - de\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n    offerTypes:\n      - offer_digital_simap\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: service\n    participantLotsLimitationNote: Die Anbieterinnen können ein Angebot für Los 1, für Los 2 oder für beide Lose einreichen. Die Angebote sind je Los separat zu erstellen, zu bepreisen und einzureichen. Der Zuschlag erfolgt je Los separat. Kombinationsangebote werden nicht berücksichtigt. Die bezugsberechtigten Mitglieder des Vereins SSGI können eigenständig entscheiden, ob sie Leistungen aus Los 1 oder Los 2 beziehen.\n    offerSpecificNote: vgl. Kap. 6.1.5 Pflichtenheft\n  procurement:\n    orderDescription: Mit der vorliegenden Ausschreibung im offenen Verfahren im vom Staatsvertrag erfassten Bereich sucht der Verein Schweizerische Städte- und Gemeinde-Informatik SSGI für seine Mitglieder das vorteilhafteste Angebot einer neuen, modularen Bildungslösung. An der Beschaffung beteiligen sich vier regionale Mitgliederorganisationen (RMO) in den Kantonen AR, SH, ZG, NW und OW. Die RMO haben sich zu einer «Beschaffungsgemeinschaft» zusammengeschlossen und führen eine gemeinsame Evaluation durch.\n      \n      Unter der Bildungslösung wird eine integrierte Lösung für verschiedene Funktions- und Prozessbereiche verstanden, insbesondere Schülerverwaltung, Personal, Unterricht, Elternkommunikation, Musikschule, schulergänzende Betreuung/Tagesstruktur, Schulsozialarbeit, schulpsychologischer Dienst sowie amtsspezifische Prozesse (u. a. Bildungsstatistik). Nicht alle RMO werden den vollständigen Funktionsumfang beziehen (modularer Leistungsbezug).\n      \n      Die Ausschreibung ist in zwei Lose gegliedert: Los 1 umfasst die Bildungslösung als On-Premise-Lösung, die bei den entsprechenden RMO-Mitgliedern betrieben wird. Los 2 umfasst die Bildungslösung als Software-as-a-Service (SaaS), die durch die Anbieterin betrieben wird.\n      \n      Gegenstand der Beschaffung sind neben der Bereitstellung der Lösung auch projektbezogene Leistungen, namentlich Konzeption und Projektmanagementleistungen, Konfiguration und Parametrisierung, Datenmigration, Schulungen sowie die Anbindung an bestehende Drittsysteme.\n      \n      Für alle Mitglieder soll ein Rahmenvertrag abgeschlossen werden. Gestützt darauf werden je RMO Einzelverträge (Projektverträge) abgeschlossen, welche die projektbezogenen Leistungen konkretisieren, soweit diese nicht bereits im Rahmenvertrag geregelt sind. Die jeweilige RMO verantwortet die konkrete Einführung und die Integration in ihre bestehende Systemlandschaft.\n      \n      Die Anbieterin stellt das IT-System über eine Laufzeit von mindestens 5 Jahren dem SSGI zur Verfügung. Die Laufzeit kann durch die Leistungsbezügerin mit zwei Optionen von je zwei Jahren verlängert werden (= insgesamt 9 Jahre).\n    processType: open\n    orderType: service\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: yes\n    processType: open\n    orderType: service\n    termsNote: vgl. Anhang 01, Register 02a Teilnahmebedingungen\n    remediesNotice: Gegen diese Ausschreibung kann innert 20 Tagen nach der Publikation auf simap.ch beim Verwaltungsgericht des Kantons Zug, Postfach, 6301 Zug, schriftlich Verwaltungsgerichtsbeschwerde erhoben werden. Die Beschwerdeschrift muss einen Antrag und eine Begründung enthalten. Der angefochtene Entscheid ist beizufügen oder genau zu bezeichnen. Die Beweismittel sind zu benennen und soweit möglich beizulegen.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: no\n    qnas:\n      - date: 2027-02-02\n    otherAppointments:\n      - name: Offertpräsentationstermin 1\n        date: 2027-05-18\n        note: vgl. Kap. 6.1.25 Pflichtenheft\n      - name: Offertpräsentationstermin 2\n        date: 2027-05-19\n        note: vgl. Kap. 6.1.25 Pflichtenheft\n      - name: Offertpräsentationstermin 3\n        date: 2027-05-20\n        note: vgl. Kap. 6.1.25 Pflichtenheft\n    processType: open\n    orderType: service\n    publicationDate: 2026-12-18\n    offerDeadline: 2027-03-18T11:30:00+01:00\n    documentsAvailable:\n      dateRange:\n        - 2026-12-18\n        - 2027-03-18\n    offerValidityDeadlineDays: 270\n    offerOpening:\n      dateTime: 2027-03-18T11:35:00+01:00\n    offerOpeningNotes: vgl. Kap. 6.1.6 Pflichtenheft\n  type: tender\n  projectType: tender\n  lots:\n    - additionalCpvCodes:\n        - code: 48000000\n          label: Softwarepaket und Informationssysteme\n        - code: 72212190\n          label: Entwicklung von Unterrichtssoftware\n        - code: 72268000\n          label: Bereitstellung von Software\n      lotNumber: 1\n      title: On-Premise\n      projectSubType: service\n      orderDescription: Die Bildungslösung wird als On-Premise-Lösung bereitgestellt und bei den jeweiligen RMO betrieben. Die Anbieterin liefert Software, Installation und Betriebsunterstützung. Hosting, Systemverantwortung, Updates und Datensicherung liegen bei der jeweiligen RMO. Die Leistungen gemäss Projektbeschreibung (Konfiguration, Migration, Schulung, Schnittstellen) werden je RMO im Einzelvertrag konkretisiert.\n      qualificationCriteriaInDocuments: yes\n      awardCriteriaSelection: criteria_defi\n  [… gekürzt]"
-  },
-  {
-   "id": "a801ee0a-d9cd-4b28-a101-b936b0786c9c",
-   "nr": "49675",
-   "title": " KSA-Datenplattform",
-   "office": "Kantonsspital Aarau AG",
-   "date": "2026-12-18",
-   "type": "tender",
-   "process": "open",
-   "deadline": "2027-02-05T23:59:00+01:00",
-   "cpv": [
-    "48610000",
-    "48800000",
-    "72000000",
-    "72227000"
-   ],
-   "score": 3,
-   "hits": [],
-   "fields": {
-    "gegenstand": "Das KSA möchte eine zentrale, skalierbare Datenplattform als Basis für Reporting, Analytics, Data Products, Self-Service-BI und zukünftige KI-Anwendungen beschaffen. Sie soll klinische, administrative und betriebswirtschaftliche Quellsysteme integrieren, schafft standardisierte Datenprodukte sowie Governance- und Betriebsprozesse. Der erste Anwendungsfall ist das Integrierte Kapazitätsmanagement (IKM). Ziel ist eine nachhaltige Lösung mit Wissenstransfer, damit das KSA zukünftige Ausbauten weitgehend eigenständig umsetzen kann.",
-    "eignung": "Datenschutz und Datensicherheit; Fachliche Qualifikation, Kompetenz und Erfahrung; Der Lieferant garantiert eine Kompatibilität mit den technischen Systemen vom KSA; Personal Projektpartner; Nachweis Angestelltenverhältniss; Verantwortung Anbieter; Betreibungsregisterauszug; Handelsregister",
-    "zuschlag": "Preis/Tag (Tagessätze) gemäss Preisblatt (Vergleichspreis) (Gewichtung 25); Funktionalität (Gewichtung 45); Referenzen/Erfahrungen (Gewichtung 15); Anbieter Präsentation (max. 80 Minuten) (Gewichtung 15)",
-    "lose": "",
-    "verfahren": "offen"
-   },
-   "url": "https://www.simap.ch/de/project-detail/a801ee0a-d9cd-4b28-a101-b936b0786c9c",
-   "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 5001\n      name: Kantonsspital Aarau AG\n      contactPerson: René Burgener\n      street: Tellstrasse 25\n      city: Aarau\n    procurementRecipientAddress:\n      postalCode: 5001\n      name: Kantonsspital Aarau AG\n      contactPerson: René Burgener\n      street: Tellstrasse 25\n      city: Aarau\n    title: KSA-Datenplattform\n    documentsLanguages:\n      - de\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n    offerTypes:\n      - offer_digital_external_platform\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: service\n    offerDigitalExternalPlatformUrl: https://submissio.ch/t/ta4FdQifF6dzJBffusjnbq5U\n  procurement:\n    orderDescription: Das KSA möchte eine zentrale, skalierbare Datenplattform als Basis für Reporting, Analytics, Data Products, Self-Service-BI und zukünftige KI-Anwendungen beschaffen. Sie soll klinische, administrative und betriebswirtschaftliche Quellsysteme integrieren, schafft standardisierte Datenprodukte sowie Governance- und Betriebsprozesse. Der erste Anwendungsfall ist das Integrierte Kapazitätsmanagement (IKM). Ziel ist eine nachhaltige Lösung mit Wissenstransfer, damit das KSA zukünftige Ausbauten weitgehend eigenständig umsetzen kann.\n    processType: open\n    orderType: service\n    additionalCpvCodes:\n      - code: 48610000\n        label: Datenbanksysteme\n      - code: 48800000\n        label: Informationssysteme und Server\n      - code: 72227000\n        label: Beratung im Bereich Software-Integration\n    cpcCode:\n      code: b7f1e45b-1fe5-4e19-8cbb-98006291267d\n      label: Datenverarbeitung und verbundene Dienstleistungen\n    orderAddressOnlyDescription: yes\n    orderAddressDescription: Kantonsspital Aarau, Tellstrasse 25, CH-5001 Aarau\n    executionDeadlineType: date_time\n    executionPeriod:\n      dateRange:\n        - 2027-03-15\n        - 2032-03-14\n    variants: no\n    partialOffers: no\n    contractDeadlineType: not_specified\n    canContractBeExtended: yes\n    canContractBeExtendedNote: vgl. Ausschreibungsunterlagen\n    options: yes\n    optionsNote: Die Vergabestelle behält sich vor, der Zuschlagsempfängerin während der Vertragslaufzeit weitere, mit dem Beschaffungsgegenstand zusammenhängende Leistungen freihändig zu übertragen, sofern die Voraussetzungen des öffentlichen Beschaffungsrechts erfüllt sind. Hierzu zählen insbesondere:\n      \n      Umsetzung zusätzlicher Use Cases und Data Products;\n      Migration bestehender Reporting-, Analytics- und Datenverarbeitungsanwendungen auf die beschaffte Plattform;\n      Erweiterung und Ausbau der Datenplattform zur Erreichung des angestrebten Zielzustands;\n      Ergänzung zusätzlicher Funktionen, Integrationen und Schnittstellen;\n      Unterstützung bei der Einführung weiterer Fachbereiche und Nutzergruppen.\n      \n      Die Beauftragung der genannten Leistungen erfolgt nach Bedarf der Vergabestelle und begründet keinen Anspruch der Zuschlagsempfängerin auf deren Abruf.\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: no\n    processType: open\n    orderType: service\n    preInvolvedVendor: Innovation Process Technology AG\n      Löwenstrasse 28\n      CH-8001 Zürich (zur Angebotseinreichung zugelassen)\n    subContractorNote: Subunternehmer müssen im Angebot genannt werden. Nachträgliche Wechsel von Subunternehmer sind nur nach Zustimmung der Vergabestelle zulässig.\n      \n      Mit dem Angebot ist von sämtlichen Subunternehmern eine unterzeichnete Selbstdeklaration der Teilnahmebedingungen einzureichen.\n      \n      Subunternehmer, welche Teile der ausgeschriebenen Leistungen erbringen, müssen die aufgestellten Eignungskriterien und Musskriterien betreffend diese Leistungsanteile vollumfänglich erfüllen. Die Anbieterinnen sind verpflichtet, entsprechende Nachweise dem Angebot beizulegen.\n    remediesNotice: Gegen diese Verfügung kann innert 20 Tagen seit deren Eröffnung durch Publikation auf simap.ch beim Verwaltungsgericht des Kantons Aargau, Obere Vorstadt 40, 5001 Aarau, Beschwerde erhoben werden. Der Stillstand der Fristen gemäss Zivilprozessrecht gilt nicht. \n      1. Die Beschwerde ist schriftlich einzureichen und muss ein Angebot sowie eine Begründung enthalten. Das heisst, es ist a) anzugeben, wie das Verwaltungsgericht entscheiden soll, und b) darzulegen, aus welchen Gründen diese andere Entscheidung verlangt wird. \n      2. Auf eine Beschwerde, welche den Anforderungen gemäss Ziffer 1. nicht entspricht, wird nicht eingetreten. \n      3. Die angefochtene Verfügung ist anzugeben, allfällige Beweismittel sind zu bezeichnen und soweit möglich beizulegen. Die Eingabe ist zu unterzeichnen. \n      4. Das Beschwerdeverfahren ist mit einem Kostenrisiko verbunden, das heisst die unterliegende Partei hat in der Regel die Verfahrenskosten sowie gegebenenfalls die gegnerischen Anwaltskosten zu bezahlen.\n  dates:\n    qnaRoundSourceType: external_system\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: no\n    qnas:\n      - date: 2027-01-08\n        externalLink: https://submissio.ch/t/ta4FdQifF6dzJBffusjnbq5U\n    processType: open\n    orderType: service\n    publicationDate: 2026-12-18\n    offerDeadline: 2027-02-05T23:59:00+01:00\n    offerValidityDeadlineDays: 360\n    offerOpening:\n      dateTime: 2027-02-06T23:59:00+01:00\n      ignoreTime: ja\n    offerOpeningNotes: Wird automatisch auf den nächsten Werktag nach Einreichung Angebot gestellt.\n  type: tender\n  projectType: tender\n  criteria:\n    qualificationCriteriaInDocuments: no\n    qualificationCriteria:\n      - description: Der Anbieter weist nach, dass die angebotene Lösung sowie die zugrunde liegenden organisator\n  [… gekürzt]"
   },
   {
    "id": "f148e56b-e8dd-47e6-a64f-7dd808272656",
