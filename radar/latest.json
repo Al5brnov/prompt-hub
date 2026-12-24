@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-23T19:39:51+00:00",
- "since": "2026-11-23",
+ "generatedAt": "2026-12-24T12:52:28+00:00",
+ "since": "2026-11-24",
  "keywords": [
   "SAP",
   "S/4HANA",
@@ -128,21 +128,29 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 121,
- "detailsCached": 164,
- "detailsLoaded": 8,
+ "durationSec": 1113,
+ "detailsCached": 171,
+ "detailsLoaded": 3,
  "dropped": {
-  "vorab": 116,
+  "vorab": 114,
   "cpv": 34,
-  "score": 32,
-  "frist": 7,
+  "score": 34,
+  "frist": 6,
   "ausschluss": 9,
   "zeit": 0,
   "limit": 0
  },
- "count": 78,
+ "count": 79,
  "diagnostics": [
-  "Cookies nach Seed: SCDID_S"
+  "Cookies nach Seed: SCDID_S",
+  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Ariba»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «E-Shop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Abrechnungslösung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Webshop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Immobilienverwaltung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Personaladministration»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Wiederholt: 7 Suchen, weiterhin fehlgeschlagen: keine"
  ],
  "rejected": [
   {
@@ -174,6 +182,16 @@
    "title": "Ausschreibung Digitales Netz - GIS, Netzberechnung, Niederspannungsleitsystem",
    "score": 2,
    "why": " | CPV 38221000,48000000,72000000"
+  },
+  {
+   "title": "Betriebserhaltung der Azure DevOps Server-Plattform, CI/CD-Beratung und Architektur-Expert",
+   "score": 2,
+   "why": " | CPV 72000000"
+  },
+  {
+   "title": "IAM Next Gen",
+   "score": 2,
+   "why": " | CPV 48400000"
   },
   {
    "title": "AS_2026_072 IAM Dienstleistungen",
@@ -877,6 +895,33 @@
    },
    "url": "https://www.simap.ch/de/project-detail/e387a1f2-4213-46c8-abcb-cbf08813c60a",
    "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 3011\n      name: Fachstelle Beschaffungswesen Stadt Bern\n      url: https://www.bern.ch/wirtschaft/beschaffung\n      street: Bundesgasse 33\n      city: Bern\n    procurementRecipientAddress:\n      postalCode: 3011\n      name: Präsidialdirektion, Personal, Finanzen & Digitale Entwicklung\n      url: https://www.bern.ch/wirtschaft/beschaffung\n      street: Bundesgasse 33\n      city: Bern\n    title: Rahmenvertrag, Beratungsdienstleistungen für Digital Stadt Bern, 6 Lose\n    documentsLanguages:\n      - de\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n    offerTypes:\n      - offer_external\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: service\n    offerSpecificNote: Die Angebote sind innerhalb der Frist bei der Fachstelle Beschaffungswesen einzureichen (A-Post, Stempel einer offiziellen Poststelle, firmeneigene Frankiermaschinen werden nicht anerkannt).\n      Bei einer Abgabe vor Ort werden keine Bestätigungen ausgestellt. Beachten Sie die aktuellen Öffnungszeiten vom Empfang Immobilien Stadt Bern an der Bundesgasse 33. Die Offerten inkl. digitalem Angebot auf USB-Stick, sind im verschlossenen Kuvert mit der Aufschrift \"Beratungsdienstleistungen für Digital Stadt Bern / Los XY\" und dem Vermerk «Bitte nicht öffnen» einzureichen.\n    offerAddress:\n      postalCode: 3011\n      name: Fachstelle Beschaffungswesen Stadt Bern\n      street: Bundesgasse 33\n      city: Bern\n  procurement:\n    orderDescription: Der Auftrag umfasst die Bereitstellung von Fachwissen und Dienstleistungen zur Unterstützung der digitalen Entwicklung der Stadt Bern. Ziel ist die Umsetzung der Vorhaben aus dem Digitalportfolio, unter Einbezug externer Expertise in Bereichen wie Beschaffung, Studien, Analysen, Projektleitung und Kommunikation.\n      \n      Die Kompetenz-Bereiche werden in sechs Lose unterteilt.\n      \n      Dabei sucht die Beschaffungsstelle ausschliesslich Unterstützung in den Maturitätsstufen Professional, Senior und Expert.\n    processType: open\n    orderType: service\n    cpvCode:\n      code: 79400000\n      label: Unternehmens- und Managementberatung und zugehörige Dienste\n  terms:\n    termsType: defined\n    termsCriteria:\n      - description: Anbieterinnen und Anbieter gelten als teilnahmeberechtigt, sofern keine Ausschlussgründe nach Art. 44 IVöB 2019 vorliegen und sämtliche Nachweise gemäss Art. 7 IVöBV erbracht worden sind, u. a. sind folgende Voraussetzungen zu erfüllen:\n          \n          −Einhaltung der Gesamtarbeitsverträge oder bei deren Fehlen Gewährung von orts- und branchenüblichen Arbeitsbedingungen (Leistungsortsprinzip).\n          −Erfüllung der Pflichten gegenüber der öffentlichen Hand, der Sozialversicherungen sowie den Arbeitnehmenden.\n          −Einhaltung der Lohngleichheit von Frau und Mann.\n          \n          Zwischen dem Auftraggeber und dem Anbieter bestehen keine Forderungen aus vertraglichen oder ausservertraglichen Verpflichtungen, über deren Erledigung noch keine Einigung erzielt worden ist.\n        verification: Die erforderlichen Nachweise sind in den Dokumenten hinterlegt.\n    consortiumAllowed: yes\n    consortiumMultiApplicationAllowed: yes\n    subContractorAllowed: no\n    subContractorMultiApplicationAllowed: no\n    processType: open\n    orderType: service\n    termsOfBusiness: Es sind Netto-Offerten einzureichen. Skontoabzüge sind nicht zulässig, diese sind direkt in die Rabatte zu inkludieren. Nicht fristgerecht oder unvollständig eingereichte Angebote werden vom Wettbewerb ausgeschlossen. Offerten mit Preisabsprachen werden nicht berücksichtigt. Der Zuschlag erfolgt auf Grund des Angebots.\n    walkThroughNotes: Es findet keine obligatorische Begehung statt. Den Unternehmungen wird jedoch empfohlen, sich über die örtlichen Verhältnisse ins Bild zu setzen.\n    termsNote: Grundsätzliche Anforderungen\n      \n      Die Auftraggeberin vergibt öffentliche Aufträge für in der Schweiz zu erbringenden Leistungen nur an Anbieterinnen und Anbieter, welche die Einhaltung der Arbeitsschutzbestimmungen und der Arbeitsbedingungen für Arbeitnehmer und Arbeitnehmerinnen sowie die Lohngleichheit von Frau und Mann gewährleisten (Art. 12 Abs. 1 IVöB 2019).\n      \n      Die Einhaltung der Arbeitsschutzbestimmungen, Arbeitsbedingungen und Lohngleichheit ist durch alle Teilnehmenden im Rahmen der Selbstdeklaration zu bestätigen. Ab dem städtischen Schwellenwert für das Einladungsverfahren hat das zuschlagnehmende Unternehmen die Einhaltung der Lohngleichheit für Frau und Mann zusätzlich gestützt auf eine betriebsinterne Lohngleichheitsanalyse mittels einer Methode gemäss Artikel 13c des Bundesgesetzes vom 24. März 1995 über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz; GlG; SR 151.1) nachzuweisen. Der Bund stellt dazu ein kostenloses Analyse-Tool zur Verfügung (www.logib.ch). Der Nachweis muss spätestens 60 Tage nach der Zuschlagserteilung erfolgen. Der Referenzmonat der Analyse darf nicht mehr als vier Jahre zurückliegen (Art. 3a der Verordnung vom 4. Dezember 2002 über das öffentliche Beschaffungswesen der Stadt Bern [Beschaffungsverordnung; VBW; SSSB 731.21]). Ausgenommen von der Nachweispflicht sind Unternehmen mit Mitarbeitenden nur einen Geschlechts oder mit weniger als zehn Mitarbeitenden. Auftragnehmende Unternehmen mit Sitz im Ausland fallen nur dann unter die Nachweispflicht, wenn sie die Leistung in der Schweiz erbringen. Weitergehende Nachweispflichten gestützt auf das übergeordnete Recht bleiben vorbehalten.\n      \n      Unabhängig von der Nachweispflicht ist die Auftraggeberin berechtigt, die Einhaltung der Vergabebestimmungen und namentlich auch der Lohngleichheit von Frau und Mann zu kontrollieren oder durch Dritte kontrollieren zu lassen. Anbietende sind verpflichtet, an einer angeordneten Kontrolle mitzuwirken und die erforderlichen Daten, Informationen und \n  [… gekürzt]"
+  },
+  {
+   "id": "6a934dbb-6cbf-4373-9358-86f6485c4cae",
+   "nr": "44029",
+   "title": "Bereitstellung, Betrieb und Weiterentwicklung einer Gesamtlösung für Multiposting, Jobportale und Medienberatung im Recruiting ",
+   "office": "Bau- und Verkehrsdepartement des Kantons Basel-Stadt, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)",
+   "date": "2026-12-24",
+   "type": "award",
+   "process": "open",
+   "deadline": null,
+   "cpv": [
+    "48100000"
+   ],
+   "score": 8,
+   "hits": [
+    "SAP",
+    "SuccessFactors"
+   ],
+   "fields": {
+    "gegenstand": "Der Kanton Basel-Stadt schreibt die Bereitstellung, Implementierung, den Betrieb sowie die Weiterentwicklung einer integrierten Gesamtlösung für Multiposting, kantonale Jobportale und Medienberatung im Recruiting aus. Ziel ist ein Anschluss an die bestehenden Lösung per Juni 2027 und die Sicherstellung eines effizienten, benutzerfreundlichen und zukunftsfähigen Publikationsprozesses für jährlich rund 1'000 Stellen- und 60 Lehrstelleninserate. Die ausgeschriebene Gesamtleistung umfasst ein Multiposting-Tool mit Anbindung an SAP SuccessFactors, den Betrieb der kantonalen Stellen- und Lehrstellenportale im Internet und Intranet, Medienberatung und Mediamanagement sowie Wartung, Support, Reporting und Weiterentwicklung. Die Lösung muss die bestehenden Rekrutierungsprozesse vollständig unterstützen, hohe Anforderungen an Datenschutz und Informationssicherheit erfüllen und eine attraktive Candidate Experience gewährleisten.",
+    "eignung": "",
+    "zuschlag": "",
+    "lose": "",
+    "verfahren": "offen"
+   },
+   "url": "https://www.simap.ch/de/project-detail/6a934dbb-6cbf-4373-9358-86f6485c4cae",
+   "text": "\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: Der Kanton Basel-Stadt schreibt die Bereitstellung, Implementierung, den Betrieb sowie die Weiterentwicklung einer integrierten Gesamtlösung für Multiposting, kantonale Jobportale und Medienberatung im Recruiting aus. Ziel ist ein Anschluss an die bestehenden Lösung per Juni 2027 und die Sicherstellung eines effizienten, benutzerfreundlichen und zukunftsfähigen Publikationsprozesses für jährlich rund 1'000 Stellen- und 60 Lehrstelleninserate. Die ausgeschriebene Gesamtleistung umfasst ein Multiposting-Tool mit Anbindung an SAP SuccessFactors, den Betrieb der kantonalen Stellen- und Lehrstellenportale im Internet und Intranet, Medienberatung und Mediamanagement sowie Wartung, Support, Reporting und Weiterentwicklung. Die Lösung muss die bestehenden Rekrutierungsprozesse vollständig unterstützen, hohe Anforderungen an Datenschutz und Informationssicherheit erfüllen und eine attraktive Candidate Experience gewährleisten.\n    cpvCode:\n      code: 48100000\n      label: Branchenspezifisches Softwarepaket\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 4001\n      name: Bau- und Verkehrsdepartement des Kantons Basel-Stadt, Kantonale Fachstelle für öffentliche Beschaffungen (KFöB)\n      street: Münsterplatz 11, Postfach\n      city: Basel\n    procurementRecipientAddress:\n      name: Finanzdepartement des Kantons Basel-Stadt\n    title: Bereitstellung, Betrieb und Weiterentwicklung einer Gesamtlösung für Multiposting, Jobportale und Medienberatung im Recruiting\n    stateContractArea: ja\n  decision:\n    awardDecisionWithJustification: ja\n    vendors:\n      - vendorName: prospective media services pms AG\n        vendorAddress:\n          street: Seestrasse 513\n          city: Zürich\n          postalCode: 8038\n        price:\n          currency: chf\n          price: 155123.5\n          vatType: full\n    numberOfSubmissions: 2\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-12-23\n    awardDecisionJustification: Das berücksichtigte Angebot hat aufgrund seiner Merkmale und Vorteile die meisten Nutzwertpunkte (NWP) erzielt. Die Zuschlagskriterien (ZK) wurden wie folgt bewertet:\n      \n      ZK 1 Preis: 125 von 125 NWP\n      ZK 2 Funktionalität und Mehrwert: 120 von 150 NWP\n      ZK 3 Kant. Jobportale und Candidate Experience: 75 von 75 NWP\n      ZK 4 EInhaltung der CI/CD Vorgaben für Jobportale und Stelleninserate: 25 von 25 NWP\n      ZK 5 Betrieb, Abrechnung und Reporting: 25 von 25 NWP\n      ZK 6 Medienberatung und Marktexpertise: 50 von 50 NWP\n      ZK 7 Benutzerfreundlichkeit UX: 25 von 25 NWP\n      ZK 8 Service- und Supportqualität: 15 von 25 NWP\n      Total: 460 von 500 NWP\n      \n      Die Anbietenden können sich unabhängig von einer allfälligen Beschwerde für ein informelles Debriefing über kfoeb@bs.ch bei der Kantonalen Fachstelle für öffentliche Beschaffungen melden\n    remediesNotice: Gegen diese Verfügung kann innert 20 Tagen seit der Eröffnung auf www.simap.ch beim Verwaltungsgericht Basel-Stadt, Bäumleingasse 1, 4051 Basel, schriftlich Beschwerde erhoben werden. Die Beschwerdeschrift muss einen Antrag, dessen Begründung sowie eine genaue Bezeichnung der Beweismittel enthalten. Die angefochtene Verfügung und, soweit möglich, die genannten Beweismittel sind beizulegen.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    publicationNumber: 44029-01\n    publicationDate: 2026-09-12\n  base:\n    title: Bereitstellung, Betrieb und Weiterentwicklung einer Gesamtlösung für Multiposting, Jobportale und Medienberatung im Recruiting\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: award\n    publicationNumber: 44029-02\n    publicationDate: 2026-12-24\n    creationLanguage: de\n    projectNumber: 44029"
   },
   {
    "id": "b91783cd-dc01-4944-8e15-4e8169c85fc4",
