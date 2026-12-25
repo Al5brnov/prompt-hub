@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T12:21:56+00:00",
+ "generatedAt": "2026-12-25T18:53:09+00:00",
  "since": "2026-11-25",
  "keywords": [
   "SAP",
@@ -128,9 +128,9 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 115,
- "detailsCached": 165,
- "detailsLoaded": 1,
+ "durationSec": 89,
+ "detailsCached": 166,
+ "detailsLoaded": 0,
  "dropped": {
   "vorab": 112,
   "cpv": 34,
