@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T00:24:52+00:00",
+ "generatedAt": "2026-12-29T13:51:26+00:00",
  "since": "2026-11-29",
  "keywords": [
   "SAP",
@@ -128,9 +128,9 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 681,
- "detailsCached": 140,
- "detailsLoaded": 2,
+ "durationSec": 799,
+ "detailsCached": 142,
+ "detailsLoaded": 0,
  "dropped": {
   "vorab": 110,
   "cpv": 30,
@@ -143,11 +143,11 @@
  "count": 66,
  "diagnostics": [
   "Cookies nach Seed: SCDID_S",
-  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Beschaffungssoftware»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Self-Service-Portal»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Workshop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Wiederholt: 4 Suchen, weiterhin fehlgeschlagen: keine"
+  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «E-Shop»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «Workshop»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Wiederholt: 3 Suchen, weiterhin fehlgeschlagen: BTP"
  ],
  "rejected": [
   {
