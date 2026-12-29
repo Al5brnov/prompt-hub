@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-28T14:42:13+00:00",
- "since": "2026-11-28",
+ "generatedAt": "2026-12-29T00:24:52+00:00",
+ "since": "2026-11-29",
  "keywords": [
   "SAP",
   "S/4HANA",
@@ -70,7 +70,7 @@
   "participant_selection",
   "advance_notice"
  ],
- "candidates": 296,
+ "candidates": 295,
  "searchWords": [
   "SAP",
   "S/4HANA",
@@ -128,25 +128,25 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 884,
- "detailsCached": 141,
- "detailsLoaded": 1,
+ "durationSec": 681,
+ "detailsCached": 140,
+ "detailsLoaded": 2,
  "dropped": {
-  "vorab": 109,
+  "vorab": 110,
   "cpv": 30,
-  "score": 26,
+  "score": 27,
   "frist": 5,
-  "ausschluss": 7,
+  "ausschluss": 6,
   "zeit": 0,
   "limit": 0
  },
  "count": 66,
  "diagnostics": [
   "Cookies nach Seed: SCDID_S",
-  "Suche «ERP»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «Onlineshop»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «Fakturierung»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «Fallbearbeitung»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Beschaffungssoftware»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Self-Service-Portal»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Workshop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
   "Wiederholt: 4 Suchen, weiterhin fehlgeschlagen: keine"
  ],
  "rejected": [
@@ -174,6 +174,11 @@
    "title": "Ausschreibung Universalarchiv",
    "score": 2,
    "why": " | CPV 48311100,48329000,48814000"
+  },
+  {
+   "title": "Log Management-Lösung (SaaS or On Premise)",
+   "score": 2,
+   "why": " | CPV 48100000"
   },
   {
    "title": "Betriebserhaltung der Azure DevOps Server-Plattform, CI/CD-Beratung und Architektur-Expert",
@@ -371,9 +376,9 @@
    "why": "Haupt-CPV 79341100 ausserhalb Software/Beratung"
   },
   {
-   "title": "DHCP, DNS, IP-Adressmanagement (DDI)",
+   "title": "Wärme- und Kälteverbund Opfikon, BKP248 Gebäudeautomation",
    "score": 0,
-   "why": "Ausschlusswort im Titel: Hardware"
+   "why": "Auftragsart construction"
   },
   {
    "title": "Prestations d’exploitation IT externalisées  ",
@@ -459,11 +464,6 @@
    "title": "HUG_PRESTATIONS DE CODAGE MÉDICAL",
    "score": 0,
    "why": "Haupt-CPV 85000000 ausserhalb Software/Beratung"
-  },
-  {
-   "title": "ISBE RV NW-Geräte",
-   "score": 0,
-   "why": "Haupt-CPV 32400000 ausserhalb Software/Beratung"
   }
  ],
  "items": [
