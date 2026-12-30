@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-29T21:29:31+00:00",
- "since": "2026-11-29",
+ "generatedAt": "2026-12-30T13:16:06+00:00",
+ "since": "2026-11-30",
  "keywords": [
   "SAP",
   "S/4HANA",
@@ -70,7 +70,7 @@
   "participant_selection",
   "advance_notice"
  ],
- "candidates": 295,
+ "candidates": 296,
  "searchWords": [
   "SAP",
   "S/4HANA",
@@ -128,26 +128,32 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 810,
+ "durationSec": 1276,
  "detailsCached": 142,
- "detailsLoaded": 0,
+ "detailsLoaded": 4,
  "dropped": {
   "vorab": 110,
   "cpv": 30,
-  "score": 27,
+  "score": 28,
   "frist": 5,
   "ausschluss": 6,
   "zeit": 0,
   "limit": 0
  },
- "count": 66,
+ "count": 68,
  "diagnostics": [
   "Cookies nach Seed: SCDID_S",
-  "Suche «ERP-System»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «E-Shop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «gestionale»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «ERP-System»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Wiederholt: 3 Suchen, weiterhin fehlgeschlagen: ERP-System"
+  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «progiciel»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Lieferantenportal»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «PSCD»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Vertrieb»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Fakturierung»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Personaladministration»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Rechnungswesen»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «progiciel»: URLError bei /publications/v2/project/project-search: <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "Wiederholt: 8 Suchen, weiterhin fehlgeschlagen: BTP, progiciel"
  ],
  "rejected": [
   {
@@ -164,6 +170,11 @@
    "title": "(25109) 609 ITSM/ESM",
    "score": 2,
    "why": " | CPV 48000000,48400000"
+  },
+  {
+   "title": "(25218) 525 Learning Management System – Next Generation",
+   "score": 2,
+   "why": " | CPV 48000000,72000000"
   },
   {
    "title": "Nachfolgelösung Datenerhebung BiStat",
@@ -1248,6 +1259,57 @@
    },
    "url": "https://www.simap.ch/de/project-detail/9b1878fa-d189-469a-a145-da86aa5771a2",
    "text": "\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: Der sM-Client (sedex Message Client) ist eine im Auftrag der Schweizerischen Steuerkonferenz (SSK) und des Bundesamtes für Sozialversicherungen (BSV) entwickelte Middleware-Applikation für den Austausch von sedex-Meldungen gemäss eCH-0058; die seit über 15 Jahren bei über 150 sedex-Teilnehmern der sedex-Domänen SSK und BSV im produktiven Einsatz steht.\n      Da eine komplette Neuentwicklung dieser Applikation vorgesehen ist, wird mit der vorliegenden Ausschreibung ein Anbieter gesucht, der folgende Dienstleistungen erbringt:\n      \n      • Initiale Entwicklung der neuen Applikation im Rahmen eines Werkvertrags. Der Anbieter agiert im Sinne eines Generalunternehmens und trägt die Gesamtverantwortung für die Realisierung der neuen Applikation, inkl. sämtlicher Projektleistungen wie Erstellung der Detailspezifikation resp. User Stories (inkl. GUI-Mockup zur Abnahme), Lösungsarchitektur, ISDS-Grundlagen-Dokument, Testmanagement, Schulung und Dokumentation.\n      \n      • Weiterentwicklungs-, Wartungs- und Supportleistungen nach der Abnahme der Lösung über einen Zeitraum von 4 Jahren (+ 2 × 2 weitere Jahre als Option) im Rahmen eines Dienstleistungsvertrages, inkl. Support für die Erstinstallation.\n      \n      Der Anbieter hat auch sämtliche als Optionen bezeichneten Anforderungen (insbesondere die Verlängerungsoptionen für Wartung/Support) zu offerieren.\n    additionalCpvCodes:\n      - code: 72267000\n        label: Software-Wartung und -Reparatur\n    cpvCode:\n      code: 72200000\n      label: Softwareprogrammierung und -beratung\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 3018\n      name: Steuerverwaltung Kanton Bern\n      street: Brünnenstrasse 66\n      city: Bern\n    procurementRecipientAddress:\n      name: SSK Ressort Informatik\n      contactPerson: Andreas Lindenmann\n    title: Neuentwicklung sM-Client\n    stateContractArea: ja\n  decision:\n    awardDecisionWithJustification: ja\n    vendors:\n      - vendorName: corix AG\n        vendorAddress:\n          street: Zuchwilerstrasse 21\n          city: Solothurn\n          postalCode: 4500\n        price:\n          currency: chf\n          price: 2264803.1\n          vatType: full\n    numberOfSubmissions: 9\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-12-08\n    awardDecisionJustification: Der Zuschlag wird der corix AG erteilt. Ihr Angebot hat bei der Bewertung anhand der bekannt gegebenen Zuschlagskriterien die höchste Gesamtpunktzahl erreicht. Damit stellt es das vorteilhafteste Angebot im Sinne von Art. 41 IVöB dar.\n      Besonders hoch bewertet wurden insbesondere die Qualität des Lösungskonzepts (ZK2), die Qualifikationen und Erfahrungen der vorgesehenen Schlüsselpersonen (ZK3) sowie die Ergebnisse der Anbieterpräsentation (ZK6). Beim Zuschlagskriterium Preis (ZK5) erhielt das Angebot die dritthöchste Punktzahl.\n    remediesNotice: Diese Ausschreibungsunterlagen können innert 20 Tagen seit ihrer ersten Publikation mit Beschwerde bei der Finanzdirektion des Kantons Bern, Münsterplatz 12, 3011 Bern angefochten werden. Die Beschwerde muss einen Antrag, die Angabe von Tatsachen und Beweismitteln, eine Begründung sowie eine Unterschrift enthalten. Die Ausschreibungsunterlagen und greifbare Beweismittel sind beizulegen.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    corrected: ja\n    publicationNumber: 43465-02\n    publicationDate: 2026-09-25\n  base:\n    title: Neuentwicklung sM-Client\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: award\n    publicationNumber: 43465-03\n    publicationDate: 2026-12-09\n    creationLanguage: de\n    projectNumber: 43465"
+  },
+  {
+   "id": "ad683234-3a07-4dd0-b645-707ddf6dfbd5",
+   "nr": "50045",
+   "title": "Beschaffung eines Klinikinformationssystems (KIS) für das Departement für klinische Veterinärmedizin (DKV)",
+   "office": "Departement für Klinische Veterinärmedizin (DKV) Universität Bern\n",
+   "date": "2026-12-30",
+   "type": "tender",
+   "process": "open",
+   "deadline": "2027-02-26T00:00:00+01:00",
+   "cpv": [
+    "48000000",
+    "48100000",
+    "48400000",
+    "48600000"
+   ],
+   "score": 3,
+   "hits": [],
+   "fields": {
+    "gegenstand": "Gegenstand der vorliegenden Beschaffung ist die Lieferung, Einführung und der langfristige Betrieb eines Klinikinformationssystems als Nachfolgelösung für das momentan eingesetzte KIS. Beschafft werden soll eine Lösung, welche die klinischen und administrativen Kernprozesse des DKV unterstützt. Der Beschaffungsgegenstand umfasst insbesondere: - Lizenzierung der Nutzung des Klinikinformationssystems; - Implementation des KIS, insb. Konfiguration, Datenmigration, Umsetzung von Schnittstellen und Change Management; - Wartung, Support und Weiterentwicklung der Lösung über den vereinbarten Nutzungszeitraum. Die Lösung muss sich in die bestehende IT- und Prozesslandschaft der Universität Bern integrieren lassen und die Anforderungen an Informationssicherheit und Datenschutz erfüllen. Der Anbieter übernimmt im Sinne eines Generalunternehmers die Gesamtverantwortung für Lieferung, Einführung, Integration und Support der angebotenen Lösung und koordiniert gegebenenfalls von ihm beigezogene Unterauftragnehmer.",
+    "eignung": "gemäss Ausschreibungsunterlagen",
+    "zuschlag": "gemäss Ausschreibungsunterlagen",
+    "lose": "",
+    "verfahren": "offen"
+   },
+   "url": "https://www.simap.ch/de/project-detail/ad683234-3a07-4dd0-b645-707ddf6dfbd5",
+   "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 3012\n      name: Departement für Klinische Veterinärmedizin (DKV) Universität Bern\n      contactPerson: Herr Dr. med. vet. DipECVDI Urs Geissbühler\n      url: https://www.dkv.unibe.ch\n      street: Länggassstrasse 124\n      city: Bern\n    procurementRecipientAddress:\n      postalCode: 3012\n      name: Departement für Klinische Veterinärmedizin (DKV) Universität Bern\n      contactPerson: Herr Dr. med. vet. DipECVDI Urs Geissbühler\n      url: https://www.dkv.unibe.ch\n      street: Länggassstrasse 124\n      city: Bern\n    title: Beschaffung eines Klinikinformationssystems (KIS) für das Departement für klinische Veterinärmedizin (DKV)\n    documentsLanguages:\n      - de\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n    offerTypes:\n      - offer_digital_simap\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: supply\n  procurement:\n    orderDescription: Gegenstand der vorliegenden Beschaffung ist die Lieferung, Einführung und der langfristige Betrieb eines Klinikinformationssystems als Nachfolgelösung für das momentan eingesetzte KIS. Beschafft werden soll eine Lösung, welche die klinischen und administrativen Kernprozesse des DKV unterstützt. \n      \n      Der Beschaffungsgegenstand umfasst insbesondere:\n      \n      - Lizenzierung der Nutzung des Klinikinformationssystems;\n      - Implementation des KIS, insb. Konfiguration, Datenmigration, Umsetzung von Schnittstellen und Change Management;\n      - Wartung, Support und Weiterentwicklung der Lösung über den vereinbarten Nutzungszeitraum.\n      \n      Die Lösung muss sich in die bestehende IT- und Prozesslandschaft der Universität Bern integrieren lassen und die Anforderungen an Informationssicherheit und Datenschutz erfüllen.\n      \n      Der Anbieter übernimmt im Sinne eines Generalunternehmers die Gesamtverantwortung für Lieferung, Einführung, Integration und Support der angebotenen Lösung und koordiniert gegebenenfalls von ihm beigezogene Unterauftragnehmer.\n    processType: open\n    orderType: supply\n    additionalCpvCodes:\n      - code: 48100000\n        label: Branchenspezifisches Softwarepaket\n      - code: 48400000\n        label: Softwarepaket für Geschäftstransaktionen und persönliche Arbeitsabläufe\n      - code: 48600000\n        label: Datenbank- und -Betriebssoftwarepaket\n    supplyType: rent\n    orderAddressOnlyDescription: no\n    orderAddressDescription: Das DKV besteht aus 3 Kliniken (Kleintiere, Pferde, Nutztiere) und 5 übertierartlichen Abteilungen (Anästhesie, Radiologie, klin. Labor, Dermatologie, Neurologie). Das DKV sowie das Tierspital Zürich bilden die gemeinsame Vetsuisse Fakultät an den jeweiligen Universitäten.\n    executionDeadlineType: not_specified\n    variants: no\n    partialOffers: no\n    orderAddress:\n      postalCode: 3012\n      city: Bern\n    contractDeadlineType: not_specified\n    canContractBeExtended: yes\n    options: no\n    cpvCode:\n      code: 48000000\n      label: Softwarepaket und Informationssysteme\n  terms:\n    termsType: none\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: not_specified\n    subContractorMultiApplicationAllowed: not_specified\n    processType: open\n    orderType: supply\n    remediesNotice: Diese Ausschreibung kann innert 20 Tagen seit ihrer Publikation auf www.simap.ch mit Beschwerde bei der Bildungs- und Kulturdirektion des Kantons Bern, Rechtsdienst, Sulgeneckstrasse 70, 3005 Bern, schriftlich und begründet angefochten werden. Eine allfällige Beschwerde muss einen Antrag, die Angabe von Tatsachen und Beweismitteln, eine Begründung sowie eine Unterschrift enthalten. Die angefochtene Ausschreibung und greifbare Beweismittel sind beizulegen\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: date_time\n    publicOfferOpening: no\n    qnas:\n      - date: 2027-01-29\n    processType: open\n    orderType: supply\n    publicationDate: 2026-12-30\n    offerDeadline: 2027-02-26T00:00:00+01:00\n    documentsAvailable:\n      dateRange:\n        - 2026-12-30\n        - 2027-02-26\n    offerValidityDeadlineDate: 2027-05-31\n    offerOpening:\n      dateTime: 2027-03-01T00:00:00+01:00\n      ignoreTime: ja\n  type: tender\n  projectType: tender\n  criteria:\n    qualificationCriteriaInDocuments: yes\n    awardCriteriaSelection: criteria_in_documents\n    processType: open\n    orderType: supply\n  base:\n    cpvCode:\n      code: 48000000\n      label: Softwarepaket und Informationssysteme\n    orderType: supply\n    publicationTed: ja\n    title: Beschaffung eines Klinikinformationssystems (KIS) für das Departement für klinische Veterinärmedizin (DKV)\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: tender\n    publicationNumber: 50045-01\n    publicationDate: 2026-12-30\n    creationLanguage: de\n    translationLanguages:\n      - language: en\n        type: summary\n    projectNumber: 50045\n  hasProjectDocuments: ja"
+  },
+  {
+   "id": "cfb01b87-38a8-4ee6-933b-7f2e16dc1276",
+   "nr": "50048",
+   "title": "SI PDCn Lot1",
+   "office": "Etat de Vaud, DGNSI - Direction générale du numérique et des systèmes d'information",
+   "date": "2026-12-30",
+   "type": "tender",
+   "process": "open",
+   "deadline": "2027-02-23T12:00:00+01:00",
+   "cpv": [
+    "72000000"
+   ],
+   "score": 3,
+   "hits": [],
+   "fields": {
+    "gegenstand": "Le périmètre du projet est le Lot 1 du SI PDCn (Plan directeur cantonal) qui consiste à diffuser le Plan directeur sur une application web avec un export automatisé de PDF pour tout le Plan directeur. Le contenu du PDCn doit donc être intégré dans un système structuré. Un ordre linéaire du contenu doit être défini pour l’export automatisé format PDF. Le projet se concentre sur les fonctionnalités dont la valeur est considérée la plus importante : • Mettre tout le contenu du PDCn 2050 sur un site web via un CMS identifié ; • Permettre la recherche d’information dans l’application web ; • Permettre de naviguer entre les contenus de manière multi modale ; • Automatiser l’export PDF de tout le contenu du PDCn 2050, en figeant les cartes lorsqu’il y en a, à des fins d’archivage ; • Permettre des consultations publiques ponctuelles, qui peuvent le cas échéant être confiées à une entreprise et un service existant externe.",
+    "eignung": "gemäss Ausschreibungsunterlagen",
+    "zuschlag": "gemäss Ausschreibungsunterlagen",
+    "lose": "",
+    "verfahren": "offen"
+   },
+   "url": "https://www.simap.ch/de/project-detail/cfb01b87-38a8-4ee6-933b-7f2e16dc1276",
+   "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 1020\n      name: Etat de Vaud, DGNSI - Direction générale du numérique et des systèmes d'information\n      url: https://www.vd.ch\n      street: Avenue de Longemalle 1\n      city: Renens\n    procurementRecipientAddress:\n      postalCode: 1020\n      name: Etat de Vaud, DGNSI - Direction générale du numérique et des systèmes d'information\n      url: https://www.vd.ch\n      street: Avenue de Longemalle 1\n      city: Renens\n    title: SI PDCn Lot1\n    documentsLanguages:\n      - fr\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - fr\n    offerTypes:\n      - offer_external\n    publicationLanguages:\n      - fr\n    processType: open\n    orderType: service\n    offerAddress:\n      postalCode: 1020\n      name: Etat de Vaud, DGNSI - Direction générale du numérique et des systèmes d'information\n      street: Avenue de Longemalle 1\n      city: Renens\n  procurement:\n    orderDescription: Le périmètre du projet est le Lot 1 du SI PDCn (Plan directeur cantonal) qui consiste à diffuser le Plan directeur sur une application web avec un export automatisé de PDF pour tout le Plan directeur. Le contenu du PDCn doit donc être intégré dans un système structuré. Un ordre linéaire du contenu doit être défini pour l’export automatisé format PDF.\n      Le projet se concentre sur les fonctionnalités dont la valeur est considérée la plus importante :\n      • Mettre tout le contenu du PDCn 2050 sur un site web via un CMS identifié ;\n      • Permettre la recherche d’information dans l’application web ;\n      • Permettre de naviguer entre les contenus de manière multi modale ;\n      • Automatiser l’export PDF de tout le contenu du PDCn 2050, en figeant les cartes lorsqu’il y en a, à des fins d’archivage ;\n      • Permettre des consultations publiques ponctuelles, qui peuvent le cas échéant être confiées à une entreprise et un service existant externe.\n    processType: open\n    orderType: service\n    orderAddressOnlyDescription: no\n    executionDeadlineType: not_specified\n    variants: no\n    partialOffers: no\n    orderAddress:\n      postalCode: 1020\n      city: Renens\n    contractDeadlineType: not_specified\n    canContractBeExtended: no\n    options: no\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: no\n    processType: open\n    orderType: service\n    remediesNotice: Le présent appel d’offres peut faire l’objet d’un recours à la Cour de droit administratif et public du Tribunal cantonal, Route du Signal 8 (Palais de Justice de l’Hermitage), 1014 Lausanne, dans les vingt jours dès sa notification par publication ; le recours doit être signé et indiquer les conclusions et ses motifs. La décision attaquée est jointe au recours.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: date_time\n    publicOfferOpening: no\n    qnas:\n      - date: 2027-01-26\n    processType: open\n    orderType: service\n    publicationDate: 2026-12-30\n    offerDeadline: 2027-02-23T12:00:00+01:00\n    documentsAvailable:\n      dateRange:\n        - 2026-12-30\n        - 2027-02-19\n    offerValidityDeadlineDate: 2028-02-22\n    offerOpening:\n      dateTime: 2027-02-23T12:00:00+01:00\n      ignoreTime: ja\n  type: tender\n  projectType: tender\n  criteria:\n    qualificationCriteriaInDocuments: yes\n    awardCriteriaSelection: criteria_in_documents\n    processType: open\n    orderType: service\n  base:\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    orderType: service\n    publicationTed: ja\n    title: SI PDCn Lot1\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: tender\n    publicationNumber: 50048-01\n    publicationDate: 2026-12-30\n    creationLanguage: fr\n    projectNumber: 50048\n  hasProjectDocuments: ja"
   },
   {
    "id": "86418732-a9b5-4fab-aa86-b5263fe95bdd",
