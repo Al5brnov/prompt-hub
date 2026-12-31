@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T13:25:52+00:00",
+ "generatedAt": "2026-12-31T20:52:18+00:00",
  "since": "2026-12-01",
  "keywords": [
   "SAP",
@@ -128,7 +128,7 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 785,
+ "durationSec": 1048,
  "detailsCached": 142,
  "detailsLoaded": 0,
  "dropped": {
@@ -143,10 +143,15 @@
  "count": 67,
  "diagnostics": [
   "Cookies nach Seed: SCDID_S",
-  "Suche «ERP-System»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Softwareevaluation»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Prozessanalyse»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Wiederholt: 3 Suchen, weiterhin fehlgeschlagen: keine"
+  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Ariba»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Onlineshop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Kundenportal»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Webshop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «E-Commerce»: URLError bei /publications/v2/project/project-search: <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «Ariba»: URLError bei /publications/v2/project/project-search: <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "Wiederholt: 6 Suchen, weiterhin fehlgeschlagen: BTP, Ariba"
  ],
  "rejected": [
   {
