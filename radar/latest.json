@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T20:52:18+00:00",
- "since": "2026-12-01",
+ "generatedAt": "2027-01-01T13:59:37+00:00",
+ "since": "2026-12-02",
  "keywords": [
   "SAP",
   "S/4HANA",
@@ -70,7 +70,7 @@
   "participant_selection",
   "advance_notice"
  ],
- "candidates": 291,
+ "candidates": 281,
  "searchWords": [
   "SAP",
   "S/4HANA",
@@ -128,30 +128,26 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 1048,
- "detailsCached": 142,
+ "durationSec": 914,
+ "detailsCached": 132,
  "detailsLoaded": 0,
  "dropped": {
-  "vorab": 109,
-  "cpv": 29,
-  "score": 28,
+  "vorab": 108,
+  "cpv": 26,
+  "score": 26,
   "frist": 3,
   "ausschluss": 6,
   "zeit": 0,
   "limit": 0
  },
- "count": 67,
+ "count": 62,
  "diagnostics": [
   "Cookies nach Seed: SCDID_S",
-  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Ariba»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Onlineshop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Kundenportal»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Webshop»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «E-Commerce»: URLError bei /publications/v2/project/project-search: <urlopen error _ssl.c:994: The handshake operation timed out>",
-  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
-  "Suche «Ariba»: URLError bei /publications/v2/project/project-search: <urlopen error _ssl.c:994: The handshake operation timed out>",
-  "Wiederholt: 6 Suchen, weiterhin fehlgeschlagen: BTP, Ariba"
+  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «CRM»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «WalkMe»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Suche «Schuladministration»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
+  "Wiederholt: 4 Suchen, weiterhin fehlgeschlagen: keine"
  ],
  "rejected": [
   {
@@ -213,11 +209,6 @@
    "title": "Aufbau und Betrieb einer Container-Plattform für das Amt für Informatik Kanton Schwyz",
    "score": 2,
    "why": " | CPV 48800000,50312610,72000000"
-  },
-  {
-   "title": "Schiesslärmimmissionsmanagement (SLIM)",
-   "score": 2,
-   "why": " | CPV 72000000,90742000"
   },
   {
    "title": "Strategische & operative Beratung im Digital Marketing",
@@ -290,11 +281,6 @@
    "why": " | CPV 72210000"
   },
   {
-   "title": "CAFM Software",
-   "score": 2,
-   "why": " | CPV 48420000"
-  },
-  {
    "title": "MP-260000 Gesamterneuerung Osttangente Basel / Digitalisierung Archiv",
    "score": 0,
    "why": "Haupt-CPV 71500000 ausserhalb Software/Beratung"
@@ -308,11 +294,6 @@
    "title": "Design, supply, installation, configuration, integration and commissioning of an integrate",
    "score": 0,
    "why": "Auftragsart construction"
-  },
-  {
-   "title": "Beschaffung eines Belegungsmesssystems für universitäre Räumlichkeiten (BMS-UniBE)",
-   "score": 0,
-   "why": "Haupt-CPV 35120000 ausserhalb Software/Beratung"
   },
   {
    "title": "Ville d'Onex - Déploiement multi-bâtiments d'une solution de fermeture électronique et de ",
@@ -378,11 +359,6 @@
    "title": "Palo Alto Firewalls mit Subscriptions und Support",
    "score": 0,
    "why": "Haupt-CPV 32424000 ausserhalb Software/Beratung"
-  },
-  {
-   "title": "(26031) 402 Einführungskommunikation e-ID und swiyu Ökosystem",
-   "score": 0,
-   "why": "Haupt-CPV 79341100 ausserhalb Software/Beratung"
   },
   {
    "title": "Wärme- und Kälteverbund Opfikon, BKP248 Gebäudeautomation",
@@ -463,11 +439,6 @@
    "title": "SSH-ITX – Betrieb IT-Infrastruktur",
    "score": 0,
    "why": "«Infrastruktur» im Titel ohne SAP-/ERP-Bezug"
-  },
-  {
-   "title": "RV Server, Zubehör und Zusatzservices",
-   "score": 0,
-   "why": "Haupt-CPV 48820000 (Hardware)"
   }
  ],
  "items": [
@@ -658,34 +629,6 @@
    },
    "url": "https://www.simap.ch/de/project-detail/ae9c485e-ab5c-4958-ba89-15fe793f3ef0",
    "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 6015\n      name: Stadt Luzern, Zentrale Informatikdienste\n      url: https://www.stadtluzern.ch\n      street: Ruopigenplatz 1\n      city: Luzern\n    procurementRecipientAddress:\n      postalCode: 6015\n      name: Stadt Luzern, Zentrale Informatikdienste\n      street: Ruopigenplatz 1\n      city: Luzern\n    title: ProFil – Erneuerung ERP - Finanzsystem\n    documentsLanguages:\n      - de\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - de\n    offerTypes:\n      - offer_digital_simap\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: service\n  procurement:\n    orderDescription: Die Stadt Luzern beschafft eine integrierte ERP-Lösung zur Ablösung der bestehenden Finanzapplikation. Gegenstand der Beschaffung sind Lieferung, Einführung sowie Betrieb einer Lösung, welche die Anforderungen an eine HRM2-konforme Rechnungslegung und durchgängige Finanzprozesse umfassend erfüllt. Zusätzlich soll die Lösung die Integration weiterer Fachbereiche (insbesondere Personaladministration) ermöglichen und eine zukunftsfähige, skalierbare Gesamtarchitektur sicherstellen. Die Beschaffung umfasst sowohl Softwarelizenzen als auch projektbezogene Dienstleistungen für Konzeption, Realisierung, Migration und Einführung.\n    processType: open\n    orderType: service\n    additionalCpvCodes:\n      - code: 48400000\n        label: Softwarepaket für Geschäftstransaktionen und persönliche Arbeitsabläufe\n      - code: 72260000\n        label: Dienstleistungen in Verbindung mit Software\n    orderAddressOnlyDescription: no\n    executionDeadlineType: date_time\n    executionPeriod:\n      dateRange:\n        - 2027-09-01\n        - 2030-11-30\n    executionNote: Meilensteinplan gemäss Pflichtenheft Kapitel 5.1.\n    variants: no\n    partialOffers: no\n    orderAddress:\n      postalCode: 6000\n      city: Luzern\n    contractDeadlineType: not_specified\n    canContractBeExtended: yes\n    canContractBeExtendedNote: Gemäss Ausschreibungsunterlagen\n    options: yes\n    optionsNote: Gemäss Ausschreibungsunterlagen\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: yes\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: no\n    processType: open\n    orderType: service\n    remediesNotice: Gegen diese Ausschreibung kann innert 20 Tagen seit Publikation beim Kantonsgericht Luzern, 4.Abteilung, Obergrundstrasse 46, Postfach 3569, 6002 Luzern, Beschwerde eingereicht werden. Die Beschwerde hat einen Antrag und dessen Begründung zu enthalten und ist im Doppel einzureichen. Die angefochtene Ausschreibung und die vorhandenen Beweismittel sind beizulegen.\n  dates:\n    qnaRoundSourceType: simap\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: no\n    qnas:\n      - date: 2027-01-08\n      - date: 2027-01-26\n    processType: open\n    orderType: service\n    publicationDate: 2026-12-05\n    offerDeadline: 2027-02-12T10:00:00+01:00\n    documentsAvailable:\n      dateRange:\n        - 2026-12-05\n        - 2027-02-12\n    offerValidityDeadlineDays: 200\n    offerOpening:\n      dateTime: 2027-02-12T10:15:00+01:00\n  type: tender\n  projectType: tender\n  criteria:\n    qualificationCriteriaInDocuments: yes\n    awardCriteriaSelection: criteria_in_documents\n    processType: open\n    orderType: service\n  base:\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    orderType: service\n    publicationTed: ja\n    title: ProFil – Erneuerung ERP - Finanzsystem\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: tender\n    publicationNumber: 48880-01\n    publicationDate: 2026-12-05\n    creationLanguage: de\n    translationLanguages:\n      - language: fr\n        type: summary\n    projectNumber: 48880\n  hasProjectDocuments: ja"
-  },
-  {
-   "id": "bf89cc0c-2de7-4cf9-9390-9674da09561b",
-   "nr": "43628",
-   "title": "Submission Enterprise Resource Planning (ERP)",
-   "office": "Einwohnergemeinde Olten Abteilung Informatik",
-   "date": "2026-12-01",
-   "type": "award",
-   "process": "open",
-   "deadline": null,
-   "cpv": [
-    "72000000",
-    "72200000"
-   ],
-   "score": 10,
-   "hits": [
-    "ERP (Titel)",
-    "ERP-System"
-   ],
-   "fields": {
-    "gegenstand": "Mit dieser Ausschreibung wird für die Stadtverwaltung Olten eine Anbieterin eines neuen ERP-Systems im SaaS-Betrieb gesucht, welche die neue Lösung einführt, die Daten aus dem bestehenden ERP-System in das neue migriert und die Organisation bei der Einführung des neuen Systems begleitet.",
-    "eignung": "",
-    "zuschlag": "",
-    "lose": "",
-    "verfahren": "offen"
-   },
-   "url": "https://www.simap.ch/de/project-detail/bf89cc0c-2de7-4cf9-9390-9674da09561b",
-   "text": "\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: Mit dieser Ausschreibung wird für die Stadtverwaltung Olten eine Anbieterin eines neuen ERP-Systems im SaaS-Betrieb gesucht, welche die neue Lösung einführt, die Daten aus dem bestehenden ERP-System in das neue migriert und die Organisation bei der Einführung des neuen Systems begleitet.\n    additionalCpvCodes:\n      - code: 72200000\n        label: Softwareprogrammierung und -beratung\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 4601\n      name: Einwohnergemeinde Olten Abteilung Informatik\n      street: Dornacherstrasse 1\n      city: Olten\n    title: Submission Enterprise Resource Planning (ERP)\n    stateContractArea: ja\n    publicationTed: ja\n  decision:\n    awardDecisionWithJustification: ja\n    vendors:\n      - vendorName: Abraxas Informatik AG\n        vendorAddress:\n          street: St.Leonhard-Strasse 80\n          city: St. Gallen\n          postalCode: 9001\n        price:\n          currency: chf\n          price: 1879998.11\n          vatType: full\n    numberOfSubmissions: 5\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-11-30\n    awardDecisionJustification: Erfüllung Eignungskriterien und bestes Ergebnis bei der Bewertung der Zuschlagskriterien.\n    remediesNotice: Gegen diese Verfügung kann innert 20 Tagen seit Eröffnung beim Verwaltungsgericht, Amthaus 1, 4502 Solothurn, Beschwerde erhoben werden. Die Beschwerde muss schriftlich und begründet eingereicht werden und hat einen Antrag zu enthalten. Es gelten keine Gerichtsferien.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    publicationNumber: 43628-01\n    publicationDate: 2026-09-04\n  base:\n    publicationTed: ja\n    title: Submission Enterprise Resource Planning (ERP)\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: award\n    publicationNumber: 43628-02\n    publicationDate: 2026-12-01\n    creationLanguage: de\n    projectNumber: 43628"
   },
   {
    "id": "ecd2a379-35c8-4edd-a9f0-adc13a76c8ef",
@@ -985,33 +928,6 @@
    },
    "url": "https://www.simap.ch/de/project-detail/b5f23305-a5a8-4ffc-a4c9-5f44275fe8da",
    "text": "\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: Gegenstand dieser Ausschreibung ist die Versorgung des Universitätsspitals Zürich mit Dienstleistungen verschiedener Profile im SAP BI-Umfeld.\n      Es werden drei Partner gesucht die spezialisierte Fachkräfte bei sich angestellt haben und keine Personalvermittler.\n      \n      Die Beschaffung von SAP-Dienstleistungen erfolgt über mehrere, thematisch getrennte Ausschreibungsverfahren.\n    additionalCpvCodes:\n      - code: 72260000\n        label: Dienstleistungen in Verbindung mit Software\n    cpvCode:\n      code: 72227000\n      label: Beratung im Bereich Software-Integration\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 8091\n      name: Universitätsspital Zürich\n      contactPerson: Bürgler, Patrick\n      street: Rämistrasse\n      city: Zürich\n    procurementRecipientAddress:\n      postalCode: 8091\n      name: Universitätsspital Zürich\n      contactPerson: Bürgler, Patrick\n      street: Rämistrasse\n      city: Zürich\n    title: Extended Workbench - Dienstleistungen SAP-Business Intelligence\n    stateContractArea: ja\n  decision:\n    awardDecisionWithJustification: ja\n    vendors:\n      - vendorName: NOVO Business Consultants AG\n        vendorAddress:\n          street: Gutenbergstrasse 50\n          city: Bern\n          postalCode: 3011\n        price:\n          currency: chf\n          price: 2700000.0\n          vatType: no_vat\n      - vendorName: NTT DATA Business Solutions AG\n        vendorAddress:\n          street: The Circle 62\n          city: Zürich\n          postalCode: 8058\n        price:\n          currency: chf\n          price: 2362500.0\n          vatType: no_vat\n      - vendorName: s-peers AG\n        vendorAddress:\n          street: Lohstampfestrasse 11\n          city: Tägerwilen\n          postalCode: 8274\n        price:\n          currency: chf\n          price: 2227500.0\n          vatType: no_vat\n    numberOfSubmissions: 11\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-12-01\n    awardDecisionJustification: Die Vergabe erfolgt an die drei vorteilhaftesten Angebote gemäss Zuschlagskriterien.\n    remediesNotice: Gegen diese Verfügung kann innert 20 Tagen, von der Publikation an gerechnet, beim Verwaltungsgericht des Kantons Zürich, Postfach, 8090 Zürich, schriftlich Beschwerde eingereicht werden. Die Beschwerdeschrift ist im Doppel einzureichen. Sie muss einen Antrag und dessen Begründung enthalten. Die angefochtene Verfügung ist beizulegen. Die angerufenen Beweismittel sind genau zu bezeichnen und, soweit möglich, beizulegen.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    publicationNumber: 43348-01\n    publicationDate: 2026-09-01\n  base:\n    title: Extended Workbench - Dienstleistungen SAP-Business Intelligence\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: award\n    publicationNumber: 43348-02\n    publicationDate: 2026-12-02\n    creationLanguage: de\n    projectNumber: 43348"
-  },
-  {
-   "id": "ef61a40f-3014-4317-ab9b-7f2a11e96241",
-   "nr": "42306",
-   "title": "Extended Workbench - Dienstleistungen SAP-Logistik",
-   "office": "Universitätsspital Zürich",
-   "date": "2026-12-01",
-   "type": "award",
-   "process": "open",
-   "deadline": null,
-   "cpv": [
-    "72227000",
-    "72260000"
-   ],
-   "score": 7,
-   "hits": [
-    "SAP (Titel)"
-   ],
-   "fields": {
-    "gegenstand": "Gegenstand dieser Ausschreibung ist die Versorgung des Universitätsspitals Zürich mit Dienstleistungen verschiedener Profile im Logistik-Umfeld. Es werden drei Partner gesucht die spezialisierte Fachkräfte bei sich angestellt haben und keine Personalvermittler. Die Beschaffung von SAP-Dienstleistungen erfolgt über mehrere, thematisch getrennte Ausschreibungsverfahren.",
-    "eignung": "",
-    "zuschlag": "",
-    "lose": "",
-    "verfahren": "offen"
-   },
-   "url": "https://www.simap.ch/de/project-detail/ef61a40f-3014-4317-ab9b-7f2a11e96241",
-   "text": "\n  procurement:\n    projectType: tender\n    processType: open\n    pubType: award\n    orderType: service\n    orderDescription: Gegenstand dieser Ausschreibung ist die Versorgung des Universitätsspitals Zürich mit Dienstleistungen verschiedener Profile im Logistik-Umfeld.\n      Es werden drei Partner gesucht die spezialisierte Fachkräfte bei sich angestellt haben und keine Personalvermittler.\n      \n      Die Beschaffung von SAP-Dienstleistungen erfolgt über mehrere, thematisch getrennte Ausschreibungsverfahren.\n    additionalCpvCodes:\n      - code: 72260000\n        label: Dienstleistungen in Verbindung mit Software\n    cpvCode:\n      code: 72227000\n      label: Beratung im Bereich Software-Integration\n  type: award\n  projectType: tender\n  project-info:\n    procOfficeAddress:\n      postalCode: 8091\n      name: Universitätsspital Zürich\n      contactPerson: Bürgler, Patrick\n      street: Rämistrasse\n      city: Zürich\n    procurementRecipientAddress:\n      postalCode: 8091\n      name: Universitätsspital Zürich\n      contactPerson: Bürgler, Patrick\n      street: Rämistrasse\n      city: Zürich\n    title: Extended Workbench - Dienstleistungen SAP-Logistik\n    stateContractArea: ja\n  decision:\n    awardDecisionWithJustification: ja\n    vendors:\n      - vendorName: Innflow AG\n        vendorAddress:\n          street: Blegistrasse 1\n          city: Rotkreuz\n          postalCode: 6343\n        price:\n          currency: chf\n          price: 3300000.0\n          vatType: no_vat\n      - vendorName: NOVO Business Consultants AG\n        vendorAddress:\n          street: Gutenbergstrasse 50\n          city: Bern\n          postalCode: 3011\n        price:\n          currency: chf\n          price: 3000000.0\n          vatType: no_vat\n      - vendorName: Swisscom (Schweiz) AG\n        vendorAddress:\n          street: Alte Tiefenaustrasse 6\n          city: Bern\n          postalCode: 3050\n        price:\n          currency: chf\n          price: 2950000.0\n          vatType: no_vat\n    numberOfSubmissions: 10\n    totalPriceSelection: price_of_selected_offers\n    awardDecisionDate: 2026-11-30\n    awardDecisionJustification: Die Vergabe erfolgt an die drei vorteilhaftesten Angebote gemäss Zuschlagskriterien.\n    remediesNotice: Gegen diese Verfügung kann innert 20 Tagen, von der Publikation an gerechnet, beim Verwaltungsgericht des Kantons Zürich, Postfach, 8090 Zürich, schriftlich Beschwerde eingereicht werden. Die Beschwerdeschrift ist im Doppel einzureichen. Sie muss einen Antrag und dessen Begründung enthalten. Die angefochtene Verfügung ist beizulegen. Die angerufenen Beweismittel sind genau zu bezeichnen und, soweit möglich, beizulegen.\n  referencingPub:\n    pubType: tender\n    projectType: tender\n    processType: open\n    publicationNumber: 42306-01\n    publicationDate: 2026-08-12\n  base:\n    title: Extended Workbench - Dienstleistungen SAP-Logistik\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: award\n    publicationNumber: 42306-02\n    publicationDate: 2026-12-01\n    creationLanguage: de\n    projectNumber: 42306"
   },
   {
    "id": "bee7e27b-02cf-4057-9ba2-2d54c8787fbc",
@@ -2154,80 +2070,6 @@
    },
    "url": "https://www.simap.ch/de/project-detail/3ee6eabd-f262-4dc8-bd6d-01e08295ee15",
    "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 74160\n      name: GLCT des Transports Publics Transfrontaliers\n      contactPerson: Patrice DUNAND\n      street: 480 rue Gurley Drew\n      city: ARCHAMPS\n    title: Mise à jour, recalage, mise en œuvre des scénarios et gestion du Modèle Multimodal Transfrontalier (MMT 4.0) du Grand Genève\n    documentsLanguages:\n      - fr\n    documentsSourceType: documents_source_url\n    offerLanguages:\n      - fr\n    offerTypes:\n      - offer_digital_external_platform\n    publicationLanguages:\n      - fr\n    processType: open\n    orderType: service\n    documentsSourceUrl: https://www.synapse-entreprises.com\n    offerSpecificNote: Remise sous forme dématérialisée selon indications des documents de consultation\n    offerDigitalExternalPlatformUrl: https://www.synapse-entreprises.com\n  procurement:\n    orderDescription: Le présent marché porte sur la mise à jour majeure du Modèle Multimodal Transfrontalier actuellement exploité en version MMT 3.2, afin de construire et mettre en service d’ici juin 2028 une nouvelle version dénommée MMT 4.0.\n    processType: open\n    orderType: service\n    orderAddressOnlyDescription: no\n    executionDeadlineType: days_after\n    executionDays: 1460\n    variants: no\n    partialOffers: no\n    orderAddress:\n      postalCode: 74160\n      city: ARCHAMPS\n    contractDeadlineType: days_after\n    contractDays: 1460\n    canContractBeExtended: no\n    options: no\n    cpvCode:\n      code: 72242000\n      label: Entwurfsmodellierung\n  terms:\n    termsType: in_documents\n    consortiumAllowed: yes\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: no\n    processType: open\n    orderType: service\n    remediesNotice: Pour obtenir des renseignements relatifs à l’introduction des recours, les candidats devront s’adresser à :\n      Tribunal Administratif de Grenoble\n      2 Place de Verdun\n      38022 Grenoble Cedex\n      Téléphone : 04 76 42 90 00\n      Télécopie : 04 76 42 22 69 ou 04 76 51 89 44\n      Courriel : greffe.ta-grenoble@juradm.fr\n      Les voies et délais des recours dont dispose le candidat sont :\n      - Référé précontractuel prévu aux articles L. 551-1 à L. 551-12 et R.551-1 à R.551-6 du Code de justice administrative (CJA), et pouvant être exercé avant la signature du contrat.\n      - Référé contractuel prévu aux articles L.551-13 à L.551-23 et R.551-7 à 551-10 du CJA, et pouvant être exercé dans les délais prévus à l’article R. 551-7 du CJA, après la signature du contrat.\n      - Recours de pleine juridiction en contestation de la validité du contrat, ouvert aux tiers dans le délai de 2 mois à compter de l’accomplissement des mesures de publicité appropriées.\n      \n      Le tribunal administratif peut-être saisi par l’application informatique « Télérecours citoyens » accessible à l’adresse internet www.telerecours.fr\n  dates:\n    qnaRoundSourceType: external_system\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: no\n    qnas:\n      - date: 2027-01-05\n    processType: open\n    orderType: service\n    publicationDate: 2026-12-03\n    offerDeadline: 2027-01-15T12:00:00+01:00\n    documentsAvailable:\n      dateRange:\n        - 2026-12-03\n        - 2027-01-15\n    offerValidityDeadlineDays: 120\n  type: tender\n  projectType: tender\n  criteria:\n    qualificationCriteriaInDocuments: yes\n    awardCriteriaSelection: criteria_in_documents\n    processType: open\n    orderType: service\n  base:\n    cpvCode:\n      code: 72242000\n      label: Entwurfsmodellierung\n    orderType: service\n    publicationTed: ja\n    title: Mise à jour, recalage, mise en œuvre des scénarios et gestion du Modèle Multimodal Transfrontalier (MMT 4.0) du Grand Genève\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: tender\n    publicationNumber: 48695-01\n    publicationDate: 2026-12-03\n    creationLanguage: fr\n    projectNumber: 48695"
-  },
-  {
-   "id": "8a56e1d7-ca9a-4b34-a87c-8f5f3cb4e663",
-   "nr": "47991",
-   "title": "Neuer Steuerbezug und Rahmenvertragspartner Ablösung Applikationslandschaft",
-   "office": "Kantonales Steueramt Aargau",
-   "date": "2026-12-01",
-   "type": "tender",
-   "process": "open",
-   "deadline": "2027-02-22T11:00:00+01:00",
-   "cpv": [
-    "72000000"
-   ],
-   "score": 3,
-   "hits": [],
-   "fields": {
-    "gegenstand": "Die Beschaffung einer zukunftsfähigen, steuerartübergreifenden Bezugslösung zur Ablösung der bestehenden Applikationen (Los 1) sowie der Abschluss von Rahmenverträgen mit mehreren Zuschlagsempfängern für Leistungen zur späteren Ablösung weiterer Applikationen (Los 2). Die neuen Lösungen sollen als Standardprodukt mit individuell konfigurierbaren Komponenten realisiert werden, mandantenfähig sein und offene Schnittstellen für eine durchgängige Integration in die Systemlandschaft von Bund, Kanton und Gemeinden bieten.",
-    "eignung": "",
-    "zuschlag": "",
-    "lose": "Los 1: Steuerartübergreifende Bezugslösung; Los 2: Rahmenvertragspartner Ablösung Applikationslandschaft",
-    "verfahren": "offen"
-   },
-   "url": "https://www.simap.ch/de/project-detail/8a56e1d7-ca9a-4b34-a87c-8f5f3cb4e663",
-   "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 5001\n      name: Kantonales Steueramt Aargau\n      url: https://www.ag.ch/steuern\n      street: Tellistrasse 67\n      city: Aarau\n    procurementRecipientAddress:\n      postalCode: 5001\n      name: Kantonales Steueramt Aargau\n      url: https://www.ag.ch/steuern\n      street: Tellistrasse 67\n      city: Aarau\n    title: Neuer Steuerbezug und Rahmenvertragspartner Ablösung Applikationslandschaft\n    documentsLanguages:\n      - de\n    documentsSourceType: documents_source_url\n    offerLanguages:\n      - de\n    offerTypes:\n      - offer_digital_external_platform\n    publicationLanguages:\n      - de\n    processType: open\n    orderType: service\n    documentsSourceUrl: https://da7.decisionadvisor.ch/login?code=58BeAYY5xovNuHKaFBRew4rH1nBtQf2WK7R8iKA62Ws%3D\n    offerSpecificNote: Gemäss Pflichtenheft, Kapitel 4.\n    offerDigitalExternalPlatformUrl: https://da7.decisionadvisor.ch/login?code=58BeAYY5xovNuHKaFBRew4rH1nBtQf2WK7R8iKA62Ws%3D\n  procurement:\n    orderDescription: Die Beschaffung einer zukunftsfähigen, steuerartübergreifenden Bezugslösung zur Ablösung der bestehenden Applikationen (Los 1) sowie der Abschluss von Rahmenverträgen mit mehreren Zuschlagsempfängern für Leistungen zur späteren Ablösung weiterer Applikationen (Los 2).\n      Die neuen Lösungen sollen als Standardprodukt mit individuell konfigurierbaren Komponenten realisiert werden, mandantenfähig sein und offene Schnittstellen für eine durchgängige Integration in die Systemlandschaft von Bund, Kanton und Gemeinden bieten.\n    processType: open\n    orderType: service\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n  terms:\n    termsType: none\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: yes\n    subContractorMultiApplicationAllowed: yes\n    processType: open\n    orderType: service\n    remediesNotice: 1.Gegen diese Ausschreibung kann innert einer nicht erstreckbaren Frist von 20 Tagen seit der Publikation beim Verwaltungsgericht des Kantons Aargau, Obere Vorstadt 40, 5000 Aarau, Beschwerde erhoben werden. Der Stillstand der Fristen gemäss Zivilprozessrecht gilt nicht.\n      \n      2.Die Beschwerde ist schriftlich einzureichen und muss einen Antrag sowie eine Begründung enthalten. Das heisst, es ist\n      a)anzugeben, wie das Verwaltungsgericht entscheiden soll, und\n      b)darzulegen, aus welchen Gründen diese andere Entscheidung verlangt wird.\n      \n      3.Auf eine Beschwerde, welche den Anforderungen gemäss den Ziffern 1. und 2. nicht entspricht, wird nicht eingetreten.\n      \n      4.Die angefochtene Ausschreibung ist anzugeben, allfällige Beweismittel sind zu bezeichnen und soweit möglich beizulegen. Die Eingabe ist zu unterzeichnen.\n      \n      5.Das Beschwerdeverfahren ist mit einem Kostenrisiko verbunden, das heisst die unterliegende Partei hat in der Regel die Verfahrenskosten sowie gegebenenfalls die gegnerischen Anwaltskosten zu bezahlen.\n  dates:\n    qnaRoundSourceType: external_system\n    offerValidityDeadlineType: days_after\n    offerValidityNotes: 270 Tage ab Eingabetermin oder bis 90 Tage nach rechtskräftiger Erledigung des Beschwerdeverfahrens.\n    publicOfferOpening: no\n    qnas:\n      - date: 2027-01-15\n    processType: open\n    orderType: service\n    publicationDate: 2026-12-01\n    offerDeadline: 2027-02-22T11:00:00+01:00\n    offerValidityDeadlineDays: 270\n    offerOpening:\n      dateTime: 2027-02-22T11:00:00+01:00\n  type: tender\n  projectType: tender\n  lots:\n    - additionalCpvCodes:\n        - code: 72000000\n          label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n      lotNumber: 1\n      title: Steuerartübergreifende Bezugslösung\n      projectSubType: service\n      orderDescription: Abschluss eines Vertrags mit einem Zuschlagsempfänger für Leistungen für eine steuerartübergreifende Bezugslösung.\n      qualificationCriteriaInDocuments: yes\n      awardCriteriaSelection: criteria_in_documents\n      weightedQualificationCriteriaInDocuments: no\n      processType: open\n      orderType: service\n      orderAddressOnlyDescription: no\n      executionDeadlineType: not_specified\n      variants: no\n      partialOffers: no\n      orderAddress:\n        postalCode: 5001\n        city: Aarau\n      qualificationCriteriaNote: Gemäss Decision Advisor\n      awardCriteriaNote: Gemäss Decision Advisor\n      contractDeadlineType: not_specified\n      canContractBeExtended: yes\n      options: yes\n      optionsNote: Gemäss Pflichtenheft, Kapitel 3.\n    - additionalCpvCodes:\n        - code: 72000000\n          label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n      lotNumber: 2\n      title: Rahmenvertragspartner Ablösung Applikationslandschaft\n      projectSubType: service\n      orderDescription: Abschluss eines Rahmenvertrags mit mehreren Zuschlagsempfängern für Leistungen zur späteren Ablösung weiterer Applikationen.\n      qualificationCriteriaInDocuments: yes\n      awardCriteriaSelection: criteria_in_documents\n      weightedQualificationCriteriaInDocuments: no\n      processType: open\n      orderType: service\n      orderAddressOnlyDescription: no\n      executionDeadlineType: not_specified\n      variants: no\n      partialOffers: no\n      orderAddress:\n        postalCode: 5001\n        city: Aarau\n      qualificationCriteriaNote: Gemäss Decision Advisor\n      awardCriteriaNote: Gemäss Decision Advisor\n      contractDeadlineType: not_specified\n      canContractBeExtended: yes\n      options: yes\n      optionsNote: Gemäss Pflichtenheft, Kapitel 3\n  base:\n    cpvCode:\n      code: 72000000\n      label: IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung\n    orderType: service\n    lots:\n      - lotNumber: 1\n        title: Steuerartübergreifende Bezugslösung\n        projectSubType: service\n      - lotNumb\n  [… gekürzt]"
-  },
-  {
-   "id": "8728f7c2-0630-4b58-9f0f-f6c718d35343",
-   "nr": "48532",
-   "title": "APPEL D’OFFRES PUBLIC POUR LE RENOUVELLEMENT DE LA MAINTENANCE ET DU SUPPORT OPENTEXT PRIME PROTECT",
-   "office": "Centrale commune d'achats (CCA)",
-   "date": "2026-12-01",
-   "type": "tender",
-   "process": "open",
-   "deadline": "2027-01-13T12:00:00+01:00",
-   "cpv": [
-    "48000000"
-   ],
-   "score": 3,
-   "hits": [],
-   "fields": {
-    "gegenstand": "La République et Canton de Genève, pour le compte de l'Office cantonal des systèmes d’information et du numérique, souhaite renouveler la maintenance et le support des licences OpenText Prime Protect dont l’OCSIN est propriétaire. La Centrale commune d'achats est chargée de lancer et de mener la présente procédure d'appel d'offres public.",
-    "eignung": "1.; 2.",
-    "zuschlag": "1. (Gewichtung 94); 2. (Gewichtung 6)",
-    "lose": "",
-    "verfahren": "offen"
-   },
-   "url": "https://www.simap.ch/de/project-detail/8728f7c2-0630-4b58-9f0f-f6c718d35343",
-   "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    publicationTed: ja\n    procOfficeAddress:\n      postalCode: 1211\n      name: Centrale commune d'achats (CCA)\n      street: Case postale 3937\n      city: Genève 3\n    procurementRecipientAddress:\n      postalCode: 1211\n      name: Centrale commune d'achats (CCA)\n      street: Case postale 3937\n      city: Genève 3\n    title: APPEL D’OFFRES PUBLIC POUR LE RENOUVELLEMENT DE LA MAINTENANCE ET DU SUPPORT OPENTEXT PRIME PROTECT\n    documentsLanguages:\n      - fr\n    documentsSourceType: documents_source_simap\n    offerLanguages:\n      - fr\n    offerTypes:\n      - offer_specific\n    publicationLanguages:\n      - fr\n    processType: open\n    orderType: supply\n    offerSpecificNote: ·        Si dépôt des offres par pli postal\n      \n      L'offre du soumissionnaire, en 1 exemplaire, rédigée en français, doit parvenir sous pli fermé avec l'identification du soumissionnaire et la mention \"Appel d'offres public OpenText\" inscrite sur l'enveloppe ou le paquet, à l’adresse suivante :\n      \n      Département des finances, des ressources humaines et des affaires extérieures\n      Centrale commune d’achats\n      Rue du Tir 2 (loge sécurité)\n      Case postale 3937\n      1211 Genève 3\n      \n      ·        Si dépôt des offres en mains propres ou par porteurs privés\n      \n      L'offre du soumissionnaire, en 1 exemplaire, rédigée en français, doit être déposée sous pli fermé avec l'identification du soumissionnaire et la mention \"Appel d'offres public OpenText\" inscrite sur l'enveloppe ou le paquet, à l’adresse suivante :\n       \n      Centrale commune d’achats\n      c/o Hôtel des Finances\n      Loge sécurité\n      2, rue du Tir (à côté de l'entrée du parking)\n      1204 Genève\n      \n      Les heures d'accueil de la loge sont les suivantes : du lundi au vendredi, de 08h00 à 17h00.\n      \n      En dehors de ces horaires, aucune offre ne peut être réceptionnée.\n  procurement:\n    orderDescription: La République et Canton de Genève, pour le compte de l'Office cantonal des systèmes d’information et du numérique, souhaite renouveler la maintenance et le support des licences OpenText Prime Protect dont l’OCSIN est propriétaire. \n      La Centrale commune d'achats est chargée de lancer et de mener la présente procédure d'appel d'offres public.\n    processType: open\n    orderType: supply\n    supplyType: buy\n    orderAddressOnlyDescription: yes\n    orderAddressDescription: Canton de Genève\n    executionDeadlineType: not_specified\n    variants: not_specified\n    partialOffers: no\n    partialOffersNote: Les offres partielles ne sont pas admises et seront par conséquent exclues de la procédure.\n    contractDeadlineType: date_time\n    contractPeriod:\n      dateRange:\n        - 2027-04-01\n        - 2030-03-31\n    canContractBeExtended: no\n    options: no\n    cpvCode:\n      code: 48000000\n      label: Softwarepaket und Informationssysteme\n  terms:\n    termsType: defined\n    termsCriteria:\n      - description: Peuvent déposer une offre, les soumissionnaires ayant une succursale ou un siège en Suisse ou dans un pays signataire de l'Accord sur les marchés publics du 30 mars 2012 qui accorde la réciprocité aux entreprises suisses et genevoises. \n          Les pièces ci-dessous doivent se trouver dans l'offre au moment de son dépôt, sous peine d'exclusion de l'offre :\n          1.      Attestations justifiant que la couverture du personnel en matière d'assurances sociales est assurée conformément à la législation en vigueur au siège du soumissionnaire et que ce dernier est à jour avec le paiement de ses cotisations.\n          Il s'agit des documents suivants :\n          a.      attestation AVS / AI / AC / APG; \n          b.      attestation LAA;\n          c.      attestation LPP.\n           2.      Attestation certifiant pour le personnel appelé à travailler sur territoire genevois : soit que le soumissionnaire est lié par la convention collective de travail de sa branche, applicable à Genève, soit qu’il a signé, auprès de l’Office cantonal de l'inspection et des relations du travail (OCIRT), un engagement à respecter les usages en vigueur à Genève qui lui sont applicables, notamment en ce qui concerne les salaires minimaux, la couverture du personnel en matière de retraite, y compris retraite anticipée, de perte de gain en cas de maladie, d’assurance-accidents et d’allocations familiales, ainsi que la contribution professionnelle. (Nota bene : prendre contact avec l'OCIRT, au minimum 15 jours avant le délai de remise des offres). \n          Il s’agit de l’une des attestations suivantes :\n          a.      attestation officielle certifiant que le soumissionnaire a signé une convention collective de travail de la branche\n          ou\n          b.      attestation du respect des usages, délivrée par l’OCIRT\n          3.      Attestation émise par l'autorité fiscale compétente, justifiant que le soumissionnaire s'est acquitté de ses obligations en matière d'impôts à la source retenus sur les salaires du personnel qui y est soumis ou qu'il n'a pas de personnel soumis à cet impôt. \n          Il s’agit de l’une des attestations suivantes :\n          a.      attestation de l’autorité fiscale compétente certifiant le paiement de l’impôt à la source\n          ou\n          b.      si le soumissionnaire n'a pas de personnel soumis à l'impôt à la source, attestation de l'autorité fiscale compétente certifiant qu'il n'y a pas de personnel soumis à l'impôt à la source\n          4.      Déclaration du respect du principe d'égalité des droits entre femmes et hommes au sein de l'entreprise du soumissionnaire, datée et signée.\n          5.      Si le soumissionnaire n'emploie pas de personnel, il doit prouver son statut d'indépendant en fournissant l’attestation d’indépendant délivrée par sa caisse de compensation. Dans ce cas, il est délivré de l'obligation de fournir les attestations concernant le personnel.\n          6.      La déclaration d'absence \n  [… gekürzt]"
-  },
-  {
-   "id": "a49bc441-6fa0-4fea-ba78-030989b72614",
-   "nr": "48541",
-   "title": "Rinnovo Microsoft Enterprise Agreement per il periodo 2027-2030",
-   "office": "Centro sistemi informativi",
-   "date": "2026-12-01",
-   "type": "tender",
-   "process": "open",
-   "deadline": "2027-01-12T16:00:00+01:00",
-   "cpv": [
-    "48422000",
-    "48517000",
-    "48624000"
-   ],
-   "score": 3,
-   "hits": [],
-   "fields": {
-    "gegenstand": "Renouvellement Microsoft Enterprise Agreement in essere con relativa Software Assurance per il periodo 2027-2030",
-    "eignung": "Criterio 1; Criterio 2; Criterio 3; Criterio 4",
-    "zuschlag": "gemäss Ausschreibungsunterlagen",
-    "lose": "",
-    "verfahren": "offen"
-   },
-   "url": "https://www.simap.ch/de/project-detail/a49bc441-6fa0-4fea-ba78-030989b72614",
-   "text": "\n  project-info:\n    stateContractArea: ja\n    dialog: no\n    documentsWithCosts: no\n    procOfficeAddress:\n      postalCode: 6500\n      name: Centro sistemi informativi\n      street: via Salvioni 12 a\n      city: Bellinzona\n    procurementRecipientAddress:\n      postalCode: 6500\n      name: Centro sistemi informativi\n      street: via Salvioni 12 a\n      city: Bellinzona\n    title: Rinnovo Microsoft Enterprise Agreement per il periodo 2027-2030\n    documentsLanguages:\n      - it\n    documentsSourceType: documents_source_email\n    offerLanguages:\n      - it\n    offerTypes:\n      - offer_external\n    publicationLanguages:\n      - it\n    processType: open\n    orderType: service\n    documentsSourceEmail: csi.concorsi@ti.ch\n    offerSpecificNote: L’offerta, in busta chiusa e con la dicitura esterna “Concorso 290”, dovrà pervenire al seguente recapito: \n      Centro sistemi informativi\n       via Carlo Salvioni 12a\n       6501 Bellinzona\n       \n      entro il termine stabilito sul Foglio Ufficiale (FU) e simap.ch.\n       \n      Offerte pervenute tardivamente, e/o mancanti della relativa dicitura esterna, non saranno prese in considerazione per l’aggiudicazione della commessa.\n       \n      Non fa stato il timbro postale.\n    offerAddress:\n      postalCode: 6500\n      name: Centro sistemi informativi\n      reference: \"Concorso 290\"\n      street: via Salvioni 12 a\n      city: Bellinzona\n  procurement:\n    orderDescription: Renouvellement Microsoft Enterprise Agreement in essere con relativa Software Assurance per il periodo 2027-2030\n    processType: open\n    orderType: service\n    additionalCpvCodes:\n      - code: 48422000\n        label: Softwarepaketreihen\n      - code: 48517000\n        label: IT-Softwarepaket\n    orderAddressOnlyDescription: no\n    executionDeadlineType: not_specified\n    variants: yes\n    variantsNote: Sono richieste due varianti d’offerta, conformemente a quanto previsto nella Scheda prezzi (allegato n. 4). \n      L’offerente è obbligato a compilare integralmente entrambe le varianti, indicando tutti i prezzi e gli importi richiesti per ciascuna di esse. \n      La mancata compilazione di una delle due varianti comporta l’incompletezza dell’offerta e la sua esclusione dalla procedura di aggiudicazione.\n    partialOffers: no\n    orderAddress:\n      postalCode: 6500\n      city: Bellinzona\n    contractDeadlineType: date_time\n    contractPeriod:\n      dateRange:\n        - 2027-06-01\n        - 2030-05-31\n    canContractBeExtended: no\n    options: no\n    cpvCode:\n      code: 48624000\n      label: Betriebssystemsoftwarepaket für Personalcomputer (PC)\n  terms:\n    termsType: in_documents\n    consortiumAllowed: no\n    consortiumMultiApplicationAllowed: no\n    subContractorAllowed: no\n    subContractorMultiApplicationAllowed: no\n    processType: open\n    orderType: service\n    termsNote: Condizioni generali per le prestazioni TIC, della Conferenza svizzera sull’informatica, edizione marzo 2025.\n    remediesNotice: Contro il bando e gli atti di concorso è data facoltà di ricorso al Tribunale cantonale amministrativo entro 10 giorni dalla data di messa a disposizione degli atti. Il ricorso non ha effetto sospensivo. Non ci sono ferie giudiziarie.\n  dates:\n    qnaRoundSourceType: external_system\n    offerValidityDeadlineType: days_after\n    publicOfferOpening: yes\n    qnas:\n      - date: 2026-12-16\n    processType: open\n    orderType: service\n    publicationDate: 2026-12-01\n    offerDeadline: 2027-01-12T16:00:00+01:00\n    documentsAvailable:\n      dateRange:\n        - 2026-12-01\n        - 2027-01-12\n    offerValidityDeadlineDays: 180\n    offerOpening:\n      dateTime: 2027-01-13T09:00:00+01:00\n    offerOpeningPostalCode: 6500\n    offerOpeningCity: Bellinzona\n  type: tender\n  projectType: tender\n  criteria:\n    qualificationCriteriaInDocuments: no\n    qualificationCriteria:\n      - description: L’offerente deve essere una ditta iscritta a Registro di Commercio nel ramo telematico (informatica e telecomunicazioni), o altra attività pertinente con l’oggetto dell’appalto da almeno 5 anni, a partire dalla data di scadenza dell’offert.\n        title: Criterio 1\n        verification: documentazione\n      - description: L'offerente deve essere un Microsoft LSP (Licensing Solution Provider). \n          Data determinante di validità della certificazione: scadenza concorso.\n          Allegare relativa certificazione.\n        title: Criterio 2\n        verification: certificazione\n      - description: L’offerente deve comprovare con la compilazione della scheda Profilo offerente (allegato n. 3) di possedere almeno un collaboratore specialista nel Software Asset Management (SAM). Allegare documentazione dei processi SAM.\n        title: Criterio 3\n        verification: documentazione\n      - description: L’offerente deve comprovare con la compilazione della scheda Profilo offerente (allegato n. 3) di possedere almeno un collaboratore specialista nel Software Asset Management (SAM). Allegare documentazione dei processi SAM.\n        title: Criterio 4\n        verification: documentazione\n    awardCriteriaSelection: criteria_in_documents\n    processType: open\n    orderType: service\n  base:\n    cpvCode:\n      code: 48624000\n      label: Betriebssystemsoftwarepaket für Personalcomputer (PC)\n    orderType: service\n    title: Rinnovo Microsoft Enterprise Agreement per il periodo 2027-2030\n    projectType: tender\n    processType: open\n    lotsType: without\n    stateContractArea: ja\n    type: tender\n    publicationNumber: 48541-01\n    publicationDate: 2026-12-01\n    creationLanguage: it\n    translationLanguages:\n      - language: fr\n        type: summary\n    projectNumber: 48541"
   }
  ]
 }
