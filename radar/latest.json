@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T13:59:37+00:00",
+ "generatedAt": "2027-01-01T21:35:13+00:00",
  "since": "2026-12-02",
  "keywords": [
   "SAP",
@@ -128,7 +128,7 @@
   "Schuladministration",
   "Testmanagement"
  ],
- "durationSec": 914,
+ "durationSec": 794,
  "detailsCached": 132,
  "detailsLoaded": 0,
  "dropped": {
@@ -143,11 +143,11 @@
  "count": 62,
  "diagnostics": [
   "Cookies nach Seed: SCDID_S",
-  "Suche «BTP»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «CRM»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «WalkMe»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Suche «Schuladministration»: URLError bei /publications/v2/project/project-search: <urlopen error timed out>",
-  "Wiederholt: 4 Suchen, weiterhin fehlgeschlagen: keine"
+  "Suche «ERP-System»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «SuccessFactors»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «E-Government»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Suche «ERP-System»: URLError bei /publications/v2/project/project-search: <urlopen error [Errno 111] Connection refused>",
+  "Wiederholt: 3 Suchen, weiterhin fehlgeschlagen: ERP-System"
  ],
  "rejected": [
   {
